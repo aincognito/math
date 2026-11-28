@@ -30,7 +30,7 @@ A conservative vector field is also known as a gradient vector field.
 
 If $\vec{f}(x,y)$ is conservative, then $F_x(x,y) = P(x,y)$ and $F_y(x,y) = Q(x,y)$.
 If F has second order partial derivatives, then 
-$F_{xy} = P_y$ and $F_{yx} = Q_x$
+$F_{xy} = P_y$ and $F_{yx} = Q_x$.
 By Clairault's Theorem, at any point where the second order partial 
 derivatives of $F$ are continuous,
 \[
@@ -71,7 +71,7 @@ This can be easily verified by noting that $\grad F = \vec f$.
 
 \begin{example}[Example 2]
     The vector field $\vec f(x,y) = \vector{-y, x}$ is associated with 
-    rotational movement. Show that it is not conservative.\\
+    rotational flow. Show that it is not conservative.\\
     We have $P(x,y) = -y$ and $Q(x,y) = x$. Thus, $P_y(x,y) = -1$ and $Q_x(x,y) = 1$. 
     Since $P_y \neq Q_x$, we can conclude that $\vec f(x,y)$ is not a 
     conservative vector field.
@@ -150,14 +150,14 @@ corollary to the Fundamental Theorem of Line Integrals to conclude that
 \end{example}
 
 \begin{example}[Example 5]
-    Show that the work done by a (2D)gravitational vector field around a closed curve is zero.\\
+    Show that the work done by a (2D) gravitational vector field around a closed curve is zero.\\
     The gravitational vector field is given by
     \[\vec f(x,y) = \vector{-\frac{GMx}{(x^2+y^2)^{3/2}}, -\frac{GMy}{(x^2+y^2)^{3/2}}}\]
     where $G$ is the gravitational constant and $M$ is the mass of the attracting body. 
     We have $P(x,y) = -\frac{GMx}{(x^2+y^2)^{3/2}}$ and 
     $Q(x,y) = -\frac{GMy}{(x^2+y^2)^{3/2}}$. 
     Thus, $P_y(x,y) = \frac{3GMxy}{(x^2+y^2)^{5/2}}$ and 
-    $Q_x(x,y) = \frac{3GMxy}{(x^2+y^2)^{5/2}}$. 
+    $Q_x(x,y) = \frac{3GMxy}{(x^2+y^2)^{5/2}}$ (verify). 
     Since $P_y = Q_x$, we can conclude that $\vec f(x,y)$ is a 
     conservative vector field. \\
     Thus, there exists a potential function $F(x,y)$ such that $\grad F = \vec f$.
