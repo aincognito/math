@@ -11,7 +11,7 @@
 \begin{document}
 
 \begin{abstract}
-We line integrals in conservative vector fields.
+We compute line integrals in conservative vector fields.
 \end{abstract}
 
 \maketitle
@@ -68,6 +68,108 @@ F(x,y) = x^2y^2 + xe^y + y + C
 This can be easily verified by noting that $\grad F = \vec f$.
 \end{example}
 
+\begin{example}[Example 2]
+    The vector field $\vec f(x,y) = \vector{-y, x}$ is associated with 
+    rotational movement. Show that it is not conservative.\\
+    We have $P(x,y) = -y$ and $Q(x,y) = x$. Thus, $P_y(x,y) = -1$ and $Q_x(x,y) = 1$. 
+    Since $P_y \neq Q_x$, we can conclude that $\vec f(x,y)$ is not a 
+    conservative vector field.
+\end{example}
 
+
+The Fundamental Theorem of Calculus, combined with the chain rule gives 
+a useful result for computing line integrals of conservative vector fields.
+
+\begin{theorem}[Fundamental Theorem of Line Integrals]
+Let $C$ be a smooth curve parametrized by 
+$\vec r(t) = \vector{x(t), y(t)}$ for $a \leq t \leq b$, and let $F$ be a 
+differentiable function with continuous gradient $\grad F$ on a region 
+containing $C$ in its interior. Then
+\[
+\int_C \grad F(x,y) \dotp d\vec r = F(x(b), y(b))-F(x(a), y(a))
+\]
+\end{theorem}
+
+\begin{proof}
+\begin{align*}
+\int_C \grad F(x,y) \dotp d\vec r &= 
+\int_a^b \grad F(x(t), y(t)) \dotp \vec r'(t) \, dt \\
+&= \int_a^b \vector{F_x(x,y), F_y(x,y)} \dotp \vector{x'(t), y'(t)} \, dt \\
+&= \int_a^b \left[F_x \cdot x'(t) + F_y \cdot y'(t)\right] \, dt \\
+&= \int_a^b \frac{d}{dt} \left[F(x(t), y(t))\right] \, dt \\
+&= F(x(b), y(b))-F(x(a), y(a))
+\end{align*}
+\end{proof}
+A closed curve is a curve that starts and ends at the same point. 
+For such a curve, the Fundamental Theorem of Line Integrals simplifies considerably.
+
+\begin{corollary}
+If the curve $C$ is closed, then $\int_C \grad F(x,y) \dotp d\vec r = 0$.
+\end{corollary}
+\begin{proof}
+Since $C$ is closed, we have $(x(a), y(a)) = (x(b), y(b))$. 
+Thus, by the Fundamental Theorem of Line Integrals,
+\begin{align*}
+    \int_C \grad F(x,y) \dotp d\vec r &= F(x(b), y(b))-F(x(a), y(a)) \\
+    &= F(x(a), y(a))-F(x(a), y(a)) \\
+    &= 0
+\end{align*}
+\end{proof}
+
+\begin{example}[example 3]
+Compute the line integral of the vector field 
+$\vec f(x,y) = \vector{2xy^2 + e^y, 2x^2y + xe^y + 1}$ along the 
+curve $C$ parametrized by
+\[\vec r(t) = \vector{2t^2, t^3}, \quad 0 \leq t \leq 1\]
+We have already determined that $\vec f$ is a conservative vector field with 
+potential function 
+$F(x,y) = x^2y^2 + xe^y + y$. 
+Thus, by the Fundamental Theorem of Line Integrals, we have
+\begin{align*}
+\int_C \vec f(x,y) \dotp d\vec r &= \int_C \grad F(x,y) \dotp d\vec r \\
+&= F(x(1), y(1)) - F(x(0), y(0)) \\
+&= F(2, 1) - F(0, 0) \\
+&= \left[(2^2)(1^2) + (2)e^1 + 1\right]  - \left[(0^2)(0^2) + (0)e^0 + 0\right] \\
+&= 4 + 2e + 1 - 0 \\
+&= 5 + 2e
+\end{align*}
+\end{example}
+
+\begin{example}[Example 4]
+Show that the integral of the vector field $\vec f(x,y) = \vector{y, x}$ around
+the unit circle is zero.\\
+The vector field $\vec f(x,y) = \vector{y, x}$ is defined on all of $\R^2$ and has continuous
+partial derivatives. Moreover,
+$P_y(x,y) = Q_x(x,y) = 1$. Since $P_y = Q_x$, 
+we can conclude that $\vec f(x,y)$ is a conservative vector field.\\
+Thus, there exists a potential function $F(x,y)$ such that $\grad F = \vec f$. 
+Since the unit circle is a closed curve, we can apply the 
+corollary to the Fundamental Theorem of Line Integrals to conclude that
+\[\int_C \vec f(x,y) \dotp d\vec r = 0\]
+\end{example}
+
+\begin{example}[Example 5]
+    Show that the work done by a (2D)gravitational vector field around a closed curve is zero.\\
+    The gravitational vector field is given by
+    \[\vec f(x,y) = \vector{-\frac{GMx}{(x^2+y^2)^{3/2}}, -\frac{GMy}{(x^2+y^2)^{3/2}}}\]
+    where $G$ is the gravitational constant and $M$ is the mass of the attracting body. 
+    We have $P(x,y) = -\frac{GMx}{(x^2+y^2)^{3/2}}$ and 
+    $Q(x,y) = -\frac{GMy}{(x^2+y^2)^{3/2}}$. 
+    Thus, $P_y(x,y) = \frac{3GMxy}{(x^2+y^2)^{5/2}}$ and 
+    $Q_x(x,y) = \frac{3GMxy}{(x^2+y^2)^{5/2}}$. 
+    Since $P_y = Q_x$, we can conclude that $\vec f(x,y)$ is a 
+    conservative vector field. \\
+    Thus, there exists a potential function $F(x,y)$ such that $\grad F = \vec f$.
+    Since the curve is closed, we can apply the 
+    corollary to the Fundamental Theorem of Line Integrals to conclude that
+    \[\int_C \vec f(x,y) \dotp d\vec r = 0\]    
+\end{example}
+
+\begin{remark}
+The potential function for the gravitational vector field is given by
+\[F(x,y) = -\frac{GM}{\sqrt{x^2+y^2}}\]
+This can be verified by computing the gradient of $F$ and showing that it 
+equals $\vec f$, from the example above.
+\end{remark}
 
 \end{document}
