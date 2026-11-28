@@ -34,7 +34,7 @@ By Clairault's Theorem, at any point where the second order partial
 derivatives of $F$ are continuous,
 \[
     P_y(x,y) = Q_x(x,y)
-]
+\]
 We can use this criterion to determine if a vector field is conservative.
 
 
@@ -58,12 +58,12 @@ we must dertermine the function $h(y)$. To this end, we note htat $F_y$ must equ
 Setting these equal yields
 \[
     2x^2y + xe^y + h'(y) = 2x^2y + xe^y + 1
-]
+\]
 This gives $h'(y) = 1$ and so $h(y) = y + C$ where $C$ is any constant.
 We now have a formula for the potential function:
 \[
 F(x,y) = x^2y^2 + xe^y + y + C
-]
+\]
 This can be easily verified by noting that $\grad F = \vector f$.
 \end{example}
 
