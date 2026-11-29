@@ -38,9 +38,68 @@ derivatives of $F$ are continuous,
 \]
 We can use this criterion to determine if a vector field is conservative.
 
-
 \begin{example}[example 1]
-Determine if the vector field $\vec f(x,y) = \vector{2xy^2 + e^y, 2x^2y + xe^y + 1}$ is 
+Determine if the vector field $\vec f(x,y) = \vector{2xy, x^2 + y }$ is conservative,
+and if so, find the potential function, $F(x,y)$. \\
+We have $P(x,y) = 2xy$ and $Q(x,y) = x^2 + y$. 
+Thus, $P_y(x,y) = 2x$ and $Q_x(x,y) = 2x$.
+Since $P_y = Q_x$, the vector field is conservative.\\
+Next, we determine the potential function $F(x,y)$.
+Since $F_x(x,y) = P(x,y)$, we can we integrate $P(x,y)$ with respect to $x$
+(alternatively, we can integrate $Q(x,y)$ with respect to $y$).
+We have
+\[
+F(x,y) = \int P(x,y)\, dx = \int 2xy\, dx = x^2y + h(y)
+\]
+Note that the usual constant of integration has been replaced by a function of $y$.
+This is because the variable $y$ is considered constant with repsect to $x$.\\
+To complete the construction of the potential function, 
+we must dertermine this function $h(y)$.
+To this end, we note that $F_y$ must equal $Q(x,y)$.
+Setting these equal yields
+\[
+x^2 + h'(y) = x^2 + y
+\]
+This gives $h'(y) = y$ and so $h(y) = \frac{y^2}{2} + C$ where $C$ is any constant.
+We now have a formula for the potential function:
+\[
+F(x,y) = x^2y + \frac{y^2}{2} + C
+\]
+This can be easily verified by noting that $\grad F = \vec f$.
+\end{example}
+
+\begin{problem}(Problem 1a)
+Determine if the vector field $\vec f(x,y) = \vector{y^2 +2xy, x^2 + 2xy}$ is 
+conservative, and if so, find the potential function, $F(x,y)$.\\
+ $P(x,y) = \answer{y^2 + 2xy}$ and $Q(x,y) = \answer{x^2 + 2xy}$ \\
+$P_y(x,y) = \answer{2y + 2x}$ and $Q_x(x,y) = \answer{2x + 2y}$\\
+Since $P_y = Q_x$, the vector field is \wordChoice{\choice[correct]{conservative}\choice{not conservative}}\\
+To find the potential function $F(x,y)$, we integrate $P(x,y)$ with 
+respect to $\answer{x}$\\
+$ F(x,y) =\int P(x,y)\, dx = \answer{xy^2 + x^2y} + h(y)$\\
+To find $h(y)$, we differentiate $F(x,y)$ with respect to $\answer{y}$\\
+Setting this equal to $Q(x,y)$ gives $h'(y)= \answer{y}$\\
+Thus, $F(x,y) = \answer{xy^2 + x^2y + \frac{y^2}{2} }+ C$ where $C$ is any constant.
+\end{problem}
+
+\begin{problem}(Problem 1b)
+Determine if the vector field $\vec f(x,y) = \vector{2x\sin y, x^2\cos y}$ is 
+conservative, and if so, find the potential function, $F(x,y)$.\\
+ $P(x,y) = \answer{2x\sin y}$ and $Q(x,y) = \answer{x^2\cos y}$ \\
+$P_y(x,y) = \answer{2x\cos y}$ and $Q_x(x,y) = \answer{2x\cos y}$\\
+Since $P_y = Q_x$, the vector field is
+ \wordChoice{\choice[correct]{conservative}\choice{not conservative}}\\
+To find the potential function $F(x,y)$, we integrate $P(x,y)$ with 
+respect to $\answer{x}$\\
+$ F(x,y) =\int P(x,y)\, dx = \answer{2x^2\sin y} + h(y)$\\
+To find $h(y)$, we differentiate $F(x,y)$ with respect to $\answer{y}$\\
+Setting this equal to $Q(x,y)$ gives $h'(y)= \answer{x^2\cos y}$\\
+Thus, $F(x,y) = \answer{x^2\sin y}+ C$ where $C$ is any constant.
+\end{problem}
+
+\begin{example}[example 2]
+Determine if the vector field 
+$\vec f(x,y) = \vector{2xy^2 + e^y, 2x^2y + xe^y + 1}$ is 
 conservative, and if so, find the potential function, $F(x,y)$.\\
 We have $P(x,y) = 2xy^2 + e^y$ and $Q(x,y) = 2x^2y+xe^y + 1$. 
 Thus, $P_y(x,y) = 4xy + e^y$ and $Q_x(x,y) = 4xy + e^y$
@@ -69,14 +128,43 @@ F(x,y) = x^2y^2 + xe^y + y + C
 This can be easily verified by noting that $\grad F = \vec f$.
 \end{example}
 
-\begin{example}[Example 2]
+\begin{problem}(Problem 2)
+Determine if the vector field $\vec f(x,y) = \vector{2xe^y + 3y + 2, x^2e^y + 3x + 1}$ is 
+conservative, and if so, find the potential function, $F(x,y)$.\\
+$P_y(x,y) = \answer{2xe^y + 3}$ and $Q_x(x,y) = \answer{2xe^y + 3}$\\
+Since $P_y = Q_x$, the vector field is
+ \wordChoice{\choice[correct]{conservative}\choice{not conservative}}\\
+To find the potential function $F(x,y)$, we integrate $P(x,y)$ with 
+respect to $\answer{x}$\\
+$ F(x,y) =\int P(x,y)\, dx = \answer{x^2e^y + 3xy + 2x} + h(y)$\\
+To find $h(y)$, we differentiate $F(x,y)$ with respect to $\answer{y}$\\
+Setting this equal to $Q(x,y)$ gives $h'(y)= \answer{1}$\\
+Thus, $F(x,y) = \answer{x^2e^y + 3xy + 2x + y}+ C$ where $C$ is any constant.
+\end{problem}
+
+
+\begin{example}[Example 3]
     The vector field $\vec f(x,y) = \vector{-y, x}$ is associated with 
-    rotational flow. Show that it is not conservative.\\
+    counter-clockwiserotational flow. Show that it is not conservative.\\
     We have $P(x,y) = -y$ and $Q(x,y) = x$. Thus, $P_y(x,y) = -1$ and $Q_x(x,y) = 1$. 
     Since $P_y \neq Q_x$, we can conclude that $\vec f(x,y)$ is not a 
     conservative vector field.
 \end{example}
 
+\begin{problem}(Problem 3a)
+    The vector field $\vec f(x,y) = \vector{y, -x}$ is associated with clockwise 
+    rotational flow. Is this vector field conservative?\\
+    $P_y(x,y) = \answer{1}$ and $Q_x(x,y) = \answer{-1}$. 
+    Since $P_y \neq Q_x$, we can conclude that $\vec f(x,y)$ is 
+    \wordChoice{\choice[correct]{conservative}\choice{not conservative}} 
+\end{problem}
+
+\begin{problem}(Problem 3b)
+    Is the vector field $\vec f(x,y) = \vector{x^2y, xy^2}$ conservative?\\
+    $P_y(x,y) = \answer{x^2}$ and $Q_x(x,y) = \answer{y^2}$. 
+    Since $P_y \neq Q_x$, we can conclude that $\vec f(x,y)$ is 
+    \wordChoice{\choice[correct]{conservative}\choice{not conservative}} 
+\end{problem}
 
 The Fundamental Theorem of Calculus, combined with the chain rule gives 
 a useful result for computing line integrals of conservative vector fields.
@@ -117,7 +205,30 @@ Thus, by the Fundamental Theorem of Line Integrals,
 \end{align*}
 \end{proof}
 
-\begin{example}[example 3]
+\begin{example}[Example 4]
+    In example 1, we determined that the vector 
+    field $\vec f(x,y) = \vector{2xy, x^2 + y}$ is conservative with 
+    potential function $F(x,y) = x^2y + \frac{y^2}{2}$. 
+    Use this information to compute the line integral 
+    of $\vec f$ along the curve $C$ parametrized by
+$\vec r(t) = \vector{t^2, t^3}, \quad 1 \leq t \leq 2$.\\
+By the Fundamental Theorem of Line Integrals, 
+we do not need to compute the line integral directly. 
+Instead, we can evaluate the potential function at the endpoints of $C$
+which are $\vec r(1) = \vector{1, 1}$ and $\vec r(2) = \vector{4, 8}$.\\ 
+We have
+\begin{align*}
+    \int_C \vec f(x,y) \dotp d\vec r &= \int_C \grad F(x,y) \dotp d\vec r \\
+     &= F(4, 8) - F(1, 1) \\
+     &= \left[(4)^2(8) + \frac{(8)^2}{2}\right] - \left[(1)^2(1) + \frac{(1)^2}{2}\right] \\
+     &= 128 + 32 - 1 - \frac{1}{2} \\
+     &= 160 - \frac{3}{2} \\
+     &= \frac{317}{2}
+\end{align*}
+\end{example}
+
+
+\begin{example}[example 5]
 Compute the line integral of the vector field 
 $\vec f(x,y) = \vector{2xy^2 + e^y, 2x^2y + xe^y + 1}$ along the 
 curve $C$ parametrized by
@@ -125,10 +236,11 @@ curve $C$ parametrized by
 We have already determined that $\vec f$ is a conservative vector field with 
 potential function 
 $F(x,y) = x^2y^2 + xe^y + y$. 
-Thus, by the Fundamental Theorem of Line Integrals, we have
+By the Fundamental Theorem of Line Integrals, we need only evaluate the 
+potential function at the endpoints of $C$.
+The endpoints of $C$ are $\vec r(0) = \vector{0, 0}$ and $\vec r(1) = \vector{2, 1}$. 
 \begin{align*}
 \int_C \vec f(x,y) \dotp d\vec r &= \int_C \grad F(x,y) \dotp d\vec r \\
-&= F(x(1), y(1)) - F(x(0), y(0)) \\
 &= F(2, 1) - F(0, 0) \\
 &= \left[(2^2)(1^2) + (2)e^1 + 1\right]  - \left[(0^2)(0^2) + (0)e^0 + 0\right] \\
 &= 4 + 2e + 1 - 0 \\
@@ -136,7 +248,8 @@ Thus, by the Fundamental Theorem of Line Integrals, we have
 \end{align*}
 \end{example}
 
-\begin{example}[Example 4]
+
+\begin{example}[Example 5]
 Show that the integral of the vector field $\vec f(x,y) = \vector{y, x}$ around
 the unit circle is zero.\\
 The vector field $\vec f(x,y) = \vector{y, x}$ is defined on all of $\R^2$ and has continuous
@@ -149,7 +262,7 @@ corollary to the Fundamental Theorem of Line Integrals to conclude that
 \[\int_C \vec f(x,y) \dotp d\vec r = 0\]
 \end{example}
 
-\begin{example}[Example 5]
+\begin{example}[Example 6]
     Show that the work done by a (2D) gravitational vector field around a closed curve is zero.\\
     The gravitational vector field is given by
     \[\vec f(x,y) = \vector{-\frac{GMx}{(x^2+y^2)^{3/2}}, -\frac{GMy}{(x^2+y^2)^{3/2}}}\]
