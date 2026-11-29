@@ -78,7 +78,7 @@ To find the potential function $F(x,y)$, we integrate $P(x,y)$ with
 respect to $\answer{x}$\\
 $ F(x,y) =\int P(x,y)\, dx = \answer{xy^2 + x^2y} + h(y)$\\
 To find $h(y)$, we differentiate $F(x,y)$ with respect to $\answer{y}$\\
-Setting this equal to $Q(x,y)$ gives $h'(y)= \answer{y}$\\
+Setting $F_y(x,y)$ equal to $Q(x,y)$ gives $h'(y)= \answer{y}$\\
 Thus, $F(x,y) = \answer{xy^2 + x^2y + \frac{y^2}{2} }+ C$ where $C$ is any constant.
 \end{problem}
 
@@ -93,7 +93,7 @@ To find the potential function $F(x,y)$, we integrate $P(x,y)$ with
 respect to $\answer{x}$\\
 $ F(x,y) =\int P(x,y)\, dx = \answer{2x^2\sin y} + h(y)$\\
 To find $h(y)$, we differentiate $F(x,y)$ with respect to $\answer{y}$\\
-Setting this equal to $Q(x,y)$ gives $h'(y)= \answer{x^2\cos y}$\\
+Setting $F_y(x,y)$ equal to $Q(x,y)$ gives $h'(y)= \answer{x^2\cos y}$\\
 Thus, $F(x,y) = \answer{x^2\sin y}+ C$ where $C$ is any constant.
 \end{problem}
 
@@ -138,7 +138,7 @@ To find the potential function $F(x,y)$, we integrate $P(x,y)$ with
 respect to $\answer{x}$\\
 $ F(x,y) =\int P(x,y)\, dx = \answer{x^2e^y + 3xy + 2x} + h(y)$\\
 To find $h(y)$, we differentiate $F(x,y)$ with respect to $\answer{y}$\\
-Setting this equal to $Q(x,y)$ gives $h'(y)= \answer{1}$\\
+Setting $F_y(x,y)$ equal to $Q(x,y)$ gives $h'(y)= \answer{1}$\\
 Thus, $F(x,y) = \answer{x^2e^y + 3xy + 2x + y}+ C$ where $C$ is any constant.
 \end{problem}
 
@@ -233,9 +233,8 @@ Compute the line integral of the vector field
 $\vec f(x,y) = \vector{2xy^2 + e^y, 2x^2y + xe^y + 1}$ along the 
 curve $C$ parametrized by
 \[\vec r(t) = \vector{2t^2, t^3}, \quad 0 \leq t \leq 1\]
-We have already determined that $\vec f$ is a conservative vector field with 
-potential function 
-$F(x,y) = x^2y^2 + xe^y + y$. 
+In example 2, we determined that $\vec f$ is a conservative vector field with 
+potential function $F(x,y) = x^2y^2 + xe^y + y$. 
 By the Fundamental Theorem of Line Integrals, we need only evaluate the 
 potential function at the endpoints of $C$.
 The endpoints of $C$ are $\vec r(0) = \vector{0, 0}$ and $\vec r(1) = \vector{2, 1}$. 
@@ -249,7 +248,7 @@ The endpoints of $C$ are $\vec r(0) = \vector{0, 0}$ and $\vec r(1) = \vector{2,
 \end{example}
 
 
-\begin{example}[Example 5]
+\begin{example}[Example 6]
 Show that the integral of the vector field $\vec f(x,y) = \vector{y, x}$ around
 the unit circle is zero.\\
 The vector field $\vec f(x,y) = \vector{y, x}$ is defined on all of $\R^2$ and has continuous
@@ -259,10 +258,10 @@ we can conclude that $\vec f(x,y)$ is a conservative vector field.\\
 Thus, there exists a potential function $F(x,y)$ such that $\grad F = \vec f$. 
 Since the unit circle is a closed curve, we can apply the 
 corollary to the Fundamental Theorem of Line Integrals to conclude that
-\[\int_C \vec f(x,y) \dotp d\vec r = 0\]
+\[\int_C \vec f(x,y) \dotp d\vec r = \int_C \grad F(x,y) \dotp d\vec r = 0\]
 \end{example}
 
-\begin{example}[Example 6]
+\begin{example}[Example 7]
     Show that the work done by a (2D) gravitational vector field around a closed curve is zero.\\
     The gravitational vector field is given by
     \[\vec f(x,y) = \vector{-\frac{GMx}{(x^2+y^2)^{3/2}}, -\frac{GMy}{(x^2+y^2)^{3/2}}}\]
