@@ -365,17 +365,23 @@ corollary to the Fundamental Theorem of Line Integrals to conclude that
     Thus, $P_y(x,y) = \frac{3GMxy}{(x^2+y^2)^{5/2}}$ and 
     $Q_x(x,y) = \frac{3GMxy}{(x^2+y^2)^{5/2}}$ (verify). 
     Since $P_y = Q_x$, we could conclude that $\vec f(x,y)$ is a 
-    conservative vector field if its domain were simply connected. However, the domain of $\vec f$ is $\R^2 \setminus \{(0,0)\}$ which is not simply connected.
-    Nevertheless, we can show that $\vec f$ is conservative by finding a potential function $F(x,y)$ such that $\grad F = \vec f$.\\
-    We have $F_x(x,y) = P(x,y)$ and $F_y(x,y) = Q(x,y)$. Integrating $P(x,y)$ with respect to $x$ gives
+    conservative vector field if its domain were simply connected. 
+    However, the domain of $\vec f$ is the punctured plane: $\R^2 \setminus \{(0,0)\}$ 
+    which is not simply connected.
+    Nevertheless, we can show that $\vec f$ is conservative by finding a 
+    potential function $F(x,y)$ such that $\grad F = \vec f$.\\
+    We have $F_x(x,y) = P(x,y)$ and $F_y(x,y) = Q(x,y)$. 
+    Integrating $P(x,y)$ with respect to $x$ gives
     \[
     F(x,y) = \int P(x,y)\, dx = \int -\frac{GMx}{(x^2+y^2)^{3/2}}\, dx
     \]
     Using the substitution $u = x^2 + y^2$, we have $du = 2x\, dx$ and so
     \[F(x,y) = \int -\frac{GM}{2u^{3/2}}\, du = \frac{GM}{\sqrt{x^2+y^2}} + h(y)\]
-    To determine $h(y)$, we differentiate $F(x,y)$ with respect to $y$ and set the result equal to $Q(x,y)$:
+    To determine $h(y)$, we differentiate $F(x,y)$ with respect to $y$ and set the 
+    result equal to $Q(x,y)$:
     \[F_y(x,y) = -\frac{GMy}{(x^2+y^2)^{3/2}} + h'(y) = Q(x,y) = -\frac{GMy}{(x^2+y^2)^{3/2}}\]
-    This gives $h'(y) = 0$ and so $h(y) = C$ where $C$ is any constant. Thus, we have found a potential function for the gravitational vector field
+    This gives $h'(y) = 0$ and so $h(y) = C$ where $C$ is any constant. 
+    Thus, we have found a potential function for the gravitational vector field
     \[F(x,y) = \frac{GM}{\sqrt{x^2+y^2}} + C\]
     Thus, there exists a potential function $F(x,y)$ such that $\grad F = \vec f$.
     Since the curve is closed, we can apply the 
