@@ -21,12 +21,24 @@ We compute line integrals in conservative vector fields.
 A vector field $\vec f(x,y) = \vector{P(x,y), Q(x,y)}$ is called 
 \textbf{conservative} if there 
 exists a function $F(x,y)$ such that $\vec{f}(x,y)= \grad F(x,y)$. 
-The function $F$ is called the \textbf{potential} function. 
-\end{definition}
-
-\begin{remark}
+The function $F$ is called the \textbf{potential} function. \\
 A conservative vector field is also known as a gradient vector field.
-\end{remark}
+\end{definition}
+ \begin{remark}
+ In the theorem above, being conservative also requires that the potential function $F$ has 
+ continuous second order partial derivatives in a simply connected region.
+ \end{remark}
+
+
+\begin{question}
+Does the equality $P_y=Q_x$ guarantee
+that a vector field is conservative?
+\begin{multipleChoice}
+    \choice{Yes, for every domain.}
+    \choice[correct]{Yes, if the domain is simply connected.}
+    \choice{No, never.}
+\end{multipleChoice}
+\end{question}
 
 If $\vec{f}(x,y)$ is conservative, then $F_x(x,y) = P(x,y)$ and $F_y(x,y) = Q(x,y)$.
 If F has second order partial derivatives, then 
@@ -91,7 +103,7 @@ Since $P_y = Q_x$, the vector field is
  \wordChoice{\choice[correct]{conservative}\choice{not conservative}}\\
 To find the potential function $F(x,y)$, we integrate $P(x,y)$ with 
 respect to $\answer{x}$\\
-$ F(x,y) =\int P(x,y)\, dx = \answer{2x^2\sin y} + h(y)$\\
+$ F(x,y) =\int P(x,y)\, dx = \answer{x^2\sin y} + h(y)$\\
 To find $h(y)$, we differentiate $F(x,y)$ with respect to $\answer{y}$\\
 Setting $F_y(x,y)$ equal to $Q(x,y)$ gives $h'(y)= \answer{x^2\cos y}$\\
 Thus, $F(x,y) = \answer{x^2\sin y}+ C$ where $C$ is any constant.
@@ -166,8 +178,13 @@ Thus, $F(x,y) = \answer{x^2e^y + 3xy + 2x + y}+ C$ where $C$ is any constant.
     \wordChoice{\choice[correct]{conservative}\choice{not conservative}} 
 \end{problem}
 
-The Fundamental Theorem of Calculus, combined with the chain rule gives 
-a useful result for computing line integrals of conservative vector fields.
+The Fundamental Theorem of Calculus, together with the multivariable chain rule, 
+gives rise to a foundational result called the Fundamental Theorem of Line Integrals. 
+This theorem transforms the computation of a line integral, 
+as defined by its integral definition, 
+into a procedure that closely resembles the Fundamental Theorem of Calculus:
+\[\int_a^b f(x)\, dx = F(b) - F(a)\].
+
 
 \begin{theorem}[Fundamental Theorem of Line Integrals]
 Let $C$ be a smooth curve parametrized by 
