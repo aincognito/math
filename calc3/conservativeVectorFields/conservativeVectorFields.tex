@@ -25,11 +25,12 @@ The function $F$ is called the \textbf{potential} function. \\
 A conservative vector field is also known as a gradient vector field.
 \end{definition}
  
- \begin{remark}
-On a simply connected open region $D$, a vector field with
-continuous first-order partial derivatives is conservative
-if and only if $P_y=Q_x$ throughout $D$.
-\end{remark}
+\begin{theorem}[Test for conservative vector fields]
+If the vector field 
+$\vec f(x,y) = \vector{P(x,y), Q(x,y)}$ satisfies the condition 
+that $P_y = Q_x$ on a simply connected open region $D$, 
+then the vector field is conservative.
+\end{theorem}
 
 
 \begin{question}
@@ -37,27 +38,28 @@ Does the equality $P_y=Q_x$ guarantee
 that a vector field is conservative?
 \begin{multipleChoice}
     \choice{Yes, for every domain.}
-    \choice[correct]{Yes, if the domain is simply connected.}
+    \choice[correct]{Yes, if the domain is simply connected and open}
     \choice{No, never.}
 \end{multipleChoice}
 \end{question}
 
+Note that the converse of the theorem is true if the 
+second order partial derivatives are continuous. \\
 If $\vec{f}(x,y)$ is conservative, then $F_x(x,y) = P(x,y)$ and $F_y(x,y) = Q(x,y)$.
-If F has second order partial derivatives, then 
-$F_{xy} = P_y$ and $F_{yx} = Q_x$.
-By Clairault's Theorem, at any point where the second order partial 
-derivatives of $F$ are continuous,
+Since F has second order partial derivatives, then 
+$F_{xy} = P_y$ and $F_{yx} = Q_x$
+Moreover, if the second order partial derivatives of $F$ are continuous, 
+then by Clairaut's Theorem, we have $F_{xy} = F_{yx}$ and so
 \[
     P_y(x,y) = Q_x(x,y)
 \]
-We can use this criterion to determine if a vector field is conservative.
 
 \begin{example}[example 1]
-Determine if the vector field $\vec f(x,y) = \vector{2xy, x^2 + y }$ is conservative,
+Determine if the vector field $\vec f(x,y) = \vector{2xy, x^2 + y}$ is conservative,
 and if so, find the potential function, $F(x,y)$. \\
 We have $P(x,y) = 2xy$ and $Q(x,y) = x^2 + y$. 
 Thus, $P_y(x,y) = 2x$ and $Q_x(x,y) = 2x$.
-Since $P_y = Q_x$, the vector field is conservative.\\
+Since $P_y = Q_x$ for all $(x,y)$ in the plane, the vector field is conservative.\\
 Next, we determine the potential function $F(x,y)$.
 Since $F_x(x,y) = P(x,y)$, we can try integrating $P(x,y)$ with respect to $x$
 (alternatively, we can integrate $Q(x,y)$ with respect to $y$).
@@ -117,7 +119,7 @@ $\vec f(x,y) = \vector{2x^2y + xe^y + 1, 2xy^2 + e^y}$ is
 conservative, and if so, find the potential function, $F(x,y)$.\\
 We have $P(x,y) = 2x^2y + xe^y + 1$ and $Q(x,y) = 2xy^2 + e^y$. 
 Thus, $P_y(x,y) = 4xy + e^y$ and $Q_x(x,y) = 4xy + e^y$
-Since $P_y = Q_x$, we can conclude that $\vec f(x,y)$ is a conservative vector field.\\
+Since $P_y = Q_x$ for all $(x,y)$ in the plane, we can conclude that $\vec f(x,y)$ is a conservative vector field.\\
 Next, we determine the potential function $F(x,y)$.  
 Since $F_y(x,y) = Q(x,y)$, we can try integrating $Q(x,y)$ with respect to $y$.
 We have
@@ -145,7 +147,7 @@ This can be easily verified by noting that $\grad F = \vec f$.
 Determine if the vector field $\vec f(x,y) = \vector{2xe^y + 3y + 2, x^2e^y + 3x + 1}$ is 
 conservative, and if so, find the potential function, $F(x,y)$.\\
 $P_y(x,y) = \answer{2xe^y + 3}$ and $Q_x(x,y) = \answer{2xe^y + 3}$\\
-Since $P_y = Q_x$, the vector field is
+Since $P_y = Q_x$ for all $(x,y)$ in the plane, the vector field is
  \wordChoice{\choice[correct]{conservative}\choice{not conservative}}\\
 To find the potential function $F(x,y)$, we integrate $P(x,y)$ with 
 respect to $\answer{x}$\\
@@ -313,13 +315,13 @@ The endpoints of $C$ are $\vec r(0) = \vector{0, 0}$ and $\vec r(1) = \vector{2,
     Use this information to compute the line integral 
     of $\vec f$ along the line $C$ parametrized by
 $\vec r(t) = \vector{2+t, 3+2t}, \quad 0 \leq t \leq 1$.\\
-The endpoints of $C$ are $\vec r(0) = \vector{2, 3}$ and $\vec r(1) = \vector{3, 5}$.\\
+The endpoints of $C$ are $\vec r(0) = \vector{\answer{2}, \answer{3}}$ and $\vec r(1) = \vector{\answer{3}, \answer{5}}$.\\
 We have
 \begin{align*}
     \int_C \vec f(x,y) \dotp d\vec r &= \int_C \grad F(x,y) \dotp d\vec r \\
      &= F(3, 5) - F(2, 3) \\
-     &= \left[9e^5 + 56\right] - \left[4e^3 + 25\right] \\
-     &=  9e^5 - 4e^3 + 31
+     &= \answer{9e^5 + 56} - \answer{4e^3 + 25} \\
+     &=  =\answer{9e^5 - 4e^3 + 31}
 \end{align*}
 \end{problem}
 
