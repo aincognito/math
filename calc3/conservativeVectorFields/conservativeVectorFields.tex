@@ -57,16 +57,16 @@ We have $P(x,y) = 2xy$ and $Q(x,y) = x^2 + y$.
 Thus, $P_y(x,y) = 2x$ and $Q_x(x,y) = 2x$.
 Since $P_y = Q_x$, the vector field is conservative.\\
 Next, we determine the potential function $F(x,y)$.
-Since $F_x(x,y) = P(x,y)$, we can we integrate $P(x,y)$ with respect to $x$
+Since $F_x(x,y) = P(x,y)$, we can try integrating $P(x,y)$ with respect to $x$
 (alternatively, we can integrate $Q(x,y)$ with respect to $y$).
 We have
 \[
 F(x,y) = \int P(x,y)\, dx = \int 2xy\, dx = x^2y + h(y)
 \]
 Note that the usual constant of integration has been replaced by a function of $y$.
-This is because the variable $y$ is considered constant with repsect to $x$.\\
+This is because the variable $y$ is considered constant with respect to $x$.\\
 To complete the construction of the potential function, 
-we must dertermine this function $h(y)$.
+we must determine this function $h(y)$.
 To this end, we note that $F_y$ must equal $Q(x,y)$.
 Setting these equal yields
 \[
@@ -111,31 +111,30 @@ Thus, $F(x,y) = \answer{x^2\sin y}+ C$ where $C$ is any constant.
 
 \begin{example}[example 2]
 Determine if the vector field 
-$\vec f(x,y) = \vector{2xy^2 + e^y, 2x^2y + xe^y + 1}$ is 
+$\vec f(x,y) = \vector{2x^2y + xe^y + 1, 2xy^2 + e^y}$ is 
 conservative, and if so, find the potential function, $F(x,y)$.\\
-We have $P(x,y) = 2xy^2 + e^y$ and $Q(x,y) = 2x^2y+xe^y + 1$. 
+We have $P(x,y) = 2x^2y + xe^y + 1$ and $Q(x,y) = 2xy^2 + e^y$. 
 Thus, $P_y(x,y) = 4xy + e^y$ and $Q_x(x,y) = 4xy + e^y$
 Since $P_y = Q_x$, we can conclude that $\vec f(x,y)$ is a conservative vector field.\\
 Next, we determine the potential function $F(x,y)$.  
-Since $F_x(x,y) = P(x,y)$, we can we integrate $P(x,y)$ with respect to $x$
-(alternatively, we can integrate $Q(x,y)$ with respect to $y$).
+Since $F_y(x,y) = Q(x,y)$, we can try integrating $Q(x,y)$ with respect to $y$.
 We have
 \[
-F(x,y) = \int P(x,y)\, dx = \int 2xy^2 + e^y\, dx = x^2y^2 + xe^y + h(y)
+F(x,y) = \int Q(x,y)\, dy = \int 2xy^2 + e^y\, dy = x^2y^2 + xe^y + h(x)
 \]
-Note that the usual constant of integration has been replaced by a function of $y$.
-This is because the variable $y$ is considered constant with repsect to $x$.\\
+Note that the usual constant of integration has been replaced by a function of $x$.
+This is because the variable $x$ is considered constant with respect to $y$.\\
 To complete the construction of the potential function, 
-we must dertermine this function $h(y)$. 
-To this end, we note that $F_y$ must equal $Q(x,y)$.
+we must determine this function $h(x)$. 
+To this end, we note that $F_x$ must equal $P(x,y)$.
 Setting these equal yields
 \[
-    2x^2y + xe^y + h'(y) = 2x^2y + xe^y + 1
+    2x^2y + xe^y + h'(x) = 2x^2y + xe^y + 1
 \]
-This gives $h'(y) = 1$ and so $h(y) = y + C$ where $C$ is any constant.
+This gives $h'(x) = 1$ and so $h(x) = x + C$ where $C$ is any constant.
 We now have a formula for the potential function:
 \[
-F(x,y) = x^2y^2 + xe^y + y + C
+F(x,y) = x^2y^2 + xe^y + x + C
 \]
 This can be easily verified by noting that $\grad F = \vec f$.
 \end{example}
@@ -157,15 +156,15 @@ Thus, $F(x,y) = \answer{x^2e^y + 3xy + 2x + y}+ C$ where $C$ is any constant.
 
 \begin{example}[Example 3]
     The vector field $\vec f(x,y) = \vector{-y, x}$ is associated with 
-    counter-clockwiserotational flow. Show that it is not conservative.\\
+    rotational flow in the counter-clockwise direction. Show that it is not conservative.\\
     We have $P(x,y) = -y$ and $Q(x,y) = x$. Thus, $P_y(x,y) = -1$ and $Q_x(x,y) = 1$. 
     Since $P_y \neq Q_x$, we can conclude that $\vec f(x,y)$ is not a 
     conservative vector field.
 \end{example}
 
 \begin{problem}(Problem 3a)
-    The vector field $\vec f(x,y) = \vector{y, -x}$ is associated with clockwise 
-    rotational flow. Is this vector field conservative?\\
+    The vector field $\vec f(x,y) = \vector{y, -x}$ is associated with 
+    rotational flow in the clockwise direction. Is this vector field conservative?\\
     $P_y(x,y) = \answer{1}$ and $Q_x(x,y) = \answer{-1}$. 
     Since $P_y \neq Q_x$, we can conclude that $\vec f(x,y)$ is 
     \wordChoice{\choice[correct]{conservative}\choice{not conservative}} 
@@ -314,8 +313,7 @@ We have
     \int_C \vec f(x,y) \dotp d\vec r &= \int_C \grad F(x,y) \dotp d\vec r \\
      &= F(3, 5) - F(2, 3) \\
      &= \left[(3)^2(5)^2 + (3)e^5 + 5\right] - \left[(2)^2(3)^2 + (2)e^3 + 3\right] \\
-     &=  225 + 3e^5 + 5 - 36 - 2e^3 - 3 \\
-     &=  194 + 3e^5 - 2e^3
+     &=  9e^5 - 4e^3 + 31
 \end{align*}
 \end{problem}
 
@@ -333,13 +331,26 @@ corollary to the Fundamental Theorem of Line Integrals to conclude that
 \[\int_C \vec f(x,y) \dotp d\vec r = \int_C \grad F(x,y) \dotp d\vec r = 0\]
 \end{example}
 
-\begin{problem}(Problem 6a)
-    Show that the integral of the vector field $\vec f(x,y) = \vector{y, x}$ around
-    the unit circle is zero.
+\begin{problem}(Problem 6)
+    Show that the integral of the following vector fields around
+    the unit circle is zero:
+    \begin{enumerate}
+    \item[a)]$\vec f(x,y) = \vector{y^2 - x, 2xy}$
+    \item[b)]$\vec f(x,y) = \vector{12xy, 6x^2 + 2y^2}$
+    \item[c)]$\vec f(x,y) = \vector{e^x\cos y, -e^x\sin y}$
+    \item[d)]$\vec f(x,y) = \vector{xe^{2y}, x^2e^{2y}}$
+    \end{enumerate}
+    \begin{hint}
+    All four vector fields are defined on all of $\R^2$ and have continuous
+    partial second derivatives. 
+    Thus, we can use the criterion $P_y = Q_x$ to determine if the 
+    vector field is conservative.
+    \end{hint}
 \end{problem}
 
-\begin{problem}(Problem 6b)
-    Show that the work done by a (2D) gravitational vector field around a closed curve is zero.\\
+\begin{example}[Example 7]
+    Show that the work done by a (2D) gravitational vector field around a closed 
+    curve is zero.\\
     The gravitational vector field is given by
     \[\vec f(x,y) = \vector{-\frac{GMx}{(x^2+y^2)^{3/2}}, -\frac{GMy}{(x^2+y^2)^{3/2}}}\]
     where $G$ is the gravitational constant and $M$ is the mass of the attracting body. 
@@ -353,13 +364,33 @@ corollary to the Fundamental Theorem of Line Integrals to conclude that
     Since the curve is closed, we can apply the 
     corollary to the Fundamental Theorem of Line Integrals to conclude that
     \[\int_C \vec f(x,y) \dotp d\vec r = 0\]    
-\end{problem}
+\end{example}
 
 \begin{remark}
 The potential function for the gravitational vector field is given by
 \[F(x,y) = -\frac{GM}{\sqrt{x^2+y^2}}\]
-This can be verified by computing the gradient of $F$ and showing that it 
-equals $\vec f$, from problem 6b.
 \end{remark}
+
+\begin{remark}
+    An electrostatic vector field has the same form as a gravitational vector field, 
+    and so the work done by a (2D) electrostatic vector field around a closed 
+    curve is zero.
+\end{remark}
+
+\begin{problem}(Problem 7)
+    \begin{itemize}
+    \item[a)] Recall that the potential function for the 
+    gravitational vector field is given by:
+    \[
+    F(x,y) = -\frac{GM}{\sqrt{x^2+y^2}}
+    \]
+    Verify that $\grad F = \vec f$ where
+    \[
+    \vec f(x,y) = \vector{-\frac{GMx}{(x^2+y^2)^{3/2}}, -\frac{GMy}{(x^2+y^2)^{3/2}}}
+    \]
+    \item[b)] Verify that $P_y = Q_x$ for the gravitational vector field.
+    \end{itemize}
+\end{problem}
+
 
 \end{document}
