@@ -26,10 +26,13 @@ A conservative vector field is also known as a gradient vector field.
 \end{definition}
  
 \begin{theorem}[Test for conservative vector fields]
-If the vector field 
-$\vec f(x,y) = \vector{P(x,y), Q(x,y)}$ satisfies the condition 
-that $P_y = Q_x$ on a simply connected open region $D$, 
-then the vector field is conservative.
+Let \(\vec f(x,y)=\langle P(x,y),Q(x,y)\rangle\) be a vector field defined on a 
+simply connected open region \(D\). 
+If \(P\) and \(Q\) have continuous first-order partial derivatives on \(D\), and
+\[
+P_y(x,y)=Q_x(x,y)
+\]
+throughout \(D\), then \(\vec f\) is conservative.
 \end{theorem}
 
 
