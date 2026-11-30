@@ -90,8 +90,8 @@ To find the potential function $F(x,y)$, we integrate $P(x,y)$ with
 respect to $\answer{x}$\\
 $ F(x,y) =\int P(x,y)\, dx = \answer{xy^2 + x^2y} + h(y)$\\
 To find $h(y)$, we differentiate $F(x,y)$ with respect to $\answer{y}$\\
-Setting $F_y(x,y)$ equal to $Q(x,y)$ gives $h'(y)= \answer{y}$\\
-Thus, $F(x,y) = \answer{xy^2 + x^2y + \frac{y^2}{2} }+ C$ where $C$ is any constant.
+Setting $F_y(x,y)$ equal to $Q(x,y)$ gives $h'(y)= \answer{0}$\\
+Thus, $F(x,y) = \answer{xy^2 + x^2y}+ C$ where $C$ is any constant.
 \end{problem}
 
 \begin{problem}(Problem 1b)
@@ -105,7 +105,7 @@ To find the potential function $F(x,y)$, we integrate $P(x,y)$ with
 respect to $\answer{x}$\\
 $ F(x,y) =\int P(x,y)\, dx = \answer{x^2\sin y} + h(y)$\\
 To find $h(y)$, we differentiate $F(x,y)$ with respect to $\answer{y}$\\
-Setting $F_y(x,y)$ equal to $Q(x,y)$ gives $h'(y)= \answer{x^2\cos y}$\\
+Setting $F_y(x,y)$ equal to $Q(x,y)$ gives $h'(y)= \answer{0}$\\
 Thus, $F(x,y) = \answer{x^2\sin y}+ C$ where $C$ is any constant.
 \end{problem}
 
@@ -246,7 +246,7 @@ We have
 \begin{problem}(Problem 4a)
     In problem 1a, we determined that the vector 
     field $\vec f(x,y) = \vector{y^2 +2xy, x^2 + 2xy}$ is conservative with 
-    potential function $F(x,y) = xy^2 + x^2y + \frac{y^2}{2}$. 
+    potential function $F(x,y) = xy^2 + x^2y$. 
     Use this information to compute the line integral 
     of $\vec f$ along the curve $C$ parametrized by
 $\vec r(t) = \vector{t^2, t^3}, \quad 0 \leq t \leq 1$.\\
@@ -255,10 +255,14 @@ We have
 \begin{align*}
     \int_C \vec f(x,y) \dotp d\vec r &= \int_C \grad F(x,y) \dotp d\vec r \\
      &= F(1, 1) - F(0, 0) \\
-     &= \left[(1)(1)^2 + (1)^2(1) + \frac{(1)^2}{2}\right] - \left[(0)(0)^2 + (0)^2(0) + \frac{(0)^2}{2}\right] \\
-     &= 1 + 1 + \frac{1}{2} - 0 \\
-     &= \frac{5}{2}
+     &= \left[(1)(1)^2 + (1)^2(1)\right] - \left[(0)(0)^2 + (0)^2(0)\right] \\
+     &= 1 + 1 - 0 \\
+     &= 2
 \end{align*}
+\[
+\int_C \vec f(x,y) \dotp d\vec r = \int_C \grad F(x,y) \dotp d\vec r
+     = F(1, 1) - F(0, 0) = 2
+\]
 \end{problem}
 
 
