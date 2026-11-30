@@ -24,10 +24,12 @@ exists a function $F(x,y)$ such that $\vec{f}(x,y)= \grad F(x,y)$.
 The function $F$ is called the \textbf{potential} function. \\
 A conservative vector field is also known as a gradient vector field.
 \end{definition}
+ 
  \begin{remark}
- In the theorem above, being conservative also requires that the potential function $F$ has 
- continuous second order partial derivatives in a simply connected region.
- \end{remark}
+On a simply connected open region $D$, a vector field with
+continuous first-order partial derivatives is conservative
+if and only if $P_y=Q_x$ throughout $D$.
+\end{remark}
 
 
 \begin{question}
@@ -307,7 +309,7 @@ The endpoints of $C$ are $\vec r(0) = \vector{0, 0}$ and $\vec r(1) = \vector{2,
 \begin{problem}(Problem 5)
     In problem 2, we determined that the vector 
     field $\vec f(x,y) = \vector{2xe^y + 3y + 2, x^2e^y + 3x + 1}$ is conservative with 
-    potential function $F(x,y) = x^2e^y + 3xy + 2y$. 
+    potential function $F(x,y) = x^2e^y + 3xy + 2x + y$. 
     Use this information to compute the line integral 
     of $\vec f$ along the line $C$ parametrized by
 $\vec r(t) = \vector{2+t, 3+2t}, \quad 0 \leq t \leq 1$.\\
@@ -316,7 +318,7 @@ We have
 \begin{align*}
     \int_C \vec f(x,y) \dotp d\vec r &= \int_C \grad F(x,y) \dotp d\vec r \\
      &= F(3, 5) - F(2, 3) \\
-     &= \left[(3)^2(5)^2 + (3)e^5 + 5\right] - \left[(2)^2(3)^2 + (2)e^3 + 3\right] \\
+     &= \left[9e^5 + 56\right] - \left[4e^3 + 25\right] \\
      &=  9e^5 - 4e^3 + 31
 \end{align*}
 \end{problem}
@@ -362,17 +364,31 @@ corollary to the Fundamental Theorem of Line Integrals to conclude that
     $Q(x,y) = -\frac{GMy}{(x^2+y^2)^{3/2}}$. 
     Thus, $P_y(x,y) = \frac{3GMxy}{(x^2+y^2)^{5/2}}$ and 
     $Q_x(x,y) = \frac{3GMxy}{(x^2+y^2)^{5/2}}$ (verify). 
-    Since $P_y = Q_x$, we can conclude that $\vec f(x,y)$ is a 
-    conservative vector field. \\
+    Since $P_y = Q_x$, we could conclude that $\vec f(x,y)$ is a 
+    conservative vector field if its domain were simply connected. However, the domain of $\vec f$ is $\R^2 \setminus \{(0,0)\}$ which is not simply connected.
+    Nevertheless, we can show that $\vec f$ is conservative by finding a potential function $F(x,y)$ such that $\grad F = \vec f$.\\
+    We have $F_x(x,y) = P(x,y)$ and $F_y(x,y) = Q(x,y)$. Integrating $P(x,y)$ with respect to $x$ gives
+    \[
+    F(x,y) = \int P(x,y)\, dx = \int -\frac{GMx}{(x^2+y^2)^{3/2}}\, dx
+    \]
+    Using the substitution $u = x^2 + y^2$, we have $du = 2x\, dx$ and so
+    \[F(x,y) = \int -\frac{GM}{2u^{3/2}}\, du = \frac{GM}{\sqrt{x^2+y^2}} + h(y)\]
+    To determine $h(y)$, we differentiate $F(x,y)$ with respect to $y$ and set the result equal to $Q(x,y)$:
+    \[F_y(x,y) = -\frac{GMy}{(x^2+y^2)^{3/2}} + h'(y) = Q(x,y) = -\frac{GMy}{(x^2+y^2)^{3/2}}\]
+    This gives $h'(y) = 0$ and so $h(y) = C$ where $C$ is any constant. Thus, we have found a potential function for the gravitational vector field
+    \[F(x,y) = \frac{GM}{\sqrt{x^2+y^2}} + C\]
     Thus, there exists a potential function $F(x,y)$ such that $\grad F = \vec f$.
     Since the curve is closed, we can apply the 
     corollary to the Fundamental Theorem of Line Integrals to conclude that
-    \[\int_C \vec f(x,y) \dotp d\vec r = 0\]    
+    \[\int_C \vec f(x,y) \dotp d\vec r = 0\] 
+    as long as the curve does not pass through or contain the origin in its interior.   
 \end{example}
 
 \begin{remark}
 The potential function for the gravitational vector field is given by
-\[F(x,y) = -\frac{GM}{\sqrt{x^2+y^2}}\]
+\[
+F(x,y) = \frac{GM}{\sqrt{x^2+y^2}}
+\]
 \end{remark}
 
 \begin{remark}
@@ -386,7 +402,7 @@ The potential function for the gravitational vector field is given by
     \item[a)] Recall that the potential function for the 
     gravitational vector field is given by:
     \[
-    F(x,y) = -\frac{GM}{\sqrt{x^2+y^2}}
+    F(x,y) = \frac{GM}{\sqrt{x^2+y^2}}
     \]
     Verify that $\grad F = \vec f$ where
     \[
