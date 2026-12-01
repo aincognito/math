@@ -118,27 +118,28 @@ Thus, $F(x,y) = \answer{x^2\sin y}+ C$ where $C$ is any constant.
 
 \begin{example}[example 2]
 Determine if the vector field 
-$\vec f(x,y) = \vector{2x^2y + xe^y + 1, 2xy^2 + e^y}$ is 
+$\vec f(x,y) = \vector{2xy^2 + e^y + 1, 2x^2y + xe^y}$ is 
 conservative, and if so, find the potential function, $F(x,y)$.\\
-We have $P(x,y) = 2x^2y + xe^y + 1$ and $Q(x,y) = 2xy^2 + e^y$. 
+We have $P(x,y) = 2xy^2 + e^y + 1$ and $Q(x,y) = 2x^2y + xe^y$. 
 Thus, $P_y(x,y) = 4xy + e^y$ and $Q_x(x,y) = 4xy + e^y$
-Since $P_y = Q_x$ for all $(x,y)$ in the plane, we can conclude that $\vec f(x,y)$ is a conservative vector field.\\
+Since $P_y = Q_x$ for all $(x,y)$ in the plane, we can conclude 
+that $\vec f(x,y)$ is a conservative vector field.\\
 Next, we determine the potential function $F(x,y)$.  
 Since $F_y(x,y) = Q(x,y)$, we can try integrating $Q(x,y)$ with respect to $y$.
 We have
 \[
-F(x,y) = \int Q(x,y)\, dy = \int 2xy^2 + e^y\, dy = x^2y^2 + xe^y + h(x)
+F(x,y) = \int Q(x,y)\, dy = \int \left[2x^2y + xe^y\right]\, dy = x^2y^2 + xe^y + h(x)
 \]
 Note that the usual constant of integration has been replaced by a function of $x$.
-This is because the variable $x$ is considered constant with respect to $y$.\\
+This is because the variable $x$ is considered constant in this integral.\\
 To complete the construction of the potential function, 
-we must determine this function $h(x)$. 
+we must determine $h(x)$. 
 To this end, we note that $F_x$ must equal $P(x,y)$.
 Setting these equal yields
 \[
-    2x^2y + xe^y + h'(x) = 2x^2y + xe^y + 1
+    2xy^2 + e^y + h'(x) = 2xy^2 + e^y + 1
 \]
-This gives $h'(x) = 1$ and so $h(x) = x + C$ where $C$ is any constant.
+This gives $h'(x) = 1$ and so $h(x) = \int 1 \, dx = x + C$ where $C$ is any constant.
 We now have a formula for the potential function:
 \[
 F(x,y) = x^2y^2 + xe^y + x + C
@@ -301,20 +302,20 @@ We have
 
 \begin{example}[example 5]
 Compute the line integral of the vector field 
-$\vec f(x,y) = \vector{2xy^2 + e^y, 2x^2y + xe^y + 1}$ along the 
+$\vec f(x,y) = \vector{2xy^2 + e^y +1, 2x^2y + xe^y}$ along the 
 curve $C$ parametrized by
 \[\vec r(t) = \vector{2t^2, t^3}, \quad 0 \leq t \leq 1\]
 In example 2, we determined that $\vec f$ is a conservative vector field with 
-potential function $F(x,y) = x^2y^2 + xe^y + y$. 
+potential function $F(x,y) = x^2y^2 + xe^y + x$. 
 By the Fundamental Theorem of Line Integrals, we need only evaluate the 
 potential function at the endpoints of $C$.
 The endpoints of $C$ are $\vec r(0) = \vector{0, 0}$ and $\vec r(1) = \vector{2, 1}$. 
 \begin{align*}
 \int_C \vec f(x,y) \dotp d\vec r &= \int_C \grad F(x,y) \dotp d\vec r \\
 &= F(2, 1) - F(0, 0) \\
-&= \left[(2^2)(1^2) + (2)e^1 + 1\right]  - \left[(0^2)(0^2) + (0)e^0 + 0\right] \\
-&= 4 + 2e + 1 - 0 \\
-&= 5 + 2e
+&= \left[(2^2)(1^2) + (2)e^1 + 2\right]  - \left[(0^2)(0^2) + (0)e^0 + 0\right] \\
+&= 4 + 2e + 2 - 0 \\
+&= 6 + 2e
 \end{align*}
 \end{example}
 
@@ -399,7 +400,7 @@ corollary to the Fundamental Theorem of Line Integrals to conclude that
     Since the curve is closed, we can apply the 
     corollary to the Fundamental Theorem of Line Integrals to conclude that
     \[\int_C \vec f(x,y) \dotp d\vec r = 0\] 
-    as long as the curve does not pass through or contain the origin in its interior.   
+    as long as the curve does not pass through the origin.   
 \end{example}
 
 \begin{remark}
