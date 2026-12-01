@@ -202,6 +202,15 @@ containing $C$ in its interior. Then
 \]
 \end{theorem}
 
+\begin{remark}
+    This theorem is particularly useful because it allows us to compute line 
+    integrals of conservative vector fields without explicitly parameterizing 
+    the curve or computing the integral directly. All we need to do is evaluate the 
+    potential function at the endpoints of the curve. A major implication of this result
+    is that the line integral of a conservative vector field is independent of the
+    path taken between the endpoints of the curve.
+\end{remark}
+
 \begin{proof}
 \begin{align*}
 \int_C \grad F(x,y) \dotp d\vec r &= 
@@ -324,7 +333,7 @@ We have
     \int_C \vec f(x,y) \dotp d\vec r &= \int_C \grad F(x,y) \dotp d\vec r \\
      &= F(3, 5) - F(2, 3) \\
      &= \answer{9e^5 + 56} - \answer{4e^3 + 25} \\
-     &=  =\answer{9e^5 - 4e^3 + 31}
+     &= \answer{9e^5 - 4e^3 + 31}
 \end{align*}
 \end{problem}
 
