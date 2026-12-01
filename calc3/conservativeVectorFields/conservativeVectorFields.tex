@@ -287,17 +287,15 @@ We have
     field $\vec f(x,y) = \vector{2x\sin y, x^2\cos y}$ is conservative with 
     potential function $F(x,y) = x^2\sin y$. 
     Use this information to compute the line integral 
-    of $\vec f$ along the curve $C$ parametrized by
-$\vec r(t) = \vector{t^2, t^3}, \quad 0 \leq t \leq 1$.\\
-The endpoints of $C$ are $\vec r(0) = \vector{0, 0}$ and $\vec r(1) = \vector{1, 1}$.\\
-We have
-\begin{align*}
-    \int_C \vec f(x,y) \dotp d\vec r &= \int_C \grad F(x,y) \dotp d\vec r \\
-     &= F(1, 1) - F(0, 0) \\
-     &= \left[(1)^2\sin(1)\right] - \left[(0)^2\sin(0)\right] \\
-     &= \sin(1) - 0 \\
-     &= \sin(1)
-\end{align*}
+    of $\vec f$ along any curve $C$ with inital point $(1, \pi/2)$ and
+    terminal point $(2, 3\pi/2)$.\\
+    True or False:The line integral of a conservative vector 
+    field (in a simply connected open region) is independent 
+    of the path taken between the endpoints. \wordChoice{[correct]{True}{False}}\\
+    At the endpoints, the potential function is:\\
+    $F(1, \pi/2) = \answer{1}$ and $F(2, 3\pi/2) = \answer{-4}$\\
+    By the Fundamental Theorem of Line Integrals:\\
+    \[\int_C \vec f(x,y) \dotp d\vec r = \answer{-5}\]
 \end{problem}
 
 
@@ -327,11 +325,12 @@ The endpoints of $C$ are $\vec r(0) = \vector{0, 0}$ and $\vec r(1) = \vector{2,
     Use this information to compute the line integral 
     of $\vec f$ along the line $C$ parametrized by
 $\vec r(t) = \vector{2+t, 3+2t}, \quad 0 \leq t \leq 1$.\\
-The endpoints of $C$ are $\vec r(0) = \vector{\answer{2}, \answer{3}}$ and $\vec r(1) = \vector{\answer{3}, \answer{5}}$.\\
+The endpoints of $C$ are $\vec r(0) = \vector{\answer{2}, \answer{3}}$ 
+and $\vec r(1) = \vector{\answer{3}, \answer{5}}$.\\
 We have
 \begin{align*}
     \int_C \vec f(x,y) \dotp d\vec r &= \int_C \grad F(x,y) \dotp d\vec r \\
-     &= F(3, 5) - F(2, 3) \\
+     &= F\answer{(3, 5)} - F\answer{(2, 3)} \\
      &= \answer{9e^5 + 56} - \answer{4e^3 + 25} \\
      &= \answer{9e^5 - 4e^3 + 31}
 \end{align*}
@@ -341,10 +340,10 @@ We have
 \begin{example}[Example 6]
 Show that the integral of the vector field $\vec f(x,y) = \vector{y, x}$ around
 the unit circle is zero.\\
-The vector field $\vec f(x,y) = \vector{y, x}$ is defined on all of $\R^2$ and has continuous
-partial derivatives. Moreover,
+The vector field $\vec f(x,y) = \vector{y, x}$ is defined on all of $\R^2$ and 
+has continuous partial derivatives. Moreover,
 $P_y(x,y) = Q_x(x,y) = 1$. Since $P_y = Q_x$, 
-we can conclude that $\vec f(x,y)$ is a conservative vector field.\\
+we can conclude that $\vec f(x,y)$ is a conservative vector field on $\R^2$.\\
 Thus, there exists a potential function $F(x,y)$ such that $\grad F = \vec f$. 
 Since the unit circle is a closed curve, we can apply the 
 corollary to the Fundamental Theorem of Line Integrals to conclude that
@@ -353,7 +352,7 @@ corollary to the Fundamental Theorem of Line Integrals to conclude that
 
 \begin{problem}(Problem 6)
     Show that the integral of the following vector fields around
-    the unit circle is zero:
+    any circle is zero:
     \begin{enumerate}
     \item[a)]$\vec f(x,y) = \vector{y^2 - x, 2xy}$
     \item[b)]$\vec f(x,y) = \vector{12xy, 6x^2 + 2y^2}$
@@ -363,7 +362,7 @@ corollary to the Fundamental Theorem of Line Integrals to conclude that
     \begin{hint}
     All four vector fields are defined on all of $\R^2$, 
     so we can use the criterion $P_y = Q_x$ to determine if the 
-    vector field is conservative.
+    vector field is conservative on $\R^2$.
     \end{hint}
 \end{problem}
 
