@@ -163,7 +163,7 @@ Thus, $F(x,y) = \answer{x^2e^y + 3xy + 2x + y}+ C$ where $C$ is any constant.
 
 
 \begin{example}[Example 3]
-    The vector field $\vec f(x,y) = \vector{-y, x}$ is associated with 
+    The vector field \( \vec f(x,y) = \vector{-y, x} \) is associated with 
     rotational flow in the counter-clockwise direction. Show that it is not conservative.\\
     We have $P(x,y) = -y$ and $Q(x,y) = x$. Thus, $P_y(x,y) = -1$ and $Q_x(x,y) = 1$. 
     Since $P_y \neq Q_x$, we can conclude that $\vec f(x,y)$ is not a 
@@ -171,7 +171,7 @@ Thus, $F(x,y) = \answer{x^2e^y + 3xy + 2x + y}+ C$ where $C$ is any constant.
 \end{example}
 
 \begin{problem}(Problem 3a)
-    The vector field $\vec f(x,y) = \vector{y, -x}$ is associated with 
+    The vector field \( \vec f(x,y) = \vector{y, -x} \) is associated with 
     rotational flow in the clockwise direction. Is this vector field conservative?\\
     $P_y(x,y) = \answer{1}$ and $Q_x(x,y) = \answer{-1}$. 
     Since $P_y \neq Q_x$, we can conclude that $\vec f(x,y)$ is 
@@ -179,7 +179,7 @@ Thus, $F(x,y) = \answer{x^2e^y + 3xy + 2x + y}+ C$ where $C$ is any constant.
 \end{problem}
 
 \begin{problem}(Problem 3b)
-    Is the vector field $\vec f(x,y) = \vector{x^2y, xy^2}$ conservative?\\
+    Is the vector field \( \vec f(x,y) = \vector{x^2y, xy^2} \) conservative?\\
     $P_y(x,y) = \answer{x^2}$ and $Q_x(x,y) = \answer{y^2}$. 
     Since $P_y \neq Q_x$, we can conclude that $\vec f(x,y)$ is 
     \wordChoice{\choice[correct]{conservative}\choice{not conservative}} 
@@ -240,15 +240,15 @@ Thus, by the Fundamental Theorem of Line Integrals,
 
 \begin{example}[Example 4]
     In example 1, we determined that the vector 
-    field $\vec f(x,y) = \vector{2xy, x^2 + y}$ is conservative with 
-    potential function $F(x,y) = x^2y + \frac{y^2}{2}$. 
+    field \( \vec f(x,y) = \vector{2xy, x^2 + y} \) is conservative with 
+    potential function \( F(x,y) = x^2y + \frac{y^2}{2} \). 
     Use this information to compute the line integral 
-    of $\vec f$ along the curve $C$ parametrized by
-$\vec r(t) = \vector{t^2, t^3}, \quad 1 \leq t \leq 2$.\\
+    of \( \vec f \) along the curve \( C \) parametrized by
+\( \vec r(t) = \vector{t^2, t^3}, \quad 1 \leq t \leq 2 \).\\
 By the Fundamental Theorem of Line Integrals, 
 we do not need to compute the line integral directly. 
-Instead, we can evaluate the potential function at the endpoints of $C$
-which are $\vec r(1) = \vector{1, 1}$ and $\vec r(2) = \vector{4, 8}$.\\ 
+Instead, we can evaluate the potential function at the endpoints of \( C \)
+which are \( \vec r(1) = \vector{1, 1} \) and \( \vec r(2) = \vector{4, 8} \).\\ 
 We have
 \begin{align*}
     \int_C \vec f(x,y) \dotp d\vec r &= \int_C \grad F(x,y) \dotp d\vec r \\
@@ -262,12 +262,12 @@ We have
 
 \begin{problem}(Problem 4a)
     In problem 1a, we determined that the vector 
-    field $\vec f(x,y) = \vector{y^2 +2xy, x^2 + 2xy}$ is conservative with 
-    potential function $F(x,y) = xy^2 + x^2y$. 
+    field \( \vec f(x,y) = \vector{y^2 +2xy, x^2 + 2xy} \) is conservative with 
+    potential function \( F(x,y) = xy^2 + x^2y \). 
     Use this information to compute the line integral 
-    of $\vec f$ along the curve $C$ parametrized by
-$\vec r(t) = \vector{t^2, t^3}, \quad 0 \leq t \leq 1$.\\
-The endpoints of $C$ are $\vec r(0) = \vector{0, 0}$ and $\vec r(1) = \vector{1, 1}$.\\
+    of \( \vec f \) along the curve \( C \) parametrized by
+\( \vec r(t) = \vector{t^2, t^3}, \quad 0 \leq t \leq 1 \).\\
+The endpoints of \( C \) are \( \vec r(0) = \vector{0, 0} \) and \( \vec r(1) = \vector{1, 1} \).\\
 We have
 \begin{align*}
     \int_C \vec f(x,y) \dotp d\vec r &= \int_C \grad F(x,y) \dotp d\vec r \\
@@ -285,16 +285,16 @@ We have
 
 \begin{problem}(Problem 4b)
     In problem 1b, we determined that the vector 
-    field $\vec f(x,y) = \vector{2x\sin y, x^2\cos y}$ is conservative with 
-    potential function $F(x,y) = x^2\sin y$. 
+    field \( \vec f(x,y) = \vector{2x\sin y, x^2\cos y} \) is conservative with 
+    potential function \( F(x,y) = x^2\sin y \). 
     Use this information to compute the line integral 
-    of $\vec f$ along any curve $C$ with inital point $(1, \pi/2)$ and
-    terminal point $(2, 3\pi/2)$.\\
+    of \( \vec f \) along any curve \( C \) with inital point \( (1, \pi/2) \) and
+    terminal point \( (2, 3\pi/2) \).\\
     True or False:The line integral of a conservative vector 
     field (in a simply connected open region) is independent 
     of the path taken between the endpoints. \wordChoice{[correct]{True}{False}}\\
     At the endpoints, the potential function is:\\
-    $F(1, \pi/2) = \answer{1}$ and $F(2, 3\pi/2) = \answer{-4}$\\
+    \( F(1, \pi/2) = \answer{1} \) and \( F(2, 3\pi/2) = \answer{-4} \)\\
     By the Fundamental Theorem of Line Integrals:\\
     \[\int_C \vec f(x,y) \dotp d\vec r = \answer{-5}\]
 \end{problem}
