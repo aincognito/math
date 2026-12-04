@@ -44,11 +44,11 @@ and the length of the curve is approximately
 \[
 = \sum_{i = 1}^n \sqrt{\left(\frac{\Delta x_i}{\Delta t}\right)^2 + \left(\frac{\Delta y_i}{\Delta t}\right)^2 + \left(\frac{\Delta z_i}{\Delta t}\right)^2}\, \Delta t
 \]
-applying the Mean Value Theorem to each ratio in the radicand gives
+Applying the Mean Value Theorem to each ratio in the radicand gives the Riemann sum:
 \[
 = \sum_{i = 1}^n \sqrt{x'(t_i^*)^2 + y'(t_i^{**})^2 + z'(t_i^{***})^2} \,\Delta t
 \]
-where $t_i^*, t_i^{**}, t_i^{***} \in [t_{i-1}, t_i]$.\\
+where the sample points \(t_i^*, t_i^{**}\) and \( t_i^{***}\) are in the interval \([t_{i-1}, t_i]\).\\
 Taking the limit as $n \to \infty$ gives the arc length formula in the definition:
 \[
 \lim_{n \to \infty} \sum_{i = 1}^n \sqrt{x'(t_i^*)^2 + y'(t_i^{**})^2 + z'(t_i^{***})^2} \,\Delta t  = \int_a^b \sqrt{x'(t)^2 + y'(t)^2 +z'(t)^2}\, dt  = \int_a^b |\vec r\,'(t)|\, dt
@@ -80,7 +80,8 @@ The form
 \[
 L = \int_a^b |\vec r\,'(t)| \, dt
 \]
-has a nice physical interpretation.  If $\vec r(t)$ represents the path of a particle, then $|\vec r\,'(t)|$ represents the speed of the particle and
+has a nice physical interpretation.  If $\vec r(t)$ represents the path of a particle, 
+then $|\vec r\,'(t)|$ represents the speed of the particle at time \(t\), and
 the integrand then reflects the basic formula ``distance equals rate times time".
 \end{remark}
 
