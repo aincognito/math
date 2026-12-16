@@ -18,7 +18,8 @@ We will define, create and interpret generating functions.
 
 \section{Generating Functions}
 
-An infinite sequence, $a_0, a_1, a_2, ... $, can be associated with an infinite series
+An infinite sequence, $a_0, a_1, a_2, ... $, can be associated with 
+an infinite series
 \[
     \sum_{k=0}^\infty a_k x^k = a_0 + a_1 x + a_2 x^2 + \cdots
 \]
@@ -31,7 +32,8 @@ Given a sequence $a_0, a_1, a_2, ...$, the function
 g(x) = \sum_{k=0}^\infty a_k x^k = a_0 + a_1 x + a_2 x^2 + \cdots
 \]
 is called the \textbf{generating function} of the sequence.
-If the sequence is finite: $a_0, a_1, ..., a_n$, then its generating function is the polynomial
+If the sequence is finite: $a_0, a_1, ..., a_n$, then its generating function 
+is the polynomial
 \[
 g(x) = \sum_{k=0}^n a_k x^k = a_0 + a_1 x + a_2 x^2 + \cdots + a_n x^n
 \]
@@ -40,10 +42,11 @@ g(x) = \sum_{k=0}^n a_k x^k = a_0 + a_1 x + a_2 x^2 + \cdots + a_n x^n
 \begin{remark}
 In this section, we prefer to start our sequence with the term denoted $a_0$ rather than $a_1$ so as to 
 align the subscript in the generating function with the power of $x$. 
-In particular, the tern $f_0 = 0$ is added to the Fibonacci sequence.
+In particular, the term $f_0 = 0$ is added to the Fibonacci sequence.
 \end{remark}
 
-Before presenting examples of generating functions, it is important for us to recall two specific examples of power series.
+Before presenting examples of generating functions, 
+it is important for us to recall two specific examples of power series.
 The first is the geometric power series
 \[
 \frac{1}{1-x} = \sum_{k=0}^\infty x^k = 1 + x + x^2 + \cdots
@@ -52,6 +55,7 @@ and the second is the Maclaurin series for the exponential function
 \[
 e^x =  \sum_{k=0}^\infty \frac{x^k}{k!} = 1 + x + \frac{x^2}{2!} + \cdots
 \]
+This equation is the key to exponential generating functions in the next section.
 In the context of generating functions, we focus on the relationship between the series and its sequence of coefficients
  rather than on the interval of convergence.
 
@@ -61,7 +65,7 @@ Find the generating function for the sequence
 \[
 1, 0, 1, 0, 1, \cdots
 \]
-and write it in a compact form.\\
+and write it in a compact form using sigma notation.\\
 The generating function for this sequence is 
 \[
 g(x) = 1 + 0x + 1x^2 + 0x^3 + 1x^4 + \cdots = 1 + x^2 + x^4 + \cdots
@@ -148,9 +152,9 @@ d) $2, 0, \frac{2}{2!}, 0 , \frac{2}{4!}, 0,  ...$
 The next example investigates the relationship between generating functions and solutions to combinatorial problems.
 
 \begin{example}[example 3]
-Flip a coin and consider the function $g(x) = 1+x$.  The coefficient of $x^k, k = 0,1$ represents the number ways of 
-obtaining $k$ ``heads". Now flip the coin twice and consider the function $g_2(x) = (1+x)^2 = 1 + 2x + x^2$.
-Note that there is one way to get zero heads: TT. There are two ways to get one heads, HT and TH, 
+Flip a coin and consider the function $g(x) = 1+x$.  The coefficient of $x^k, k = 0,1$ represents the number of ways to 
+obtain $k$ ``heads". Now flip the coin twice and consider the function $g_2(x) = (1+x)^2 = 1 + 2x + x^2$.
+Note that there is one way to get zero heads: TT. There are two ways to get one head, HT and TH, 
 and there is one way to get two heads, HH. Thus, the function $g_2(x)$ encodes then number of ways to 
 get $k$ heads in two flips of the coin, 
 where $k = 0, 1, 2$.
@@ -179,7 +183,7 @@ Now roll the die twice and consider the sum. It can be $2, 3, 4, ..., 11, 12$. S
 \[
 g_2(x) = x^2 + 2x^3 + 3x^4 + 4x^5 + 5x^6 + 6x^7 + 5x^8 + 4x^9+ 3x^{10} + 2x^{11} + x^{12} \;\;\; \text{(verify)}
 \]
-The coefficient of $x^k$ in $g_2(x)$ gives the number of ways of rolling a sum of $k$ (verify).
+The coefficient of $x^k$ in $g_2(x)$ gives the number of ways to obtain a sum of $k$ (verify).
 \end{example}
 
 \begin{problem}(problem 4)
