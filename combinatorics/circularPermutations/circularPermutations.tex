@@ -26,28 +26,28 @@ that are arranged in a circle.
 \end{definition}
 
 Rotating the circle does not change the circular permutation.  For example,
-
+\begin{image}
 \begin{tikzpicture}
-\draw (0,0) circle (1cm);
+\draw (0,0) circle (0.7cm);
 \node at (0,1) {A};
-\node at (1,0) {B};
-\node at (0,-1) {C};
+\node at (0.866,-0.5) {B};
+\node at (-0.866,-0.5) {C};
 \end{tikzpicture}
-\quad \text{and} \quad
+\quad\textbf{and}\quad
 \begin{tikzpicture}
-\draw (0,0) circle (1cm);
+\draw (0,0) circle (0.7cm);
 \node at (0,1) {B};
-\node at (1,0) {C};
-\node at (0,-1) {A};
+\node at (0.866,-0.5) {C};
+\node at (-0.866,-0.5) {A};
 \end{tikzpicture}
-\quad \text{and} \quad
+\quad\textbf{and}\quad
 \begin{tikzpicture}
-\draw (0,0) circle (1cm);
+\draw (0,0) circle (0.7cm);
 \node at (0,1) {C};
-\node at (1,0) {A};
-\node at (0,-1) {B};
+\node at (0.866,-0.5) {A};
+\node at (-0.866,-0.5) {B};
 \end{tikzpicture}
-
+\end{image}
 are all the same circular permutation of the objects A, B and C.
 
 Since rotation does not change the circular permutation, all positions on the 
