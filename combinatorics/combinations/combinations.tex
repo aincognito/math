@@ -21,15 +21,20 @@ We define and enumerate combinations.
 
 
 \begin{definition}[Combination]
-A combination is a selection of objects in which the order of selection is unimportant.
+A combination is a selection of objects in which the order of selection is 
+unimportant.
 \end{definition}
 
-Combinations are counted by counting permutations and then dividing appropriately.
+Combinations are counted by counting permutations and then dividing 
+appropriately.
 
 
 \begin{example}[example 1]
-In how many ways can a 6 person committee be formed from a department of 30 faculty members?\\
-The order in which the members are selected is not important, so the answer is the number of combinations of 30 objects taken 6 at a time, denoted $C(30,6)$.  To count this, we note that each 6 person committee can have its members permuted in $6!$ ways. Thus $6! \cdot C(30,6) = P(30,6)$.  Hence,
+In how many ways can a 6 person committee be formed from a department 
+of 30 faculty members?\\
+The order in which the members are selected is not important, so the 
+answer is the number of combinations of 30 objects taken 6 at a time, 
+denoted $C(30,6)$.  To count this, we note that each 6 person committee can have its members permuted in $6!$ ways. Thus $6! \cdot C(30,6) = P(30,6)$.  Hence,
 \[
 C(30,6) = \binom{30}{6} = \frac{P(30,6)}{6!} = \frac{30!}{6!24!} = 593,775
 \]
@@ -57,7 +62,7 @@ C(n,k) = \binom{n}{k} = \frac{P(n,k)}{k!} = \frac{n!}{k!(n-k)!}
 Each combination of the $k$ objects selected from a set of $n$ distinct objects 
 corresponds to $k!$ permutations of those $k$ objects.  
 This is because there are $k!$ ways to permute the $k$ selected objects.
-Thus the number of permutations, $P(n,k)$ is $k!$ times greater than the 
+Thus, the number of permutations, $P(n,k)$ is $k!$ times greater than the 
 number of combinations, $C(n,k)$. Since we know the number of permutations is 
 \[
 P(n,k) = \frac{n!}{(n-k)!}
@@ -108,15 +113,21 @@ How many line-ups are possible (without regard to position)? $\; \answer{100947}
 
 
 \begin{example}[example 5]
-How many subsets of size $k$ can be made from a set containing $n$ elements ($k\leq n$)?\\
+How many subsets of size $k$ can be made from a set 
+containing $n$ elements ($k\leq n$)?\\
 \end{example}
 
 
 \begin{problem}(problem 5)
-How many subsets of size $n-k$ can be made from a set containing $n$ elements ($k\leq n$)?\\
+How many subsets of size $n-k$ can be made from a set 
+containing $n$ elements ($k\leq n$)?\\
 How does this answer differ from the answer to the example above?\\
 \end{problem}
 
+Example 5 and Problem 5 are related to the combinatorial identity
+\[
+C(n,k) = C(n,n-k)
+\]
 
 \begin{example}[example 6]
 A box of crayons contains 64 different colors.  In how many ways can Jack select
