@@ -25,8 +25,39 @@ A circular permutation of selection of objects placed in a circular
 arrangement in a particular order.
 \end{definition}
 
+Rotating the circle does not change the circular permutation.  For example,
+\[
+\begin{array}{c}
+\begin{tikzpicture}
+\draw (0,0) circle (1cm);
+\node at (0,1) {A};
+\node at (1,0) {B};
+\node at (0,-1) {C};
+\end{tikzpicture}
+\end{array}
+\quad \text{and} \quad
+\begin{array}{c}
+\begin{tikzpicture}
+\draw (0,0) circle (1cm);
+\node at (0,1) {B};
+\node at (1,0) {C};
+\node at (0,-1) {A};
+\end{tikzpicture}
+\end{array}
+\quad \text{and} \quad
+\begin{array}{c}
+\begin{tikzpicture}
+\draw (0,0) circle (1cm);
+\node at (0,1) {C};
+\node at (1,0) {A};
+\node at (0,-1) {B};
+\end{tikzpicture}
+\end{array}
+\]
+are all the same circular permutation of the objects A, B and C.
 
-In a circular permutation, all positions on the circle are considered equivalent. 
+Since rotation does not change the circular permutation, all positions on the 
+circle are considered equivalent. 
 Thus, the position of an object
 is solely determined by its position relative to the other objects. 
 By contrast, the objects in ordinary permutations have 
@@ -47,27 +78,37 @@ This can be done $C(n,k)$ ways.\\
 Second, we arrange the $k$ objects in a circle and use the FPC. 
 When the first object is placed in the circle, all of the positions are 
 equivalent, so there is only 1 choice. Once the first object is placed, 
-the remaining positions in the circle become distinct.  
-Hence, there are $k-1$ choices for the position of the second object in the 
-circle, $k-2$ choices for the third object, and so on. 
-Thus, the number of ways to arrange the $k$ objects in a circle  is $(k-1)!$.
+each of the remaining positions in the circle are different relative to 
+the first object.  
+The second object can be placed in any one of the 
+remaining $k-1$ positions each leading to a different circular permutation.
+The third object can be placed in any one of the remaining $k-2$ positions,  
+and so on.  
+By the FPC, the number of ways to arrange the $k$ objects in a circle is $(k-1)!$.
 Finally, we multiply the number of ways to select the $k$ objects by the 
-number of ways to arrange them in a circle to obtain
+number of ways to arrange them in a circle to conclude that the number of circular 
+permutations of $k$ objects taken from a group of $n$ objects is
 \[
 C(n,k)\cdot (k-1)!
 \]
-To see that this is equal to $\frac{P(n,k)}{k}$, we note that 
-\[
-\frac{(k-1)!}{k!} = \frac{1}{k}
-\]
+To see that this is equal to $\frac{P(n,k)}{k}$, we have that 
+\begin{align*}
+C(n,k)\cdot (k-1)! &= \frac{n!}{k!(n-k)!} \cdot (k-1)!\\
+&= \frac{n!}{k(n-k)!}\\
+& = \frac{1}{k}\frac{n!}{(n-k)!}\\
+&= \frac{P(n,k)}{k}
+\end{align*}
+
 \end{proof}
 
 
 \begin{corollary}
-The number of circular permutations of $n$ objects (taken $n$ at a time) is $(n-1)!$
+The number of circular permutations of $n$ objects (taken $n$ at a time) 
+is $(n-1)!$
 \end{corollary}
 \begin{proof}
-Applying the proposition with $k = n$ yields that the number of such permutations is
+Applying the proposition with $k = n$ yields that the number of such 
+permutations is
 \[
 C(n,n)\cdot (n-1)! = (n-1)!
 \]

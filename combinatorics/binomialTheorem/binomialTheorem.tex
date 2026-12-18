@@ -16,8 +16,18 @@ We explore the Binomial Theorem.
 
 \maketitle
 
-
-
+Consider the expression $(x+y)^3$.  
+We can expand this expression by performing the multiplication:
+\begin{align*}
+(x+y)^3 &= (x+y)(x+y)(x+y)\\
+&= (x+y)(x^2 + 2xy + y^2)\\
+&= x^3 + 3x^2y + 3xy^2 + y^3
+\end{align*}
+Note the coefficient of the term $x^2y$ is 3, 
+which is the number of ways to choose 2 of the 3 factors 
+from which to select $x$. In other words, the coefficient of $x^2y$ is 
+the number of combinations of 3 objects taken 2 at a time, i.e., $C(3, 2) = 3$.
+We can generalize this observation to the following theorem.
 
 \begin{theorem}[Binomial Theorem]
 Let $n$ be a non-negative integer and $x, y \in \mathbb{R}$. Then
@@ -27,22 +37,28 @@ Let $n$ be a non-negative integer and $x, y \in \mathbb{R}$. Then
 \end{theorem}
 
 \begin{proof}
-Let $0 \leq k \leq n$ and consider the coefficient of the term $x^ky^{n-k}$ in the expansion of $(x+y)^n$.
+Let $0 \leq k \leq n$ and consider the coefficient of the 
+term $x^ky^{n-k}$ in the expansion of $(x+y)^n$.
 \[
 \underbrace{(x+y) (x+y) (x+y) \cdots (x+y) (x+y)}_{\mbox{n factors}}
 \]
-According to the distributive property, both terms in each factor multiply both of the terms in each of the other factors.
-Hence, the coefficient sought is the number of ways to select $k$ of the $x's$ 
-(and hence simultaneously $n-k$ of the $y's$) from the $n$ factors. 
-Since the order of the selection is not important, we seek the number of combinations of $n$ objects, 
+According to the distributive property, both terms in each factor multiply 
+both of the terms in each of the other factors.
+The coefficient of \(x^ky^{n-k}\) is the number of ways to choose 
+exactly \(k\) of the \(n\) factors 
+from which to select \(x\). From each of the remaining factors, we select \(y\). 
+Since the order of the selection is not important, 
+we seek the number of combinations of $n$ objects, 
 taken $k$ at a time, i.e., $C(n, k)$. 
 \end{proof}
 
 \begin{remark}
-The numbers $C(n,k) = \binom{n}{k}$ are sometimes referred to as binomial coefficients.
+The numbers $C(n,k) = \binom{n}{k}$ are sometimes referred to as 
+binomial coefficients.
 \end{remark}
 
-Pascal's Triangle contains the binomial coefficients arranged in a triangular array.
+Pascal's Triangle contains the binomial coefficients 
+arranged in a triangular array.
 
 \[
 \mbox{Pascal's Triangle}
@@ -69,7 +85,8 @@ From Pascal's Identity,
 \[
 \binom{n}{k} + \binom{n}{k+1} = \binom{n+1}{k+1},
 \]
-each number in the interior of the triangle is the sum of the two numbers above it.
+each number in the interior of the triangle is the sum of the two 
+numbers above it.
 Try to write the next 3 rows of Pascal's Triangle for yourself.
 Pascal's Triangle can be used to expand a  binomial expression.
 
@@ -98,9 +115,12 @@ Thus, the coefficient of $x^2y^3$ is
 \end{example}
 
 \begin{problem}(problem 2)\\
-a) Find the coefficient of $x^2y^3$ in the expansion of $(x-y)^5 \quad \answer{-10}$\\
-b) Find the coefficient of $x^3y^3$ in the expansion of $(2x-3y)^6 \quad \answer{-4320}$\\
-c) Find the coefficient of $x^4y^3$ in the expansion of $(2x-y)^7 \quad \answer{-560}$\\
+a) Find the coefficient of $x^2y^3$ in the expansion 
+of $(x-y)^5 \quad \answer{-10}$\\
+b) Find the coefficient of $x^3y^3$ in the expansion 
+of $(2x-3y)^6 \quad \answer{-4320}$\\
+c) Find the coefficient of $x^4y^3$ in the expansion 
+of $(2x-y)^7 \quad \answer{-560}$\\
 \end{problem}
 
 
@@ -188,7 +208,7 @@ Consider the function
 f(x) = (1+x)^n =\sum_{k=0}^n \binom{n}{k} x^k
 \]
 
-and it's derivative, 
+and its derivative, 
 \[
 f'(x) = n(1+x)^{n-1}= \sum_{k=0}^n k\binom{n}{k} x^{k-1} = \sum_{k=1}^n k\binom{n}{k} x^{k-1}
 \]
