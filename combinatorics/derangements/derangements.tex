@@ -26,6 +26,12 @@ The number of derangements of a set of $n$ elements is denoted by $D_n$.
 \end{definition}
 
 \begin{remark}
+In many applications, the objects have an initial arrangement, 
+and a derangement is a permutation in which none of the 
+objects appears in its original position. 
+
+\end{remark}
+\begin{remark}
 In its simplest form, a derangement of the set $S = \{1, 2, ..., n\}$ is a permutation of $S$ in 
 which the $1$ is not in the first position, the $2$ is not in the second position and so on.
 \end{remark}
@@ -152,13 +158,14 @@ The result follows by noting that there are $n-1$ possibilities for the choice o
 \end{proof}
 
 \begin{example}[example 3]
-Use the values $D_0 = 1$ and $D_1 = 0$ and the recursive formula for $D_n$ to compute $D_2, D_3, D_4$ and $D_5$.\\
+Use the values $D_0 = 1$ and $D_1 = 0$ and the recursive formula for $D_n$ to 
+compute $D_2, D_3, D_4$ and $D_5$.\\
 We have
 \begin{align*}
 D_2 &= (2-1)(D_0 + D_1) = 1\\
 D_3 &= (3-1)(D_1 + D_2) = 2(0+1) = 2\\
 D_4 &= (4-1)(D_2 + D_3) = 3(1+2) = 9\\
-D_5 &= (5-1)(D_4 + D_5) = 4(2+9) = 44\\
+D_5 &= (5-1)(D_3 + D_4) = 4(2+9) = 44\\
 \end{align*}
 \end{example}
 
@@ -168,28 +175,36 @@ Use the recursive formula to compute $D_6, D_7, D_8, D_9$ and $D_{10}$.
 \end{problem}
 
 \begin{example}[example 4] (The hat check problem)\\
-Suppose that $n$ people check their hats at an establishment and that, at closing time, the $n$ hats are returned at random to the $n$ people.
+Suppose that $n$ people check their hats at an establishment and that, 
+at closing time, the $n$ hats are returned at random to the $n$ people.
 What is the probability that no one receives their own hat?\\
-The total number of ways to return the $n$ hats to the $n$ people is $n!$ and since each of 
-these $n!$ permutations is equally likely as the hats at returned at random, the probability of 
-any particular permutation of the returned hats is $\frac{1}{n!}$. The probability that no one 
-receives their own hat is thus $D_n \cdot \frac{1}{n!} = \frac{D_n}{n!}$ since there are $D_n$ ways to return 
+The total number of ways to return the $n$ hats to the $n$ people is $n!$ and 
+since each of 
+these $n!$ permutations is equally likely as the hats are returned at random, 
+the probability of 
+any particular permutation of the returned hats is $\frac{1}{n!}$. 
+The probability that no one 
+receives their own hat is thus $D_n \cdot \frac{1}{n!} = \frac{D_n}{n!}$ since 
+there are $D_n$ ways to return 
 the $n$ hats so that no one receives their own hat.
 \end{example}
 
 \begin{problem}(problem 4)
-Find the limit as $n \to \infty$ of the probability in the hat check problem. $\;\; \answer{1/e}$
+Find the limit as $n \to \infty$ of the probability in the hat check 
+problem. $\;\; \answer{1/e}$
 \end{problem}
 
 \begin{problem}(problem 5)
-Seven people check their hats at an establishment. In how many ways can the hats be returned so that \\
+Seven people check their hats at an establishment. 
+In how many ways can the hats be returned so that \\
 a) no person receives their own hat? $\;\; \answer{1854}$\\
 b) at least one person receives their own hat? $\;\; \answer{3186}$\\
 c) at least two people receive their own hat? $\;\; \answer{1331}$\\
 d) exactly six people receive their own hat? $\;\; \answer{0}$\\
 \end{problem}
 
-There is a second, slightly simpler recursion formula for the derangement numbers that can be derived from the recursion 
+There is a second, slightly simpler recursion formula for the derangement 
+numbers that can be derived from the recursion 
 formula in the proposition above.
 
 \begin{problem}(problem 6)
@@ -197,16 +212,25 @@ Verify that the recursion relation
 \[
 D_n = nD_{n-1} + (-1)^n
 \]
-holds for $n=1, 2$ and $3$. Then, use mathematical induction to prove that it holds for all $n \geq 1$.
+holds for $n=1, 2$ and $3$. Then, use mathematical induction to prove that 
+it holds for all $n \geq 1$.
 \end{problem}
 
+\begin{remark}
+The recursion relation in problem 6 has an advantage
+over the previous recursion relation in that only one other derangement number
+is needed instead of two.  
+\end{remark}
+
 \begin{problem}(problem 7)
-Use the recursion relation in problem 6 and your result for $D_{10}$ from problem 3 to compute $D_{11}, D_{12}$
+Use the recursion relation in problem 6 and your result for $D_{10}$ from 
+problem 3 to compute $D_{11}, D_{12}$
 and $D_{13}$.
 \end{problem}
 
 
-Permutations can be partitioned into the number of objects which are not moved from their original position.
+Permutations can be partitioned into the number of objects which are not 
+moved from their original position.
 
 \begin{problem}(problem 8)
 Use a counting argument to establish the identity:

@@ -20,11 +20,16 @@ We use De Morgan's Law to enumerate sets.
 
 We begin by counting the number of elements in the union of two sets.
 \begin{definition}[Union]
-Given a sets $A$ and $B$, their union is defined as
+Given sets $A$ and $B$, their union is defined as
 \[
 A \cup B = \{x \,|\, x \in A \text{  or  } x \in B \}
 \]
 \end{definition}
+
+\begin{remark}
+The `or' in the definition of union is inclusive.  
+That is, if $x$ is in both $A$ and $B$, then $x$ is in $A \cup B$.
+\end{remark}
 
 \begin{image}
 \begin{tikzpicture}
@@ -40,7 +45,7 @@ A \cup B = \{x \,|\, x \in A \text{  or  } x \in B \}
 
 
 \begin{definition}[Intersection]
-Given a sets $A$ and $B$, their intersection is defined as
+Given sets $A$ and $B$, their intersection is defined as
 \[
 A \cap B = \{x \,|\, x \in A \text{  and  } x \in B \}
 \]
@@ -80,8 +85,9 @@ Case 1. ($x$ is in both)
 If $x$ is in both $A$ and $B$, then the right hand side of the formula accounts for $x$ twice, 
 once as an element of $A$ and again as an element of $B$. But then, since $x$ is in 
 both $A$ and $B$, $x$ is in their intersection, $A \cap B$.  
-The coefficient of $|A \cap B|$ being $-1$, $x$ is ``de-accounted" for once in the 
-right hand side of the formula.  In total, $x$ is accounted for twice and de-accounted for once, 
+The coefficient of $|A \cap B|$ being $-1$, $x$ is 
+subtracted once to correct for the double counting.  
+In total, $x$ is accounted for twice and subtracted once, 
 thereby accounting for it just once in total.\\
 Case 2. ($x$ is in $A$ only)
 If $x \in A$ but $x \notin B$, then the right hand side of the formula accounts 
@@ -290,29 +296,37 @@ How many non-negative integer solutions are there to the equation
 x_1 + x_2 + x_3 + x_4 + x_5 = 20
 \]
 if $x_1 \leq 4$ and $x_2 \leq 3$?\\
-With no restrictions on the variables (except that they be non-negative integers), 
-the total number of solutions is $C(24, 20)$ by the stars and bars method.
-Let $A$ be the set of all solutions which have $x_1 > 4$ and let $B$ be the set of all solutions with $x_2 > 3$.
+With no restrictions on the variables (except that they be non-negative 
+integers), the total number of solutions is $C(24, 20)$ by the stars 
+and bars method. Let $A$ be the set of all solutions which 
+have $x_1 > 4$ and let $B$ be the set of all solutions with $x_2 > 3$.
+Note that since $x_1$ and $x_2$ are non-negative integers, 
+the conditions $x_1 > 4$ and $x_2 > 3$ are equivalent 
+to $x_1 \geq 5$ and $x_2 \geq 4$, respectively.
 We wish to find $|A^c \cap B^c|$.
-De Morgan's Law, the Rule for Complements and the Inclusion-Exclusion Principle (for two sets) gives:
+De Morgan's Law, the Rule for Complements and the Inclusion-Exclusion 
+Principle (for two sets) gives:
 \begin{align*}
 |A^c \cap B^c| &= |(A \cup B)^c|\\
                &= |S| - |A\cup B|\\
                &= |S| - \Big(|A| + |B| - |A\cap B|\Big)\\
                &= |S| - |A| - |B| + |A\cap B|\\
 \end{align*}
-where $S$ is the set of all non-negative integer solutions. By letting $y_1 = x_1 -5$, we see that 
+where $S$ is the set of all non-negative integer solutions. 
+By letting $y_1 = x_1 -5$, we see that 
 the number of elements in the set $A$
 is the number of non-negative integer solutions to the equation:
 \[
 y_1 + x_2 + x_3 + x_4 + x_5 = 15
 \]
-which is $C(19, 15)$. By letting $y_2 = x_2 -4$, we see that the number of elements in the set $B$
+which is $C(19, 15)$. By letting $y_2 = x_2 -4$, we see that the 
+number of elements in the set $B$
 is the number of non-negative integer solutions to the equation:
 \[
 x_1 + y_2 + x_3 + x_4 + x_5 = 16
 \]
-which is $C(20, 16)$. Finally, by letting $y_1 = x_1 -5$ and $y_2 = x_2 -4$ we see that the number of 
+which is $C(20, 16)$. Finally, by letting $y_1 = x_1 -5$ 
+and $y_2 = x_2 -4$ we see that the number of 
 elements in the set $A \cap B$
 is the number of non-negative integer solutions to the equation:
 \[
@@ -325,7 +339,8 @@ x_1 + x_2 + x_3 + x_4 + x_5 = 20
 \]
 with $x_1 \leq 4$ and $x_2 \leq 3$ is
 \[
-|A^c \cap B^c| = \binom{24}{20} - \binom{19}{15} - \binom{20}{16} + \binom{15}{11} = 3270
+|A^c \cap B^c| = \binom{24}{20} - \binom{19}{15} - \binom{20}{16} + 
+\binom{15}{11} = 3270
 \]
 
 \end{example}
