@@ -23,11 +23,14 @@ Use combinatorial reasoning to establish the identity
 \[
 \binom{n}{k}  = \binom{n}{n-k}
 \]
-We will use bijective reasoning, i.e., we will show a one-to-one correspondence between objects to 
+We will use bijective reasoning, i.e., we will show a one-to-one 
+correspondence between objects to 
 conclude that they must be equal in number.
-Suppose a group of $n$ people is split into two groups. If the first group consists of $k$ people, 
+Suppose a group of $n$ people is split into two groups. 
+If the first group consists of $k$ people, 
 then the second group must consist of $n-k$ people and vice versa.
- Hence, groups of size $k$ and $n-k$ taken from a group of size $n$ must be equal in number. Thus
+ Hence, groups of size $k$ and $n-k$ taken from a group of size $n$ must 
+ be equal in number. Thus
 \[
 \binom{n}{k}  = \binom{n}{n-k}
 \]
@@ -43,31 +46,36 @@ Use combinatorial reasoning to establish Pascal's Identity:
 This identity is the basis for creating Pascal's triangle.\\
 To establish the identity we will use a double counting argument. 
 That is we will pose a counting problem and reason its 
-solution two different ways- one which yields the left-hand side of the identity and the other which
- yields the right-hand side. For the identity above, we begin with the right-hand 
- side since it is simpler.  The quantity
+solution two different ways- one which yields the left-hand side of the 
+identity and the other which
+ yields the right-hand side. For the identity above, we begin with the 
+ right-hand  side since it is simpler.  The quantity
  \[
  \binom{n+1}{k}
  \]
- counts the number of committees of $k$ people that can be selected from a group of $n+1$ people. 
- Hence, we must find another way of counting this same thing which yields the left-hand side. 
+ counts the number of committees of $k$ people that can be selected from a 
+ group of $n+1$ people. 
+ Hence, we must find another way of counting this same thing which yields 
+ the left-hand side. 
  Reason as follows. Regard one of the $n+1$ people as special. 
  Then the committee either contains the special person or it does not.
- The number of committees which contain the special person is 
+ The number of committees that contain the special person is 
  \[
  \binom{n}{k-1}
  \]
  since $k-1$ other committee members must be selected from the other $n$ people.
- Then, the number of committees which do not contain the special person is 
+ Then, the number of committees that do not contain the special person is 
  \[
  \binom{n}{k}
  \]
- since then entire $k$ person committee members must be selected from the other $n$ people.
+ since then entire $k$ person committee members must be selected from 
+ the other $n$ people.
  The total number of possible committees is thus
  \[
 \binom{n}{k-1} + \binom{n}{k}
 \]
-Since we have two different forms for the solution to the same problem, they must be equal:
+Since we have two different forms for the solution to the same problem, 
+they must be equal:
 \[
 \binom{n}{k-1} + \binom{n}{k} = \binom{n+1}{k}
 \]
@@ -75,15 +83,20 @@ and the identity is established.
 \end{example}
 
 \begin{example}[example 3]
-Use combinatorial reasoning to establish the identity
+Use combinatorial reasoning to establish the ``chaired committee''identity
 \[
 k \binom{n}{k} = n\binom{n-1}{k-1}
 \]
-The left-hand side represents the number of ways to select a committee of $k$ people from a group 
-of $n$ people times the number of ways to select one member from that committee to be the chair. 
-The right-hand side represents the number of ways to select one person from the group of $n$ to be the 
-chair of a committee times the number of ways to select $k-1$ other committee members from 
-the remaining $n-1$ people.  In either case, we are counting the number of ways to select 
+The left-hand side represents the number of ways to select a committee 
+of $k$ people from a group 
+of $n$ people times the number of ways to select one member from that 
+committee to be the chair. 
+The right-hand side represents the number of ways to select one person 
+from the group of $n$ to be the 
+chair of a committee times the number of ways to select $k-1$ other 
+committee members from 
+the remaining $n-1$ people.  In either case, we are counting the number 
+of ways to select 
 a chaired committee of $k$ people from a group of $n$ people.
 \end{example}
 
@@ -94,17 +107,23 @@ Use combinatorial reasoning to establish the identity
 \[
 \sum_{k=0}^n \binom{n}{k} = 2^n
 \]
-Let $S = \{1,2,3,...,n\}$. The number of subsets of $S$ can be counted in two different ways.
+Let $S = \{1,2,3,...,n\}$. The number of subsets of $S$ can be counted 
+in two different ways.
 First, we can use the Fundamental Principle of Counting element by element. 
 In a given subset, an element is either in it or not in it, giving 2 choices. 
-Creating the subset requires making this decision for each of the elements in the set. 
+Creating the subset requires making this decision for each of the elements 
+in the set. 
 The number of subsets that can be created (including the empty set) 
-is $2 \cdot 2 \cdot \ldots \cdot 2$ where there are $n$ factors of $2$ in the product.  
+is $2 \cdot 2 \cdot \ldots \cdot 2$ where there are $n$ factors of $2$ in 
+the product.  
 Hence, the number of possible subsets is $2^n$.
-On the other hand, we can create all the possible subsets of $S$ by partitioning them 
+On the other hand, we can create all the possible subsets of $S$ by 
+partitioning them 
 into groups of the same size.
-The number of subsets of $S$ of size $k$ is $\binom{n}{k}$ since we have to choose $k$ items from a 
-set of $n$ items without regard to the order of selection. Thus, the total number of possible 
+The number of subsets of $S$ of size $k$ is $\binom{n}{k}$ since we 
+have to choose $k$ items from a 
+set of $n$ items without regard to the order of selection. 
+Thus, the total number of possible 
 subsets is obtained by summing over all possible values of $k$:
 \[
 \sum_{k=0}^n \binom{n}{k}
@@ -121,15 +140,21 @@ Use combinatorial reasoning to establish the Hockey Stick Identity:
 \[
 \sum_{k=r}^{n}\binom{k}{r}=\binom{n+1}{r+1} %\qquad {\text{ for }}n,r\in \mathbb {N} ,\quad n\geq r
 \]
-The right-hand side counts the number of ways to form a committee of $r+1$ people from a group of $n+1$ people.
-To establish this identity we will double count this by assigning each of the $n+1$ people a unique 
-integer from $1$ to $n+1$ and then partitioning the committees according to the largest number 
+The right-hand side counts the number of ways to form a committee 
+of $r+1$ people from a group of $n+1$ people.
+To establish this identity we will double count this by assigning 
+each of the $n+1$ people a unique 
+integer from $1$ to $n+1$ and then partitioning the committees 
+according to the largest number 
 assigned among its members.
-Since there are $r+1$ members on the committee, the largest number assigned among the 
+Since there are $r+1$ members on the committee, the largest number 
+assigned among the 
 members in a particular committee ranges from $r+1$ to $n+1$.
-The number of committees that can be formed having largest number $k+1$ among its members
+The number of committees that can be formed having largest number $k+1$ among 
+its members
 is $\binom{k}{r}$ since we must choose
-$r$  members from those numbered $1$ to $k$ in addition to the member numbered $k+1$. 
+$r$  members from those numbered $1$ to $k$ in addition to the member 
+numbered $k+1$. 
 Since $k$ ranges 
 from $r$ to $n$ we have that the total number of possible committees is
 \[
@@ -150,7 +175,8 @@ Use combinatorial reasoning to establish the identity
 P(n,k) = k!\binom{n}{k}
 \]
 \begin{hint}
-Create the permutations by first creating a combination and then permuting the selected items
+Create the permutations by first creating a combination and then 
+permuting the selected items
 \end{hint}
 \end{problem}
 
@@ -163,7 +189,8 @@ Use combinatorial reasoning to establish the identity
 Use a double counting argument, i.e., count the same thing two different ways
 \end{hint}
 \begin{hint}
-The left-hand side represents the number of ways to select an $m$ member committee from a group of $n$ people and then 
+The left-hand side represents the number of ways to select an $m$ member 
+committee from a group of $n$ people and then 
 select $k$ committee members to be on a sub-committee
 \end{hint}
 
@@ -181,7 +208,8 @@ Use combinatorial reasoning to establish the identity
 Use a double counting argument
 \end{hint}
 \begin{hint}
-The right-hand side is the number of ways to select an element from a set of $n$ elements 
+The right-hand side is the number of ways to select an element from 
+a set of $n$ elements 
 followed by any subset of the remaining $n-1$ elements
 \end{hint}
 \begin{hint}
@@ -191,7 +219,8 @@ Think of the element selected first as a committee chair
 The committee can be of any size, from $1$ to $n$
 \end{hint}
 \begin{hint}
-Partition the committees according to the number of members (including the chair)
+Partition the committees according to the number of 
+members (including the chair)
 \end{hint}
 \end{problem}
 
@@ -205,7 +234,8 @@ Use combinatorial reasoning to establish the identity
 Use a double counting argument
 \end{hint}
 \begin{hint}
-The right-hand side represents the number of committees of size $n$ that can be formed from $2n$ people
+The right-hand side represents the number of committees of size $n$ that 
+can be formed from $2n$ people
 \end{hint}
 \begin{hint}
 Assume that half of the people are men and half are women
@@ -219,7 +249,25 @@ Use the fact that $\dis \binom{n}{k} = \binom{n}{n-k}$
 \end{problem}
 
 \begin{problem}(problem 5)
-Use combinatorial reasoning to establish the identity
+Use Combinatorial reasoning to establish the identity
+\[
+\sum_{k=0}^n (-1)^k\binom{n}{k} = 0
+\]
+\begin{hint}
+Use a double counting argument
+\end{hint}
+\begin{hint}
+Consider a particular element of the set and pair each subset that 
+contains this element with the subset that does not contain it.
+\end{hint}
+\begin{hint}
+Observe that one of these subsets has an even number of elements 
+and the other has an odd number of elements (since they differ by one element).
+\end{hint}
+\end{problem}
+
+\begin{problem}(problem 6)
+Use combinatorial reasoning to establish Vandermonde's identity
 \[
 \sum_{k=0}^n \binom{n_1}{k}\binom{n_2}{n-k} = \binom{n_1+n_2}{n}
 \]
@@ -231,7 +279,7 @@ Assume that there are $n_1$ men and $n_2$ women on the committee
 \end{hint}
 \end{problem}
 
-\begin{problem}(problem 6)
+\begin{problem}(problem 7)
 Use combinatorial reasoning to establish the identity
 \[
 \sum_{k=0}^n k\binom{n}{k}^2 = n\binom{2n-1}{n-1}

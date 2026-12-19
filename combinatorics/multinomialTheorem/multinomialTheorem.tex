@@ -71,8 +71,11 @@ For a natural number $n$ and real numbers $x_1, x_2, \dots x_k$ we have
 \[
 (x_1 + x_2 + \cdots + x_k)^n = \sum \binom{n}{n_1 \, n_2 \, \dots n_k} x_1^{n_1}x_2^{n_2}\cdots x_k^{n_k}
 \]
-where the sum runs over all possible non-negative integer values of $n_1, n_2, \dots, n_k$ whose sum is $n$.
+where the sum runs over all possible non-negative integer 
+values of $n_1, n_2, \dots, n_k$ whose sum is $n$, i.e.,
+\[n_1 + n_2 + \cdots + n_k = n,\quad n_i \geq 0\]
 \end{theorem}
+
 
 \begin{remark}
 From the stars and bars method, the number of distinct terms in the 
@@ -121,11 +124,13 @@ In general,
 \[
 \sum \binom{n}{n_1 \, n_2 \cdots \, n_k} = k^n
 \]
-where the sum runs over all non-negative values of $n_1, n_2, \dots, n_k$ whose sum is $n$.
+where the sum runs over all non-negative values of $n_1, n_2, \dots, n_k$ 
+whose sum is $n$.
 \end{proposition}
 
 \begin{proof}
-The result follows from letting $x_1 = 1, x_2 = 1, \dots, x_k = 1$ in the multinomial expansion of 
+The result follows from letting $x_1 = 1, x_2 = 1, \dots, x_k = 1$ in the 
+multinomial expansion of 
 $(x_1 + x_2 + \cdots + x_k)^n$.
 \end{proof}
 
@@ -134,7 +139,8 @@ Prove that
 \[
 \sum \binom{n}{n_1 \, n_2 \, n_3} (-1)^{n_3} = 1
 \]
-where the sum runs over all non-negative values of $n_1, n_2, n_3$ whose sum is $n$.
+where the sum runs over all non-negative values of $n_1, n_2, n_3$ whose 
+sum is $n$.
 \end{problem}
 
 \begin{problem}(problem 4b)
@@ -142,7 +148,8 @@ Prove that
 \[
 \sum \binom{n}{n_1 \, n_2 \, n_3 \, n_4} (-1)^{n_3 + n_4} = 0
 \]
-where the sum runs over all non-negative values of $n_1, n_2, n_3, n_4$ whose sum is $n$.
+where the sum runs over all non-negative 
+values of $n_1, n_2, n_3, n_4$ whose sum is $n\geq 1$.
 \end{problem}
 
 
@@ -153,11 +160,20 @@ where the sum runs over all non-negative values of $n_1, n_2, n_3, n_4$ whose su
 \]
 \end{proposition}
 
+\begin{remark}
+If $k = 2$, then this reduces to the ordinary Pascal's Identity for 
+binomial coefficients.
+\end{remark}
+
 \begin{proof}
-The result follows from a double counting argument for the number of ways to select 
-subgroups of size $n_1, n_2, \dots, n_k$ from a group of size $n$ where $n_1 + n_2 + \cdots + n_k = n$. 
-The left hand side of the identity gives this directly.  The right hand side is obtained by 
-considering one of the $n$ people as special and partitioning the collection of all subgroups 
+The result follows from a double counting argument for the number of ways 
+to select 
+subgroups of size $n_1, n_2, \dots, n_k$ from a group of size $n$ 
+where $n_1 + n_2 + \cdots + n_k = n$. 
+The left hand side of the identity gives this directly.  
+The right hand side is obtained by 
+considering one of the $n$ people as special and partitioning the 
+collection of all subgroups 
 according to which subgroup the special person is a member of.
 \end{proof}
 

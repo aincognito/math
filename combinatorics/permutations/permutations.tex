@@ -20,7 +20,7 @@ We define and enumerate permutations.
 
 
 \begin{definition}[Permutation]
-A permutation of selection of objects in a particular order.
+A permutation is an arrangement of objects in a particular order.
 \end{definition}
 The notation $P(n,k)$ represents the number of permutations of $k$ objects taken 
 from a group of $n$ objects. 
@@ -30,10 +30,12 @@ Permutations are counted using the fundamental principle of counting.
 \begin{example}[example 1]
 A fifth grade class consisting of 24 students wishes to elect a class
 president, vice-president, secretary and treasurer.
-Assuming that no student can hold more than one office, in how many ways can these
+Assuming that no student can hold more than one office, in how many ways can 
+these
 positions be filled?\\
 The selection of class officers can be thought of as a permutation because
-the order of the selection of the 4 students determines which office they will hold. 
+the order of the selection of the 4 students determines which office they 
+will hold. 
 Thus, we seek the number of permutations of 24 objects taken 4 at a time, 
 denoted $P(24, 4)$. By the FPC, we have
 \[
@@ -60,14 +62,15 @@ The number of permutations of $n$ objects taken $k$ at a time is
 \[
 P(n,k) = n \cdot (n-1) \cdot (n-2) \cdot \ \ldots \ \cdot (n-k+1)
 \]
-
 \end{proposition}
+
 \begin{proof}
 The number of choices for the first object selected is $n$. 
 The number of choices for the second object selected is $n-1$. 
 And so on, until the $k$ object, for which there are $n-k+1$ choices remaining. 
 The result then follows directly from the FPC. 
 \end{proof}
+
 \begin{remark}
 Note that the list $n, n-1, n-1,  ...,  n-k+1$ consists of $k$ numbers, 
 corresponding to the $k$ objects being selected.
@@ -75,11 +78,13 @@ corresponding to the $k$ objects being selected.
 
 \begin{example}[example 2]
 Compute $P(7, 3)$.\\
-Using the proposition with $n = 7$ and $k = 3$, so that, $n-k+1 = 7-3+1 = 5$, we have
+Using the proposition with $n = 7$ and $k = 3$, so that, $n-k+1 = 7-3+1 = 5$, 
+we have
 \[
 P(7,3) = 7 \cdot 6 \cdot 5 = 210
 \]
 \end{example}
+
 \begin{problem}(problem 2)
 Compute each of the following:\\
 a) \; $P(5,2) = \; \answer{20}$\\
@@ -125,7 +130,7 @@ d) \; $9! = \; \answer{362880}$\\
 We now explore the connection between factorials and permutations.
 
 \begin{example}[example 4]
-In how many ways can 5 people line up at an ATM?\\
+In how many orders can 5 people line up at an ATM?\\
 The answer is the number of permutations of 5 objects taken 5 at a time, i.e., 
 \[
 P(5,5) = 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 = 5! = 120
@@ -133,7 +138,8 @@ P(5,5) = 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 = 5! = 120
 \end{example}
 
 \begin{problem}(problem 4)
-In how many ways can 6 people line up at an ATM (answer using factorials)? $\; \answer{6!}$
+In how many orders can 6 people line up at an ATM (answer using factorials)? 
+$\; \answer{6!}$
 \end{problem}
 
 General permutations can be expressed as a ratio of factorials.
@@ -144,6 +150,7 @@ Let $n$ and $k$ be natural numbers with $n > k$. Then
 P(n,k) = \frac{n!}{(n-k)!}
 \]
 \end{proposition}
+
 \begin{proof}
 The ratio of factorials lends itself to lots of cancellation. We have
 \[
@@ -154,7 +161,8 @@ Note that the entire denominator cancelled out.
 \end{proof}
 
 \begin{example}[example 5]
-Express the following as a ratio of factorials: $P(7, 3), P(10, 4)$ and $P(100, 25)$.\\
+Express the following as a ratio of factorials: $P(7, 3), P(10, 4)$ and 
+$P(100, 25)$.\\
 For $P(7,3)$ we have $n = 7, k = 3$ and $n-k = 7-3 = 4$, so
 \[
 P(7, 3) = \frac{7!}{4!}
@@ -163,7 +171,8 @@ Similarly,
 \[
 P(10,4) = \frac{10!}{6!} \;\; \mbox{and} \;\; P(100, 25) = \frac{100!}{75!}
 \]
-In applications, numbers such as $75!$ and $100!$ are too unwieldy to write out, so we will prefer the factorial notation
+In applications, numbers such as $75!$ and $100!$ are too unwieldy to write out, 
+so we will prefer the factorial notation
 as a final form.
 \end{example}
 
@@ -174,9 +183,11 @@ b) \; $P(12,6) = \; \answer{\frac{12!}{6!}}$\\
 c) \; $P(50,10) = \; \answer{\frac{50!}{40!}}$
 \end{problem}
 
-In the proposition, it was assumed that $n>k$.  But, what if $n = k$, for we have already seen 
+In the proposition, it was assumed that $n>k$.  But, what if $n = k$, 
+for we have already seen 
 the expression $P(n,n)$ arise in applications. 
-In fact, $P(n,n) = n!$. To extend the proposition to cover this case we make the following definition.
+In fact, $P(n,n) = n!$. To extend the proposition to cover this case we 
+make the following definition.
 
 \begin{definition}[0!]
 We define 
@@ -185,7 +196,8 @@ We define
 \]
 \end{definition}
 
-With the above definition, we can safely revise the proposition to state that for $n$ and $k$ natural numbers with $n \geq k$,
+With the above definition, we can safely revise the proposition to state 
+that for $n$ and $k$ natural numbers with $n \geq k$,
 we have
 \[
 P(n,k) = \frac{n!}{(n-k)!}
@@ -196,7 +208,8 @@ for if $n = k$ then the denominator is $0! = 1$.
 \section{Permutations of Non-distinct Objects}
 
 In this subsection, we examine permutations of $n$ objects taken $n$ at 
-a time in which the $n$ objects are not distinct.  The idea is that arranging non-distinct objects 
+a time in which the $n$ objects are not distinct.  The idea is that 
+arranging non-distinct objects 
 among themselves does not produce a new permutation.  
 To count such permutations, we will combine the FPC with division.
 
@@ -204,8 +217,10 @@ To count such permutations, we will combine the FPC with division.
 How many permutations are there of the word $AABC$?\\
 We have 2 non-distinct objects among our 4 objects- namely the two $A$'s.  
 We begin the counting process by 
-considering the 4 objects as distinct by placing subscripts on the repeated objects.  
-In other words, we consider the word $A_1A_2BC$, which has $P(4,4) = 4! = 24$ permutations. 
+considering the 4 objects as distinct by placing subscripts on the 
+repeated objects.  
+In other words, we consider the word $A_1A_2BC$, which has $P(4,4) = 4! = 24$ 
+permutations. 
 Among these 24 permutations, consider the following pairs of permutations:
 \[
 A_1BA_2C \; \mbox{and} \; A_2BA_1C
@@ -224,7 +239,8 @@ non-distinct objects $AABC$.  These pairs correspond to
 \[
 ABAC, BACA \;\mbox{and} \;  ACBA
 \]
-respectively. In fact, the 24 permutations of $A_1A_2BC$ can be paired in the manner shown above, 
+respectively. In fact, the 24 permutations of $A_1A_2BC$ can be paired in 
+the manner shown above, 
 with each pair yielding a single permutation of $AABC$. 
 This means that the number of permutations of $A_1A_2BC$ is twice the number of 
 permutations of $AABC$.  
@@ -233,40 +249,47 @@ $24/2 = 12$.
 \end{example}
 
 \begin{problem}(problem 6)
-How many permutations are there of the letter in the word following words?\\
+How many distinct permutations of the letters are there in each of the following words?\\
 a) $\;BOO: \; \answer{3}$\\
 b) $\;BOOK: \; \answer{12}$\\
 c) $\;BOOKS: \; \answer{60}$
 \end{problem}
 
 \begin{example}[example 7]
-How many permutations are there of the letters in the word $AAABC$?\\
+How many distinct permutations are there of the letters in the word $AAABC$?\\
 Again, we begin by considering the distinct letters $A_1A_2A_3BC$, 
 which have $P(5,5) = 5! = 120$ permutations.
 Given any of these 120 permutations, there are $3! = 6$ ways to rearrange the 
-letters $A_1, A_2$ and $A_3$ among themselves, leaving the B and C in the same position.
-These 6 permutations of $A_1A_2A_3BC$ all correspond to the same permutation of $AAABC$.  
-Hence, the number of permutations of $A_1A_2A_3$ is 6 times the number of permutations of $AAABC$.
-Thus the number of permutations of $AAABC$ can be obtained by dividing 120 by 6, so 
+letters $A_1, A_2$ and $A_3$ among themselves, leaving the B and C in the 
+same position.
+These 6 permutations of $A_1A_2A_3BC$ all correspond to the same permutation 
+of $AAABC$.  
+Hence, the number of permutations of $A_1A_2A_3$ is 6 times the number 
+of permutations of $AAABC$.
+Thus the number of permutations of $AAABC$ can be obtained by 
+dividing 120 by 6, so 
 there are 20 permutation of the letters in the word $AAABC$.
 \end{example}
 
 \begin{problem}(problem 7)
-How many permutations are there of the letter in the word following words?\\
+How many distinct permutations are there of the letters in the following words?\\
 a) $\; LULL: \; \answer{4}$\\
 b) $\; RARER: \; \answer{20}$\\
 c) $\;ASSESS: \; \answer{30}$
 \end{problem} 
 
 \begin{example}[example 8]
-How many permutations are there of the letters in the word $AAABBC$?\\
+How many distinct permutations are there of the letters in the word $AAABBC$?\\
 If the letters were all distinct, as in $A_1A_2A_3B_1B_2C$, then there 
 would be $6! =720$ permutations.
-However, the $A_k's$ in any such permutation can be permuted among themselves in $3! =6$ ways 
+However, the $A_k's$ in any such permutation can be permuted among 
+themselves in $3! =6$ ways 
 without changing the permutation
 of the unsubscripted original letters.  Furthermore, the $B_k$'s can also be 
-permuted among themselves in $2!= 2$ ways without changing the permutation of the 
-original unsubscripted letters.  Thus the total number of permutations of $AAABBC$ can be 
+permuted among themselves in $2!= 2$ ways without changing the permutation 
+of the 
+original unsubscripted letters.  Thus the total number of permutations 
+of $AAABBC$ can be 
 found by dividing $6!$ first by $3!$ and then dividing that by $2!$. 
 This is equivalent to dividing $6!$ by the product of $3!$ and $2!$.  
 Thus the number of permutations of the letters in the word $AAABBC$ is
@@ -276,7 +299,7 @@ Thus the number of permutations of the letters in the word $AAABBC$ is
 \end{example}
 
 \begin{problem}(problem 8)
-How many permutations are there of the letter in the word following words?\\
+How many distinct permutations of the letters are there in each of the following words?\\
 a) $\; HAWAII: \; \answer{180}$\\
 b) $\; CALIFORNIA: \; \answer{907200}$\\
 c) $\; CONNECTICUT: \; \answer{1663200}$\\
@@ -285,6 +308,12 @@ e) $\;MISSISSIPPI: \; \answer{34650}$\\
 f) $\;MASSACHUSETTS: \; \answer{64864800}$\\
 \end{problem}
 
+The general formula for the number of distinct permutations of $n$ objects 
+where there are $n_1$ objects of one type, $n_2$ objects of another type,
+$\ldots$, $n_k$ objects of a $k^{th}$ type, is
+\[
+\frac{n!}{n_1! n_2! \cdots n_k!}
+\]  
 \end{document}
 
 
