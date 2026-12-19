@@ -35,7 +35,7 @@ they know each other (red) or not (blue).
 \draw[blue] (0,0) -- (1,1);
 \draw[blue] (2,0) -- (1,1);
 \node at (1,-0.5) {A and B know each other,};
-\node at (1, -1){B and C do not};
+\node at (1, -0.75){B and C do not};
 \end{tikzpicture}
 \end{image}
 
@@ -46,7 +46,7 @@ people that know each other or
 two pairs of people that do not.
 
 \begin{image}
-\begin{tikzpicture}
+\begin{tikzpicture}[scale=2]
 \draw[fill] (0,0) circle (1pt) node[left]{A};
 \draw[fill] (2,0) circle (1pt) node[right]{B};
 \draw[fill] (1,1) circle (1pt) node[above]{C};
@@ -58,7 +58,7 @@ two pairs of people that do not.
 \end{image}
 
 \begin{image}
-\begin{tikzpicture}
+\begin{tikzpicture}[scale=2]
 \draw[fill] (0,0) circle (1pt) node[left]{A};
 \draw[fill] (2,0) circle (1pt) node[right]{B};
 \draw[fill] (1,1) circle (1pt)node[above]{C};
@@ -78,7 +78,7 @@ must contain a monochromatic $K_3$? This value of $n$ is known as a
 Ramsey Number and denoted $R(3,3)$
 
 \begin{image}
-\begin{tikzpicture}
+\begin{tikzpicture}[scale=2]
 \draw[fill] (0,0) circle (1pt)node[ left]{A} ;
 \draw[fill] (2,0) circle (1pt)node[right]{D} ;
 \draw[fill] (0,2) circle (1pt)node[left]{B};
@@ -117,7 +117,7 @@ V has 5 edges emanating from it.  By the Pigeonhole Principle,
 there must be at least 3 of the same color.
 
 \begin{image}
-\begin{tikzpicture}
+\begin{tikzpicture}[scale=1.5]
 \draw[fill] (0,0) circle (1pt)node[ left]{V} ;
 \draw[fill] (2,2) circle (1pt)node[right]{A} ;
 \draw[fill] (2,1) circle (1pt)node[right]{B};
