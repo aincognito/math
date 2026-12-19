@@ -22,15 +22,9 @@ In this section we consider graph colorings. That is, each edge in a graph will 
 The graph below is a $K_3$ colored with red and blue edges. The vertices represent people and the color represents whether
 they know each other (red) or not (blue).
 
-\begin{image}
-\begin{tikzpicture}
-\draw (0,0) -- (2,0);
-\draw (0,0) -- (1,1);
-\draw (2,0) -- (1,1);
-\end{tikzpicture}
-\end{image}
 
-%\begin{image}
+
+\begin{image}
 \begin{tikzpicture}
 \draw[fill] (0,0) circle (1pt) node[left]{A};
 \draw[fill] (2,0) circle (1pt) node[right]{B};
@@ -41,7 +35,7 @@ they know each other (red) or not (blue).
 \node at (1,-0.5) {A and B know each other,};
 \node at (1, -1){B and C do not};
 \end{tikzpicture}
-%\end{image}
+\end{image}
 
 The Pigeonhole Principle suggests that in a $K_3$ with two colors, 
 there must be two of the same color.
@@ -49,7 +43,7 @@ Hence, in a group of three people, there are at least 2 pairs of
 people that know each other or 
 two pairs of people that do not.
 
-%\begin{image}
+\begin{image}
 \begin{tikzpicture}
 \draw[fill] (0,0) circle (1pt) node[left]{A};
 \draw[fill] (2,0) circle (1pt) node[right]{B};
@@ -59,9 +53,9 @@ two pairs of people that do not.
 \draw[red] (2,0) -- (1,1) ;
 \node at (1,-0.5){Three people, each of whom knows the others};
 \end{tikzpicture}
-%\end{image}
+\end{image}
 
-%\begin{image}
+\begin{image}
 \begin{tikzpicture}
 \draw[fill] (0,0) circle (1pt) node[left]{A};
 \draw[fill] (2,0) circle (1pt) node[right]{B};
@@ -70,7 +64,7 @@ two pairs of people that do not.
 \draw[blue] (0,0) -- (1,1);
 \draw[blue] (2,0) -- (1,1) ;
 \end{tikzpicture}
-%\end{image}
+\end{image}
 
 A fundamental question in Ramsey Theory is: how many people are needed in 
 order to ensure that 
@@ -81,7 +75,7 @@ that $K_n$ with 2 colors
 must contain a monochromatic $K_3$? This value of $n$ is known as a 
 Ramsey Number and denoted $R(3,3)$
 
-%\begin{image}
+\begin{image}
 \begin{tikzpicture}
 \draw[fill] (0,0) circle (1pt)node[ left]{A} ;
 \draw[fill] (2,0) circle (1pt)node[right]{D} ;
@@ -95,7 +89,7 @@ monochromatic $K_3$};
 \draw[red] (2,0) -- (2,2) ;
 \draw[blue] (2,2) -- (0,2) ;
 \end{tikzpicture}
-%\end{image}
+\end{image}
 
 The figure above shows that $R(3,3) > 4$. 
 
