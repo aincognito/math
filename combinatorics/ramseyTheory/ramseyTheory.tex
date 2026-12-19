@@ -18,8 +18,10 @@ We compute Ramsey numbers in small cases
 
 \section{Ramsey Theory}
 
-In this section we consider graph colorings. That is, each edge in a graph will be assigned a particular color.
-The graph below is a $K_3$ colored with red and blue edges. The vertices represent people and the color represents whether
+In this section we consider graph colorings. That is, each edge in a graph 
+will be assigned a particular color.
+The graph below is a $K_3$ colored with red and blue edges. 
+The vertices represent people and the color represents whether
 they know each other (red) or not (blue).
 
 
@@ -114,7 +116,7 @@ in the $K_6$.
 V has 5 edges emanating from it.  By the Pigeonhole Principle, 
 there must be at least 3 of the same color.
 
-%\begin{image}
+\begin{image}
 \begin{tikzpicture}
 \draw[fill] (0,0) circle (1pt)node[ left]{V} ;
 \draw[fill] (2,2) circle (1pt)node[right]{A} ;
@@ -128,7 +130,7 @@ there must be at least 3 of the same color.
 \draw[blue] (0,0) -- (2,-1) ;
 \draw[blue] (0,0) -- (2,-2) ;
 \end{tikzpicture}
-%\end{image}
+\end{image}
 
 Without loss of generality, assume $V$ is connected to vertices $A, B$ 
 and $C$ with red edges, as pictured above. 
@@ -171,7 +173,8 @@ this embedded $K_6$ contains a monochromatic $K_3$.
 We can now conclude that $R(3,3,3) \leq 17$. To see that it is actually 17, 
 we must exhibit a coloring of $K_{16}$ with three 
 colors that does not contain  a monochromatic $K_3$. 
-
+The standard example can be found on the wikipedia page for Ramsey Theory, 
+located \link[here]{https://en.wikipedia.org/wiki/Ramsey_theory}.  
 %The standard example is pictured below (thanks to wikipedia user, Maproom). 
 %The three identical monochromatic subgraphs are known as the Clebsch graph.
 
