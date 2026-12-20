@@ -22,14 +22,19 @@ We have some experience with this from our exposure to $u$-substitution problems
 \int 2x \cos(1 + x^2) \; dx.
 \]
 In this scenario, the factor of $2x$ in the integrand is of great significance 
-as it is the derivative of $1 + x^2$which is the inside of the composition $\cos(1+x^2)$.
-We will now turn to problems where the factors in the product making up the integrand
-are unrelated in this or any other significant way, i.e., they are functionally independent of one another.
-We will effectively create a product rule for integrals and interestingly, we will 
-use the product rule for derivatives to help us. One stark difference between this product rule for
-integrals and the product rule for derivatives, known as \textbf{integration by parts} (IBP), is that IBP does not give us a final answer. Instead, integration by parts
-simply transforms our problem into another, hopefully easier one, which we then have to solve.
-In this last respect, IBP is similar to $u$-substitution. The following integrals can be computed using IBP:
+as it is the derivative of $1 + x^2$which is the inside of the 
+composition $\cos(1+x^2)$.
+We will now turn to problems where neither of the factors in the integrand
+is the derivative of the other. 
+It turns out that the product rule for derivatives leads to a 
+technique for integrating 
+products of functions, known as \textbf{integration by parts} (IBP).
+One stark difference between this product rule for
+integrals and the product rule for derivatives is that IBP does not 
+give us a final answer. Instead, integration by parts
+simply transforms the given integral into another, hopefully easier one. 
+In this respect, IBP is similar to $u$-substitution. 
+The following integrals can be computed using IBP:
 
 \[
 \int 3x\sin(4x) \; dx,\;\; \int x^2 e^{3x} \; dx,\;\; \int \ln(x) \; dx \;\;\text{and}\;\; \int e^{2x}\cos(3x) \; dx.
@@ -81,7 +86,7 @@ must be declared (similar to declaring $u$ in $u$-substitution), and then we com
 (it mysteriously disappeared in the above derivation) because it was taken into account by the constant of integration implied in 
 the integral on the right hand side, $\int v \,du$.
 \item[3.] The IBP formula does not give a final answer to a problem. 
-It replaces one integral with another another integral (which still has to be computed).
+It replaces one integral with another integral (which still has to be computed).
 %The goal is for this new integral to be easier than the original one.
 \end{enumerate}
 \end{remark}
@@ -468,7 +473,7 @@ Thus,
 
 \section{Inverse Functions}
 
-We will now look at some examples the involving inverse functions $\ln(x), \tan^{-1}(x), \sin^{-1}(x)$ and $\cos^{-1}(x)$.
+We will now look at some examples involving inverse functions $\ln(x), \tan^{-1}(x), \sin^{-1}(x)$ and $\cos^{-1}(x)$.
 We do not (yet) know anti-derivatives for these functions, so we will have to let $u$ equal the inverse function.
  
 \begin{example}[example 6]
@@ -477,7 +482,7 @@ Compute the integral:
   \int x^5\ln(x) \;dx.
   \]
 In our previous examples, we would have let $u = x^5$ and $dv = \ln(x) \, dx$.
-But notice that,in this case, we do not know an anti-derivative of $\ln(x)$, so 
+But notice that, in this case, we do not know an anti-derivative of $\ln(x)$, so 
 we would be stumped in finding $v$. Instead, we will let 
 \[
 u = \ln(x)  \text{   and   } dv = x^5 \, dx\]
@@ -577,7 +582,7 @@ By IBP,
   &= x\tan^{-1}(2x) - \frac14 \ln|u| + C\\
   &= x\tan^{-1}(2x) - \frac14 \ln(1+4x^2) + C
   \end{align*}
-  
+ Note that the absolute value bars can be dropped since $1+4x^2 > 0$ for all $x$. 
 \end{example}
 
 \begin{problem}(problem 7a)
@@ -648,7 +653,7 @@ Let $u = \tan^{-1}(x)\;\;$   and   $\;\;dv = x^3 \, dx$.\\
   Then $du = \frac{1}{1+x^2}\, dx\;\;$   and   $\;\;v = \frac14 x^4$.\\
 By IBP,
   \begin{align*}
-  \int  \tan^{-1}(x) dx &= \frac14 x^4\tan^{-1}(x) - \frac14\int \frac{x^4}{1+x^2} \;dx\\
+  \int  x^3\tan^{-1}(x) dx &= \frac14 x^4\tan^{-1}(x) - \frac14\int \frac{x^4}{1+x^2} \;dx\\
   & \text{now use polynomial long division to get} \\
   &= \frac14 x^4\tan^{-1}(x) - \frac14 \int x^2 - 1 + \frac{1}{1+x^2} \; dx\\
   &= \frac14 x^4\tan^{-1}(x) - \frac14\left(\frac{x^3}{3} - x + \tan^{-1}(x)\right) + C\\
@@ -702,7 +707,7 @@ du = -2\sin(2x) \; dx,  \quad v = -\frac16 e^{-6x},
 \]
 which gives
 \[
-I = \int e^{-2x}\cos(6x) \; dx = \overbrace{\cos(2x)}^{u} \cdot 
+I = \int e^{-6x}\cos(2x) \; dx = \overbrace{\cos(2x)}^{u} \cdot 
 \overbrace{\left(-\frac16 e^{-6x}\right)}^{v} - \int \overbrace{-\frac16 e^{-6x}}^{v} \overbrace{[-2\sin(2x)] \; dx}^{du}
 \]
 \[
@@ -813,13 +818,7 @@ Compute the integral:
   
 \end{problem}
 
-Our next example involves the function $\sec^3(x)$ and arises in the calculation of arc length 
-of the parabola $y = x^2$.
 
-At the end of our computation, we will need to recall the following integral
-\[
-\int \sec(x) \; dx = \ln|\sec(x) + \tan(x)| \; dx.
-\]
 
 \begin{example}[example 10]
 Compute the indefinite integral:
@@ -838,7 +837,7 @@ Then,
 \[
 I = \int \sin^2(x) \; dx = -\sin(x)\cos(x) - \int -\cos^2(x) \; dx =  -\sin(x)\cos(x) + \int \cos^2(x) \; dx
 \]
-Using the trig identity $\cos^2(x) + \sin^2(x) = 1$, gives
+Using the trig identity, $\cos^2(x) + \sin^2(x) = 1$, gives
 \[
 I = -\sin(x)\cos(x) + \int \left[1-\sin^2(x)\right] \; dx
 \]
@@ -863,7 +862,13 @@ Use IBP to compute the indefinite integral:
 \]
 \end{problem}
 
+Our next example involves the function $\sec^3(x)$ and arises in the calculation of arc length 
+of the parabola $y = x^2$.
 
+At the end of our computation, we will need to recall the following integral
+\[
+\int \sec(x) \; dx = \ln|\sec(x) + \tan(x)| + C.
+\]
 
 \begin{example}[example 11]
 Compute the integral:
@@ -871,7 +876,8 @@ Compute the integral:
 \int \sec^3(x) \; dx.
 \]
 
-We will call the original integral $I$ and use IBP, arriving back at the original integral (as in the previous example).
+We will call the original integral $I$ and use IBP, 
+arriving back at the original integral (as in the previous example).
 Let
 \[
 u = \sec(x), \quad dv = \sec^2(x) \; dx
@@ -881,7 +887,9 @@ du = \sec(x)\tan(x) \; dx, \quad v = \tan(x).
 \]
 Then,
 \[
-I = \int \sec^3(x) \; dx = \int \overbrace{\sec(x)}^u \cdot \overbrace{\sec^2(x) \; dx}^{dv} = \sec(x) \tan(x) - \int \sec(x) \tan^2(x) \; dx.
+I = \int \sec^3(x) \; dx = \int \overbrace{\sec(x)}^u \cdot 
+\overbrace{\sec^2(x) \; dx}^{dv} = \sec(x) \tan(x) - 
+\int \sec(x) \tan^2(x) \; dx.
 \]
 Using the trig identity $1 + \tan^2(x) = \sec^2(x)$, gives
 \[
@@ -899,7 +907,8 @@ and so
 \]
 and finally,
 \[
-I = \int \sec^3(x) \; dx = \frac12 \sec(x) \tan(x) + \frac12 \ln|\sec(x) + \tan(x)| + C.
+I = \int \sec^3(x) \; dx = \frac12 \sec(x) \tan(x) + 
+\frac12 \ln|\sec(x) + \tan(x)| + C.
 \]
 \end{example}
 
@@ -968,7 +977,7 @@ We will see that $\Gamma(n) = (n-1)! = (n-1)(n-2)\cdot \ldots \cdot 2 \cdot 1$.
 \begin{example}[example 13]
 Create a reduction of powers formula for the integral:
 \[
-\int \sec^n(x) \; dx.
+\int \sec^n(x) \; dx, \quad n \geq 2.
 \]
 Use IBP with
 \[

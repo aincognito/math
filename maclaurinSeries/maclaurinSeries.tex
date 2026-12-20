@@ -34,7 +34,7 @@ Substituting $a = 0$, we get the formula for the coefficients of a Maclaurin ser
 c_n = \frac{f^{(n)}(0)}{n!}
 \]
 We now use this to create the Maclaurin series for $e^x$.
-\begin{example}[example 1 - the Maclaurin series for $e^x$] 
+\begin{example}[Example 1 - the Maclaurin series for $e^x$] 
 Find the Maclaurin series representation for the function $f(x) = e^x$.\\
 Since $f^{(n)}(x) = e^x$ for all whole numbers, $n$, the coefficients are
 \[
@@ -61,9 +61,9 @@ Let $x = 1$ in the Maclaurin series for $e^x$
 \end{multipleChoice}
 \end{problem}
 
-We now turn to two examples of finding Maclauirin series by making modifications to the previous example.
+We now turn to two examples of finding Maclaurin series by making modifications to the previous example.
 
-\begin{example}[example 2] 
+\begin{example}[Example 2] 
 Find the Maclaurin series representation of the function $f(x) = e^{-x}$.\\
 Replacing `$x$' in the Maclaurin series representation for $e^x$ with $-x$ gives
 \[
@@ -73,7 +73,7 @@ This representation is valid on the interval $(-\infty, \infty)$.
 \end{example}
 
 \begin{problem}(problem 2a)
-Use the Maclaurin series for $e^x$ to find the maclaurin series for $e^{3x}$.
+Use the Maclaurin series for $e^x$ to find the Maclaurin series for $e^{3x}$.
 \begin{multipleChoice}
 \choice[correct]{$\displaystyle{\sum_{n=0}^\infty \frac{3^n}{n!} x^n}$}
 \choice{$\displaystyle{\sum_{n=0}^\infty \frac{3x^n}{n!}}$}
@@ -83,7 +83,7 @@ Use the Maclaurin series for $e^x$ to find the maclaurin series for $e^{3x}$.
 
 
 \begin{problem}(problem 2b)
-Use the Maclaurin series for $e^x$ to find the maclaurin series for $e^{-x^2}$.
+Use the Maclaurin series for $e^x$ to find the Maclaurin series for $e^{-x^2}$.
 \begin{multipleChoice}
 \choice{$\displaystyle{\sum_{n=0}^\infty (-1)^n \frac{x^{2n}}{2n!} x^n}$}
 \choice[correct]{$\displaystyle{\sum_{n=0}^\infty (-1)^n \frac{x^{2n}}{n!}}$}
@@ -91,7 +91,7 @@ Use the Maclaurin series for $e^x$ to find the maclaurin series for $e^{-x^2}$.
 \end{multipleChoice}
 \end{problem}
 
-\begin{example}[example 3] 
+\begin{example}[Example 3] 
 Find the Maclaurin series representation of the function $f(x) = x^2 e^{2x}$.\\
 Replacing `$x$' with $2x$ in the Maclaurin series representation for $e^x$ gives
 \[
@@ -114,13 +114,13 @@ Use the Maclaurin series for $e^x$ to find the maclaurin series for $x^3e^{x/2}$
 
 
 
-\begin{example}[example 4 - the Maclaurin series for $\sin(x)$] 
+\begin{example}[Example 4 - the Maclaurin series for $\sin(x)$] 
 Find the Maclaurin series representation for $f(x) = \sin(x)$.\\
 To find the Maclaurin series representation, we must determine the coefficients, $c_n$. 
 We will take advantage of a cyclical pattern in the derivatives of $\sin(x)$.
-The first four derivatives are:
+The first four derivatives form a useful pattern. They are:
 \[
-f'(x) = \cos(x), f''(x) = -\sin(x), f'''(x) - -\cos(x) \text{ and } f^{(4)}(x) = \sin(x).
+f'(x) = \cos(x), f''(x) = -\sin(x), f'''(x) = -\cos(x) \text{ and } f^{(4)}(x) = \sin(x).
 \]
 Since we arrived back at $\sin(x)$, the next four derivatives will be exactly the same.
 The coefficients require us to plug in the center, $x = 0$:
@@ -157,7 +157,7 @@ odd powers of $x$.
 We now consider an example of a Maclaurin series obtained by making modifications to the previous example.
 
 
-\begin{example}[example 5]
+\begin{example}[Example 5]
 Find the Maclaurin series representation for the function $f(x) = x\sin(3x)$.\\
 We will use the Maclaurin series for $\sin(x)$ with $3x$ replacing $x$ and then multiply the result by $x$.
 This gives
@@ -177,16 +177,16 @@ Use the Maclaurin series for $\sin(x)$ to find the Maclaurin series for $x^2 \si
 \end{multipleChoice}
 \end{problem}
 
-\begin{example}[example 6 - the Maclaurin series for $\cos(x)$] 
+\begin{example}[Example 6 - the Maclaurin series for $\cos(x)$] 
 Find the Maclaurin series representation for the function $f(x) = \cos(x)$.\\
 Most of the work has already been done for us in the $\sin(x)$ example.  The numerators of the coefficients will cycle through the same
 four values as $\sin(x)$, but instead of starting with 0, they start with $\cos(0) = 1$. 
-Specfically, the numerators of the coefficients cycle through the values $1, 0, -1$ and $0$.  When the numerator is 0, the coefficient is 0,
+Specifically, the numerators of the coefficients cycle through the values $1, 0, -1$ and $0$.  When the numerator is 0, the coefficient is 0,
 so the Maclaurin series representation for $\cos(x)$ will only consist of even powers of $x$:
 \[
 \cos(x) = 1 + 0x - \frac{x^2}{2!} + 0x^3 + \cdots = 1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \frac{x^6}{6!} + \cdots.
 \]
-This can be writtien in summation notation as
+This can be written in summation notation as
 \[
 \cos(x) = \sum_{n=0}^\infty (-1)^n \frac{x^{2n}}{(2n)!}.
 \]
@@ -201,7 +201,7 @@ even powers of $x$.
 
 We now consider an example of a Maclaurin series obtained by making modifications to the previous example.
 
-\begin{example}[example 7]
+\begin{example}[Example 7]
 Find the Maclaurin series representation for $f(x) = x^2\cos(2x).$
 
 We will use the Maclaurin series for $\cos(x)$ with $2x$ replacing $x$ and then multiply the result by $x^2$.
