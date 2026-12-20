@@ -16,7 +16,8 @@ We find the length of a curved segment.
 
 \section{Arc Length}
 
-\begin{theorem}[Arc Length] The length of the graph of the differentiable function, $y = f(x)$, from $x = a$ to $x = b$, is given by
+\begin{theorem}[Arc Length] If $f'(x)$ is continuous on the interval $[a,b]$, 
+then the length of the graph $y = f(x)$ from $x = a$ to $x = b$ is given by
 \[
 L = \int_a^b \sqrt{1+ f'(x)^2} \; dx.
 \]
@@ -278,8 +279,8 @@ Suppose $f(x)$ is a differentiable function on the open interval $(a,b)$ and con
 closed interval $[a,b]$. Let $\Delta x = \frac{b-a}{n}$ and let $x_i = a + i\cdot \Delta x$ for 
 $i = 0, 1, 2, 3, \ldots, n$.  Note that $x_0 = a$ and $x_n = a + n \cdot \Delta x = b$.
 Next, to approximate the arc length, connect the adjacent points $(x_{i-1}, f(x_{i-1}))$ and
-$(x_i, f(x_i))$ with straight line segments for $i = 1, 2, \ldots n.$ From the distance formula,
-the length of the $i^{th}$ segment is
+$(x_i, f(x_i))$ with straight line segments for $i = 1, 2, \ldots, n.$ From the distance formula,
+the length of the $i$th segment is
 \[
 L_i = \sqrt{(x_i - x_{i-1})^2 + \left[f(x_i) -f(x_{i-1})\right]^2} 
 \]
@@ -301,7 +302,7 @@ f(x_i) -f(x_{i-1})  = f'(x_i^*)(x_i - x_{i-1}) = f'(x_i^*) \cdot \Delta x
 for some number $x_i^*$ in the interval $(x_{i -1}, x_i)$. Thus,
 
 \[
-L_i = \sqrt{ (\Delta x)^2 + f'(x_i^*)^2 \cdot (\Delta x)^2} = \sqrt{ 1 + f'(x_i^*)^2 }\cdot \Delta x, \; i = 1, 2, \ldots n.
+L_i = \sqrt{ (\Delta x)^2 + f'(x_i^*)^2 \cdot (\Delta x)^2} = \sqrt{ 1 + f'(x_i^*)^2 }\cdot \Delta x, \; i = 1, 2, \ldots, n.
 \]
 
 Returning to the arc length, $L$, of $ y = f(x)$ on $[a,b]$, we have

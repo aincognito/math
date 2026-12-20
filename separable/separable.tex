@@ -368,9 +368,14 @@ The solution to the initial value problem is
 
 
 \begin{example}[example 5]
-A population of 2 million bacteria doubles in 1 hour. A natural assumption is that the population is growing at a rate which is proportional to the number of bacteria present. Use this information to
-write a differential equation that models the population, $P$, at time $t$. Solve the differential equation and find the population after 90 minutes.\\
-Let $P = P(t)$ denote the population of the bacteria (in millions) after $t$ hours.
+A population of 2 million bacteria doubles in 1 hour. 
+A natural assumption is that the population is growing at a rate 
+which is proportional to the number of bacteria present. 
+Use this information to
+write a differential equation that models the population, $P$, at time $t$. 
+Solve the differential equation and find the population after 90 minutes.\\
+Let $P = P(t)$ denote the population of the bacteria (in millions) 
+after $t$ hours.
 Since the rate of growth is proportional to the number present, we have
 \[
 \frac{dP}{dt} = k P,
@@ -380,7 +385,7 @@ Moving $P$ to the left and $dt$ to the right and integrating gives
 \[
 \int \frac{1}{P}\, dP = \int k \, dt
 \]
-Anti-differentiating gives:
+Antidifferentiating gives:
 \[
 \ln|P| = kt + C
 \]
@@ -394,7 +399,8 @@ P = \pm e^C \cdot e^{kt} = Ae^{kt},
 \]
 where $A$ is a nonzero constant.
 To determine the values of $A$ and $k$ we will use the given information about the size of the population at time $t = 0$ and $t = 1$.
-The population was initially 2 million, so $P(0) = 2$ and in one hour it doubled, so $P(1) = 4$. the first of these gives,
+The population was initially 2 million, so $P(0) = 2$ and in one hour it doubled, so $P(1) = 4$. 
+The first of these gives,
 \[
 P(0) = Ae^{0} = 2 \implies A = 2.
 \]
@@ -443,8 +449,10 @@ The population in the year 2050 is projected to be
 
 
 \begin{problem}(problem 5b)
-With continuous compounding of interest on money in a bank account, the rate of growth is proportional to the amount present.
-How long will it take for money in an account to double if the account earns a $7\%$ yearly interest rate with continuous compounding?
+With continuous compounding of interest on money in a bank account, 
+the rate of growth is proportional to the amount present.
+How long will it take for money in an account to double if the 
+account earns a $7\%$ yearly interest rate with continuous compounding?
 
 
 
@@ -475,15 +483,22 @@ The doubling time is approximately
 
 
 \begin{example}[example 6]
-A water tank contains 100 gallons of pure water. Salt water with a concentration of 0.2 lbs/gal is added to the tank at a rate of 3 gallons per minute.
-At the same time, water is drained from the tank at the same rate of 3 gallons per minute.
+A water tank contains 100 gallons of pure water. 
+Salt water with a concentration of 0.2 lbs/gal is added to the 
+tank at a rate of 3 gallons per minute.
+At the same time, water is drained from the tank at the same 
+rate of 3 gallons per minute.
 Find an expression for the amount of salt in the tank at time $t$.\\
-Let $A = A(t)$ represent the amount of salt in the tank at time $t$. Then $A'(t)$ represents the rate of change in the amount of salt at time $t$. Salt is entering the tank at a rate of 0.6 lb/min and 
-salt is leaving the tank at a rate of 0.03A lbs/min. This leads to the differential equation
+Let $A = A(t)$ represent the amount of salt in the tank at time $t$. 
+Then $A'(t)$ represents the rate of change in the amount of salt at time $t$. 
+Salt is entering the tank at a rate of 0.6 lbs/min and 
+salt is leaving the tank at a rate of 0.03A lbs/min. 
+This leads to the differential equation
 \[
 A'(t) = 0.6 - 0.03A(t) 
 \]
-To solve this differential equation, we first rewrite the derivative on the left side:
+To solve this differential equation, we first rewrite the 
+derivative on the left side:
 \[
 \frac{dA}{dt} = 0.6 - 0.03A
 \]
@@ -508,7 +523,7 @@ Removing the absolute value bars, we have
 0.6 - 0.03A = \pm e^C \cdot e^{-0.03t} = Ke^{-0.03t},
 \]
 where K is a nonzero constant.
-subtracting $0.6$ and dividing by $-0.03$ we have 
+Subtracting $0.6$ and dividing by $-0.03$ we have 
 \[
 -0.03A = -0.6 + Ke^{-0.03t} \implies A = \frac{0.6}{0.03} - \frac{1}{0.03}Ke^{-0.03t}
 \]
@@ -521,22 +536,25 @@ Since $0.6/0.03 = 20$ we can write the amount of salt in the tank as
 A= A(t) = 20 - 20e^{-0.03t}
 \]
 Note that as $t\to \infty$, $A(t) \to 20 - 0 = 20$ pounds of salt. 
-This makes sense since we are adding salt at a concentration of 0.2 lbs/gal to a 100 gallon tank and 0.2 lbs/gal $\cdot$ 100 gal = 20 lbs.
+This makes sense since we are adding salt at a concentration of 0.2 lbs/gal 
+to a 100 gallon tank and 0.2 lbs/gal $\cdot$ 100 gal = 20 lbs.
 \end{example}
 
 
 
 \begin{problem}(problem 6a)
 A water tank contains 60 gallons of salt water with 1 pound of salt mixed in. 
-Salt water with a concentration of 0.1 lbs/gal is added to the tank at a rate of 1.5 gallons per minute.
-At the same time, water is drained from the tank at the same rate of 1.5 gallons per minute.
+Salt water with a concentration of 0.1 lbs/gal is added to the tank 
+at a rate of 1.5 gallons per minute.
+At the same time, water is drained from the tank at the same 
+rate of 1.5 gallons per minute.
 How long will it take for the tank to contain 2 pounds of salt?\\
 
 
 Let $A = A(t)$ represent the amount of salt in the tank at time $t$ minutes. \\
 
 
-Salt is entering the tank at a rate of $\; \answer{0.15}$ \; lb/min \\
+Salt is entering the tank at a rate of $\; \answer{0.15}$ \; lbs/min \\
 Salt is leaving the tank at a rate of $\; \answer{0.025A}$ \; lbs/min \\
 
 This leads to the differential equation
@@ -583,15 +601,18 @@ The time it takes for the tank to contain 2 pounds of salt  is approximately
 
 
 \begin{problem}(problem 6b)
-Newtons Law of Cooling states that the rate of cooling of an object at temperature $T = T(t)$ is proportional to the difference between $T$
-and the ambient temperature. A loaf of banana nut bread (with chocolate chips) is removed from an oven at $400^\circ F$ and placed on a cooling rack
+Newton's Law of Cooling states that the rate of cooling of an object 
+at temperature $T = T(t)$ is proportional to the difference between $T$
+and the ambient temperature. A loaf of banana nut bread (with chocolate chips) 
+is removed from an oven at $400^\circ F$ and placed on a cooling rack
 in a kitchen whose temperature is $70^{\circ} F$.  
 Two minutes later, the temperature of the bread is measured to be $250^\circ F$.
 How much longer will take to be at the desired eating temperature of $150^\circ F$ \\
 
 The differential equation that models Newton's Law of Cooling is
 \[
-\frac{dT}{dt} = \answer{k(T-70)}, \; \text{ where $k$ is the constant of proportionality.}
+\frac{dT}{dt} = \answer{k(T-70)}, \; \text{ where $k$ is the constant 
+of proportionality.}
 \]
 
 Separating variables gives

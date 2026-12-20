@@ -18,7 +18,7 @@ We find the average value of a function.
 We will define and compute the average value of a function on an interval. 
 %and find the value(s) of $x$ for which the function equals the average (MVT for Integrals).
 
-\begin{definition}[Average Value] The average value of an integrable function, $f(x)$, on the interval $[a,b]$ is given by
+\begin{definition}[Average Value] The average value of a continuous function, $f(x)$, on the interval $[a,b]$ is given by
 \[
 f_{ave} = \frac{1}{b-a} \int_a^b f(x) \, dx.
 \]
@@ -169,7 +169,7 @@ for some number $c$ in the interval $(a,b)$.
 \end{theorem}
 
 \begin{remark}
-For a positive function, $f(x)$, the Mean Value theorem for Integrals implies that the area under the graph of 
+For a positive function, $f(x)$, the Mean Value Theorem for Integrals implies that the area under the graph of 
 $f(x)$ over the interval $[a,b]$ is equal to the area of a rectangle with base $b-a$ and height $f(c)$.
 
 
@@ -227,7 +227,7 @@ $\answer{3/\ln(7) - 3/2}$
 
 \begin{center}
 \begin{foldable}
-\unfoldable{Here is a detailed, lecture style video on average value:}
+\unfoldable{Here is a detailed, lecture-style video on average value:}
 \youtube{gRJTe1i1muo}
 \end{foldable}
 \end{center}
@@ -236,11 +236,11 @@ $\answer{3/\ln(7) - 3/2}$
 \section{Theoretical Justifications}
 
 In this section, we derive the formula for average value. Recall that we are trying to find the average value of a function, $f(x)$, over an interval, $[a,b]$.
-We begin by subdividing the interval $[a,b]$ into $n$ equal sub-intervals, each of length
+We begin by subdividing the interval $[a,b]$ into $n$ equal subintervals, each of length
 \[
 \Delta x = \frac{b-a}{n}.
 \]
-In each of these $n$ sub-intervals, we choose a sample point.  We denote the sample point in the $i$-th sub-interval by $x_i^*$.
+In each of these $n$ subintervals, we choose a sample point.  We denote the sample point in the $i$-th subinterval by $x_i^*$.
 As an approximation to the average value of the function over the interval $[a,b]$ we take the average of the function values at the sample points:
 \[
 f_{ave} \approx \frac{f(x_1^*) + f(x_2^*)+ \cdots +f(x_n^*)}{n}
@@ -249,7 +249,7 @@ This can be written in summation notation as
 \[
 f_{ave} \approx \frac{1}{n} \sum_{i=1}^n f(x_i^*)
 \]
-Observe that equation in the definition of $\Delta x$ can be rewritten as 
+Observe that the equation in the definition of $\Delta x$ can be rewritten as 
 \[
 \frac{1}{n} = \frac{\Delta x}{b-a}
 \]
