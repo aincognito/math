@@ -523,7 +523,7 @@ Rewrite the integral using the half-angle formula for sine.
 Compute $\displaystyle{\int \cos^4 x \; dx}$
 
 
-Use a half angle formula to rewrite: $\cos^4 x=$
+Use a half-angle formula to rewrite: $\cos^4 x=$
 
 \begin{multipleChoice}
 \choice{$\tfrac14  + \tfrac14\cos^2(2x)$}
@@ -892,7 +892,7 @@ Finally
 
 
 \section{Odd Powers of Secant}
-\begin{example}
+\begin{example}[example 11]
 Compute the indefinite integral:
 \[
 \int \sec x \; dx.
@@ -912,7 +912,7 @@ $u = \sec x + \tan x$. We have $du = [ \sec x\tan x + \sec^2 x] \; dx$ and the i
 \int \sec x \; dx &= \int \frac{\sec^2 x + \sec x\tan x}{\sec x + \tan x} \; dx\\
 &= \int \frac{1}{u} \; du\\
 &= \ln|u| + C\\
-&= \ln|\sec x + \tan x|.
+&= \ln|\sec x + \tan x| + C.
 \end{align*}
 
 \end{example}
@@ -922,7 +922,7 @@ $u = \sec x + \tan x$. We have $du = [ \sec x\tan x + \sec^2 x] \; dx$ and the i
 %\[
 %\int \sec^3(x) \; dx = \frac12 \sec(x) \tan(x) + \frac12 \ln|\sec(x) + \tan(x)| + C.
 %\]
-Furthermore, IBP also gave a reduction formula for higher powers of $\sec(x)$:
+Furthermore, IBP also gave a reduction formula for higher powers ($n\geq 2$) of $\sec(x)$:
 \[
 \int \sec^n x \; dx =  \frac{1}{n-1}\sec^{n-2} x\tan x + \frac{n-2}{n-1}\int \sec^{n-2} x \; dx. 
 \]
@@ -931,7 +931,7 @@ the power is odd, since if $n$ is odd, $n-2$ is also odd.  Therefore, if we repe
 we will eventually be left with $\int \sec x \, dx$
 which we have just solved.
 
-\begin{example}
+\begin{example}[example 12]
 Use the above reduction of powers formula twice to compute the indefinite integral
 \[
 \int \sec^5 x \; dx.
@@ -964,7 +964,7 @@ We will use the reduction of powers formula once again, this time with $n=3$:
 
 \begin{center}
 \begin{foldable}
-\unfoldable{Here are two detailed, lecture style videos on trigonometric integrals:}
+\unfoldable{Here are two detailed, lecture-style videos on trigonometric integrals:}
 \youtube{qbRIlTVP_2E}
 \youtube{G0R-dItF4EA}
 \end{foldable}
