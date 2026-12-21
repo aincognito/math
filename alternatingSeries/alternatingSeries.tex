@@ -258,12 +258,12 @@ First, we consider the non-alternating counterpart of the given series:
 \[
 \sum_{n=0}^\infty \frac{n^2 + 2}{n^3 + 3}.
 \]
-This series diverges by the Limit Comparison Test with the divergent harmonic series since,
-
+We compare this series with the harmonic series using the Limit Comparison Test: 
 \[
 \lim_{n\to\infty} \frac{\left(\frac{n^2 + 2}{n^3 + 3} \right)}{\left(\frac{1}{n} \right)} = \lim_{n\to\infty} \frac{n^3 + 2n}{n^3 + 3} = 1,
 \]
-by the ratio of the leading coefficients. Since $0 < 1< \infty$, the non-alternating counterpart also diverges by the LCT.
+by the ratio of the leading coefficients. Since $0 < 1< \infty$ and the harmonic series diverges, 
+the non-alternating counterpart also diverges.
 Next, we check for conditional convergence using the Alternating Series Test.
 The first condition is satisfied since
 \[
@@ -362,7 +362,7 @@ Does the original alternating series converge conditionally?
 
 \begin{center}
 \begin{foldable}
-\unfoldable{Here is a detailed, lecture style video on the AST:}
+\unfoldable{Here is a detailed, lecture-style video on the AST:}
 \youtube{xeddzMP7FuM}
 \end{foldable}
 \end{center}
@@ -630,7 +630,8 @@ Find the limit:
 \lim_{n\to\infty} \frac{n^2 + 1}{n^2 + n + 1} = \answer{1}.
 \]
 
-Do we need to check the second condition of the AST?
+Do we need to check the second condition of the AST which states 
+that the terms must be decreasing?
 \begin{multipleChoice}
 \choice{Yes}
 \choice[correct]{No}

@@ -18,18 +18,22 @@ We will use the DCT to determine if an infinite series converges or diverges.
 
 In this section, we will determine whether a given series (with positive terms) 
 converges or diverges by comparing it to a series whose behavior is known. 
-Thus, it is important to recall the basic facts about $p$-series and geometric series: 
+Thus, it is important to recall the basic facts about $p$-series and 
+geometric series: 
 \begin{itemize}
 \item
  $p$-series: \; $\displaystyle \sum_{n=1}^\infty \frac{1}{n^p}$, 
 converges if \;$p>1$ \;and diverges if \;$p\leq 1$
 \item
-geometric series:   $\displaystyle \sum_{n=0}^\infty ar^n$, converges if \;$|r|<1$\; and 
+geometric series:   $\displaystyle \sum_{n=0}^\infty ar^n$, 
+converges if \;$|r|<1$\; and 
 diverges if \;$|r|\geq 1$
 \end{itemize}
 
-In the statement of the theorem below, the series $\displaystyle \sum_{n=1}^\infty a_n$ is 
-given and we are to determine whether it converges or diverges. To that end, we will 
+In the statement of the theorem below, the series 
+$\displaystyle \sum_{n=1}^\infty a_n$ is 
+given and we are to determine whether it converges or diverges. 
+To that end, we will 
 compare the given series to a series of our choosing, denoted in the theorem 
 by $\displaystyle \sum_{n=1}^\infty b_n$.
 
@@ -38,25 +42,30 @@ by $\displaystyle \sum_{n=1}^\infty b_n$.
  Suppose $a_n, b_n \geq 0$ for all $n$.\\
 \begin{itemize}
 \item
-If $\; \displaystyle{\sum_{n=1}^\infty b_n}$ converges, and $a_n \leq b_n$ for all $n$,  
+If $\; \displaystyle{\sum_{n=1}^\infty b_n}$ converges, 
+and $a_n \leq b_n$ for all $n$,  
 then $\displaystyle{\sum_{n=1}^\infty a_n}$ converges.\\
 In words: less than a convergent series is convergent.\\
 \item
-If $\; \displaystyle{\sum_{n=1}^\infty b_n}$ diverges, and $a_n \geq b_n$ for all $n$,  
+If $\; \displaystyle{\sum_{n=1}^\infty b_n}$ diverges, 
+and $a_n \geq b_n$ for all $n$,  
 then $\displaystyle{\sum_{n=1}^\infty a_n}$ diverges.\\
 In words: greater than a divergent series is divergent.\\
 \end{itemize}
 \end{theorem}
 
-Unfortunately, the Direct Comparison Test is sometimes inconclusive, as noted in the following remark.
+Unfortunately, the Direct Comparison Test is sometimes inconclusive, 
+as noted in the following remark.
 \begin{remark}
 \begin{itemize}
 \item
-If $\; \displaystyle{\sum_{n=1}^\infty b_n}$ converges, and $a_n \geq b_n$ for all $n$,  
+If $\; \displaystyle{\sum_{n=1}^\infty b_n}$ converges, 
+and $a_n \geq b_n$ for all $n$,  
 then no conclusion can be made regarding $\displaystyle{\sum_{n=1}^\infty a_n}$ \\
 In words: greater than a convergent series is inconclusive.\\
 \item
-If $\; \displaystyle{\sum_{n=1}^\infty b_n}$ diverges, and $a_n \leq b_n$ for all $n$,  
+If $\; \displaystyle{\sum_{n=1}^\infty b_n}$ diverges, 
+and $a_n \leq b_n$ for all $n$,  
 then no conclusion can be made regarding $\displaystyle{\sum_{n=1}^\infty a_n}$\\
 In words: less than a divergent series is inconclusive.\\
 \end{itemize}
@@ -117,12 +126,14 @@ Which series should we compare this to?
 Which way does the comparison go?
 
 \begin{multipleChoice}
-\choice[correct]{ $\displaystyle{\frac{1}{n^3 + 1} \leq \frac{1}{n^3}}$ for $n \geq 1$}
+\choice[correct]{ $\displaystyle{\frac{1}{n^3 + 1} \leq \frac{1}{n^3}}$ 
+for $n \geq 1$}
 \choice{$\displaystyle{\frac{1}{n^3 + 1} \geq \frac{1}{n^3}}$ for $n \geq 1$}
 \end{multipleChoice}
 
 
-Describe the behavior of the series $\displaystyle{\sum_{n=1}^\infty \frac{1}{n^3 + 1}:}$
+Describe the behavior of the series 
+$\displaystyle{\sum_{n=1}^\infty \frac{1}{n^3 + 1}:}$
 \begin{multipleChoice}
 \choice[correct]{Converges by DCT}
 \choice{Diverges by DCT}
@@ -143,15 +154,18 @@ We will use the DCT with the series
 \[
 \sum_{n=0}^\infty \left(\frac34\right)^n.
 \]
- This is a geometric series with common ratio, $r = 3/4$. Since $-1 < \frac 34 < 1$, this series converges.
-To make the comparison, first note that $4^n + 1 > 4^n > 0$ for all $n \geq 0$. By taking the reciprocal of both sides,
+ This is a geometric series with common ratio, $r = 3/4$. 
+ Since $-1 < \frac 34 < 1$, this series converges.
+To make the comparison, first note that $4^n + 1 > 4^n > 0$ for 
+all $n \geq 0$. By taking the reciprocal of both sides,
 we have 
 \[
 \frac{1}{4^n + 1} < \frac{1}{4^n} \; \; \text{ for } \;\; n \geq 0,
 \]
 and multiplying by $3^n$ we get
 \[
-\frac{3^n}{4^n + 1} < \frac{3^n}{4^n} = \left(\frac34\right)^n \;\; \text{ for } \;\; n \geq 0.
+\frac{3^n}{4^n + 1} < \frac{3^n}{4^n} = \left(\frac34\right)^n \;\; 
+\text{ for } \;\; n \geq 0.
 \]
 Therefore, by the DCT (case 1), 
 \[
@@ -162,7 +176,8 @@ Therefore, by the DCT (case 1),
 
 
 \begin{problem}(problem 2)
-Determine if the series converges or diverges: $\;\displaystyle \sum_{n=0}^\infty \frac{1}{3^n + 1}$
+Determine if the series converges or diverges: 
+$\;\displaystyle \sum_{n=0}^\infty \frac{1}{3^n + 1}$
 
 Which series should we compare this to?
 
@@ -204,7 +219,8 @@ We will use the DCT with the series
 \sum_{n=1}^\infty \frac{1}{n^3}.
 \]
 This is a $p$-series with $p=3 >1$ and so it converges.
-To make the comparison, first note that $0 \leq \sin^2(n) \leq 1$ for all $n \geq 1$. Dividing by $n^3$,
+To make the comparison, first note that $0 \leq \sin^2(n) \leq 1$ for 
+all $n \geq 1$. Dividing by $n^3$,
 we have 
 \[
 \frac{\sin^2(n)}{n^3} \leq \frac{1}{n^3} \; \; \text{ for } \; \; n \geq 1,
@@ -220,7 +236,8 @@ and so by the DCT (case 1),
 
 
 \begin{problem}(problem 3)
-Determine if the series converges or diverges: $\sum_{n=0}^\infty \frac{\cos^2(n)}{2^n + 1}$\\
+Determine if the series converges or diverges: 
+$\sum_{n=0}^\infty \frac{\cos^2(n)}{2^n + 1}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -235,7 +252,8 @@ Which way does the comparison go?
 \choice{$\frac{\cos^2(n)}{2^n + 1} \geq \frac{1}{2^n}$ for $n \geq 0$}
 \end{multipleChoice}
 
-Describe the behavior of the series $\sum_{n=0}^\infty {\cos^2(n)}{2^n + 1}:$
+Describe the behavior of the series 
+$\sum_{n=0}^\infty \frac{\cos^2(n)}{2^n + 1}:$
 \begin{multipleChoice}
 \choice[correct]{Converges by DCT}
 \choice{Diverges by DCT}
@@ -258,12 +276,14 @@ We will use the DCT with the divergent harmonic series
 \sum_{n=1}^\infty \frac{1}{n}.
 \]
  
-To make the comparison, first note that $0 \leq \cos^4(n) \leq 1$ for all $n \geq 1$. Dividing by $n$,
+To make the comparison, first note that $0 \leq \cos^4(n) \leq 1$ for 
+all $n \geq 1$. Dividing by $n$,
 we have 
 \[
 \frac{\cos^4(n)}{n} \leq \frac{1}{n} \; \; \text{ for } \; \; n \geq 1.
 \]
-Noting that this comparison goes in the wrong direction (smaller than a divergent), the DCT gives \textbf{no conclusion}
+Noting that this comparison goes in the wrong direction 
+(smaller than a divergent), the DCT gives \textbf{no conclusion}
 about the behavior of the series $\sum_{n=1}^\infty \frac{\cos^4(n)}{n}$.
 \end{example}
 
@@ -271,7 +291,8 @@ about the behavior of the series $\sum_{n=1}^\infty \frac{\cos^4(n)}{n}$.
 
 
 \begin{problem}(problem 4)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=1}^\infty \frac{n^2}{n^3 + 1}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=1}^\infty \frac{n^2}{n^3 + 1}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -308,17 +329,20 @@ We will use the DCT with the divergent harmonic series
 \sum_{n=2}^\infty \frac{1}{n}.
 \]
 
-To make the comparison, first note that $0 < \sqrt{n^2 -1} < \sqrt{n^2} = n$ for all $n \geq 2$. By taking the reciprocal of both sides,
+To make the comparison, first note that $0 < \sqrt{n^2 -1} < \sqrt{n^2} = n$ 
+for all $n \geq 2$. By taking the reciprocal of both sides,
 we have 
 \[
 \frac{1}{\sqrt{n^2 -1}} > \frac{1}{n},
 \]
-and so by the DCT (case 2), $\sum_{n=2}^\infty \frac{1}{\sqrt{n^2 -1}}$ also diverges.
+and so by the DCT (case 2), $\sum_{n=2}^\infty \frac{1}{\sqrt{n^2 -1}}$ 
+also diverges.
 \end{example}
 
 
 \begin{problem}(problem 5)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=1}^\infty \frac{n+3}{n^2}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=1}^\infty \frac{n+3}{n^2}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -355,11 +379,14 @@ We will use the DCT with the divergent geometric series
 \sum_{n=0}^\infty \left(\frac32\right)^n.
 \]
 
-To make the comparison, first note that $3^n + 5 > 3^n > 0$ for all $n \geq 0$. Dividing by $2^n$, we have 
+To make the comparison, first note that $3^n + 5 > 3^n > 0$ for 
+all $n \geq 0$. Dividing by $2^n$, we have 
 \[
-\frac{3^n + 5}{2^n} > \frac{3^n}{2^n} = \left(\frac32\right)^n \;\; \text{ for } \;\; n \geq 0,
+\frac{3^n + 5}{2^n} > \frac{3^n}{2^n} = \left(\frac32\right)^n \;\; 
+\text{ for } \;\; n \geq 0,
 \]
-and so by the DCT (case 2), $\sum_{n=0}^\infty \frac{2^n + 5}{3^n}$ also diverges.
+and so by the DCT (case 2), $\sum_{n=0}^\infty \frac{3^n + 5}{2^n}$ 
+also diverges.
 \end{example}
 
 
@@ -402,7 +429,8 @@ We will use the DCT with the series
 \sum_{n=2}^\infty \frac{1}{n\ln(n)}
 \]
  which diverges (as shown in the section on the Integral Test).
-To make the comparison, first note that $0 < \ln(n) < n\ln(n)$ for all $n \geq 2$. Taking reciprocals, we have 
+To make the comparison, first note that $0 < \ln(n) < n\ln(n)$ for all $n \geq 2$. 
+Taking reciprocals, we have 
 \[
 \frac{1}{\ln(n)} > \frac{1}{n\ln(n)}  \;\; \text{ for } \;\; n \geq 2,
 \]
@@ -421,20 +449,25 @@ We will use the DCT with the convergent p-series
 \sum_{n=1}^\infty \frac{1}{n^2}.
 \]
 
-To make the comparison, first note that $ n+2 > n$ for all $n \geq 1$. Dividing by $n^3$,
+To make the comparison, first note that $ n+2 > n$ for all $n \geq 1$. 
+Dividing by $n^3$,
 we have 
 \[
 \frac{n+2}{n^3} > \frac{n}{n^3} = \frac{1}{n^2} \; \; \text{ for } \; \; n \geq 1.
 \]
-Noting that this comparison goes in the wrong direction (larger than a convergent), the DCT gives \textbf{no conclusion}
-about the behavior of the series $\sum_{n=1}^\infty \frac{n+2}{n^3}$. In the next section on the Limit Comparison Test, 
-we will learn a technique that allows us to make a conclusion about this series by means of a slightly different type of comparison.
+Noting that this comparison goes in the wrong direction 
+(larger than a convergent), the DCT gives \textbf{no conclusion}
+about the behavior of the series $\sum_{n=1}^\infty \frac{n+2}{n^3}$. 
+In the next section on the Limit Comparison Test, 
+we will learn a technique that allows us to make a conclusion about 
+this series by means of a slightly different type of comparison.
 \end{example}
 
 
 
 \begin{problem}(problem 8)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=1}^\infty \frac{n^3 +3}{n^6}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=1}^\infty \frac{n^3 +3}{n^6}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -466,7 +499,7 @@ Describe the behavior of the series $\sum_{n=1}^\infty \frac{n^3+3}{n^6}:$
 
 \begin{center}
 \begin{foldable}
-\unfoldable{Here is a detailed, lecture style video on the Direct Comparison Test:}
+\unfoldable{Here is a detailed, lecture-style video on the Direct Comparison Test:}
 \youtube{2IQC8-9HP1w}
 \end{foldable}
 \end{center}
@@ -476,7 +509,8 @@ Describe the behavior of the series $\sum_{n=1}^\infty \frac{n^3+3}{n^6}:$
 
 
 \begin{problem}(problem 9)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=0}^\infty \frac{4^n + 1}{2^n}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=0}^\infty \frac{4^n + 1}{2^n}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -504,7 +538,8 @@ Describe the behavior of the series $\sum_{n=0}^\infty \frac{4^n + 1}{2^n}:$
 
 
 \begin{problem}(problem 10)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=0}^\infty \frac{\sin^8(n)}{4^n + 1}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=0}^\infty \frac{\sin^8(n)}{4^n + 1}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -519,7 +554,8 @@ Which way does the comparison go?
 \choice{$\frac{\sin^8(n)}{4^n + 1} \geq \frac{1}{4^n}$ for $n \geq 0$}
 \end{multipleChoice}
 
-Describe the behavior of the series $\sum_{n=0}^\infty \frac{\sin^8(n)}{4^n + 1}:$
+Describe the behavior of the series 
+$\sum_{n=0}^\infty \frac{\sin^8(n)}{4^n + 1}:$
 \begin{multipleChoice}
 \choice[correct]{Converges by DCT}
 \choice{Diverges by DCT}
@@ -532,7 +568,8 @@ Describe the behavior of the series $\sum_{n=0}^\infty \frac{\sin^8(n)}{4^n + 1}
 
 
 \begin{problem}(problem 11)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=0}^\infty \frac{1}{2^n + 3}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=0}^\infty \frac{1}{2^n + 3}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -561,7 +598,8 @@ Describe the behavior of the series $\sum_{n=0}^\infty \frac{1}{2^n + 3}:$
 
 
 \begin{problem}(problem 12)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=1}^\infty \frac{n^2 +1}{n^6}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=1}^\infty \frac{n^2 +1}{n^6}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -588,7 +626,8 @@ Describe the behavior of the series $\sum_{n=1}^\infty \frac{n^2+1}{n^6}:$
 
 
 \begin{problem}(problem 13)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=1}^\infty \frac{n^3+4}{n^4}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=1}^\infty \frac{n^3+4}{n^4}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -599,7 +638,7 @@ Which series should we compare this to?
 
 Which way does the comparison go?
 \begin{multipleChoice}
-\choice{ $\frac{n^ + 4}{n^4} \leq \frac{1}{n}$ for $n \geq 1$}
+\choice{ $\frac{n^3 + 4}{n^4} \leq \frac{1}{n}$ for $n \geq 1$}
 \choice[correct]{$\frac{n^3+4}{n^4} \geq \frac{1}{n}$ for $n \geq 1$}
 \end{multipleChoice}
 
@@ -617,7 +656,8 @@ Describe the behavior of the series $\sum_{n=1}^\infty \frac{n^3 + 4}{n^4}:$
 
 
 \begin{problem}(problem 14)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=1}^\infty \frac{n^5}{n^6 + 4}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=1}^\infty \frac{n^5}{n^6 + 4}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -647,7 +687,8 @@ Describe the behavior of the series $\sum_{n=1}^\infty \frac{n^5}{n^6 + 2}:$
 
 
 \begin{problem}(problem 15)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=1}^\infty \frac{n}{n^3 + 1}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=1}^\infty \frac{n}{n^3 + 1}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}

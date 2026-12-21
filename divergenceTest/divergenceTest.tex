@@ -19,21 +19,29 @@ We determine if an infinite series diverges.
 \begin{definition}[Infinite Series]
 We define
 \[\sum_{n=1}^\infty a_n = \lim_{N \to \infty} \sum_{n=1}^N a_n.\]
-If this limit is not finite or does not exist, then we say that the infinite series \textbf{diverges}.
-If this limit is a finite number, then we say that the infinite series \textbf{converges}.
+If this limit is not finite or does not exist, then we say that the 
+infinite series \textbf{diverges}.
+If this limit is a finite number, then we say that the infinite 
+series \textbf{converges}.
 \end{definition}
 
 \begin{remark}
-The sum, $\displaystyle{\sum_{n=1}^N a_n}$, is called the $N^{th}$ partial sum of the infinite series
-$\displaystyle{\sum_{n=1}^\infty a_n}$. Thus, in words, we define an infinite series to be the limit of its partial sums.
-This is reminiscent of an improper integral which is also defined in terms of a limit.
+The sum, $\displaystyle{\sum_{n=1}^N a_n}$, is called the $N^{th}$ partial 
+sum of the infinite series
+$\displaystyle{\sum_{n=1}^\infty a_n}$. Thus, in words, we define an 
+infinite series to be the limit of its partial sums.
+This is reminiscent of an improper integral which is also defined in 
+terms of a limit.
 \end{remark}
 
 \section{Test for Divergence}
 
-In this section, we will learn a simple criterion for the divergence of an infinite series.
-The main idea is that in order for an infinite series to converge to a finite value, the terms in the series
-must approach zero. We now state this fact in its equivalent \textbf{contrapositive} form.
+In this section, we will learn a simple criterion for the divergence of 
+an infinite series.
+The main idea is that in order for an infinite series to converge to a 
+finite value, the terms in the series
+must approach zero. We now state this fact in its 
+equivalent \textbf{contrapositive} form.
 
 
 \begin{theorem}[Test for Divergence]
@@ -49,7 +57,10 @@ must approach zero. We now state this fact in its equivalent \textbf{contraposit
 \end{theorem}
 
 \begin{remark}
-It is important to recognize that if $\displaystyle{\lim_{n \to \infty} a_n = 0}$ then the series, $\displaystyle{\sum_{n=1}^\infty a_n}$, may either converge or diverge.
+It is important to recognize that if 
+$\displaystyle{\lim_{n \to \infty} a_n = 0}$ 
+then the series, $\displaystyle{\sum_{n=1}^\infty a_n}$, 
+may either converge or diverge.
 \end{remark}
 
 \begin{example}[example 1]
@@ -57,11 +68,15 @@ Consider the infinite series
 \[
 \sum_{n=1}^\infty \frac{n+1}{2n+3}.
 \]
-The degree of the numerator and denominator of $a_n$ are equal (they are both one), so we can use the ratio of the lead coefficients to determine that
+The degree of the numerator and denominator of $a_n$ are 
+equal (they are both one), so we can use the ratio of the lead 
+coefficients to determine that
 \[
 \lim_{n\to \infty} \frac{n+1}{2n+3} = \frac12.
 \]
-Since this limit is not zero, we can conclude that the series $\displaystyle{\sum_{n=1}^\infty \frac{n+1}{2n+3}}$ diverges by the Test for Divergence. 
+Since this limit is not zero, we can conclude that the series 
+$\displaystyle{\sum_{n=1}^\infty \frac{n+1}{2n+3}}$ diverges by 
+the Test for Divergence. 
 \end{example}
 
 \begin{problem}(problem 1a)
@@ -174,7 +189,8 @@ Consider the infinite series
 \[
 \sum_{n=1}^\infty \frac{n+1}{2n^2+3}.
 \]
-The degree of the numerator (one) is less than the degree of the denominator (two) so
+The degree of the numerator (one) is less than the degree of the 
+denominator (two) so
 \[
 \lim_{n\to \infty} \frac{n+1}{2n^2+3} = 0,
 \]
@@ -268,15 +284,20 @@ By the test for divergence, the series
 
 
 \begin{remark}
-Note that the test for divergence can NEVER be used to conclude that an infinite series converges.
+Note that the test for divergence can NEVER be used to conclude that 
+an infinite series converges.
 \end{remark}
 
 
 \section{Proof of the Test for Divergence}
-To prove the test for divergence, we will show that if $\displaystyle{\sum_{n=1}^\infty a_n}$ converges, then the limit, 
-$\displaystyle{\lim_{n \to \infty} a_n}$, must equal zero. The logic is then that if this limit is not zero, 
-the associated series cannot converge, and it therefore must diverge. We begin by considering the partial sums of the series, $S_N$.
-Since the series converges, the limit of the partial sums exists and equals a finite value, which we will call $L$.
+To prove the test for divergence, we will show that if 
+$\displaystyle{\sum_{n=1}^\infty a_n}$ converges, then the limit, 
+$\displaystyle{\lim_{n \to \infty} a_n}$, must equal zero. 
+The logic is then that if this limit is not zero, 
+the associated series cannot converge, and it therefore must diverge. 
+We begin by considering the partial sums of the series, $S_N$.
+Since the series converges, the limit of the partial sums 
+exists and equals a finite value, which we will call $L$.
 In mathematical symbols, 
 \[
 \lim_{N \to \infty} S_N = L, 
@@ -287,7 +308,7 @@ S_N = \sum_{n=1}^N a_n.
 \]
 To proceed, we make the following two observations:
 \[
-(1)\qquad \lim_{N \to \infty} S_{N-1} = L
+(1)\qquad \lim_{N \to \infty} S_{N-1} = L,
 \]
 and 
 \[
@@ -297,8 +318,10 @@ Putting these facts together, we can conclude that
 \[
 \lim_{N \to \infty} a_N = \lim_{N \to \infty} (S_N - S_{N-1}) = L-L = 0.
 \]
-In the above limit, there is nothing special about the index $N$ (it was only helpful in dealing with the partial sums, $S_N$) 
-and we can change it to $n$ to match statement in the theorem. We have therefore proved the theorem, since if 
+In the above limit, there is nothing special about the 
+index $N$ (it was only helpful in dealing with the partial sums, $S_N$) 
+and we can change it to match statement in the theorem. 
+We have therefore proved the theorem, since if 
 \[
 \sum_{n=1}^\infty a_n = L \; (\text{i.e., the series converges}),
 \]
@@ -306,8 +329,10 @@ then
 \[
 \lim_{n \to \infty} a_n = 0.
 \]
-We will wrap up this section by examining the converse of the Test for Divergence.
-It was mentioned in the remark following the statement of the theorem above, that if the limit of the terms is zero,
+We will wrap up this section by examining the converse of the 
+Test for Divergence.
+It was mentioned in the remark following the statement of the theorem above, 
+that if the limit of the terms is zero,
 the associated series could either converge or diverge.
 We now present two classic series which exemplify this point.
 The two series are
@@ -318,9 +343,11 @@ and
 \[
 (2) \qquad 1 + \frac12 +  \frac13 + \frac14 + \cdots.
 \]
-In both cases, the limit of the terms is zero, but the first series converges while the second series diverges.
+In both cases, the limit of the terms is zero, but the first series 
+converges (to a sum of $2$), while the second series diverges.
 We will explore both of these series in future sections 
-(the first in the section on Geometric Series and the second in the section on the Integral Test).
+(the first in the section on Geometric Series and the second in 
+the section on the Integral Test).
 
 
 
@@ -328,7 +355,7 @@ We will explore both of these series in future sections
 
 \begin{center}
 \begin{foldable}
-\unfoldable{Here is a detailed, lecture style video on the Test for Divergence:}
+\unfoldable{Here is a detailed, lecture-style video on the Test for Divergence:}
 \youtube{Ttq3S0GAtEA}
 \end{foldable}
 \end{center}

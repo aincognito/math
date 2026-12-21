@@ -15,11 +15,17 @@ We will use the LCT to determine if a series converges or diverges.
 \maketitle
 
 \section{Limit Comparison Test}
-We have seen that the Direct Comparison Test can be inconclusive if the comparison goes in the wrong direction. 
+We have seen that the Direct Comparison Test can be inconclusive if the 
+comparison goes in the wrong direction. 
 In these cases, the Limit Comparison Test (LCT) can be used instead.
-As its name suggests, the LCT involves computing a limit. More precisely, it involves computing the limit of the ratio of a given series with 
-another series whose behavior is known.  The idea is that if the limit of the ratio of these two series is a positive number, $L$, then the two series
-will have the same behavior, as one of them is essentially a multiple of the other. We state this in the following theorem.
+As its name suggests, the LCT involves computing a limit. 
+More precisely, it involves computing the limit of the ratio of the terms in a 
+given series with those from
+another series whose behavior is known.  
+The idea is that if the limit of the ratio of the terms of these two series is a 
+positive number, $L$, then the two series
+will have the same behavior, as one of them is essentially a 
+multiple of the other. We state this in the following theorem.
 
 \begin{theorem}[Limit Comparison Test]
 Suppose $a_n, b_n > 0$ for all $n$.
@@ -40,11 +46,14 @@ have the same behavior, i.e., they either both converge or both diverge.
 
 
 \begin{remark}
-In practical applications of the LCT, the given series is $\displaystyle{\sum_{n=1}^\infty a_n}$
-and the series we choose to compare it with is $\displaystyle{\sum_{n=1}^\infty b_n}$.
+In practical applications of the LCT, the given series is 
+$\displaystyle{\sum_{n=1}^\infty a_n}$
+and the series we choose to compare it with is 
+$\displaystyle{\sum_{n=1}^\infty b_n}$.
 \end{remark}
 
-The LCT is inconclusive if the limit DNE, but if the limit is zero or infinity, then there is a partial conclusion as mentioned in the following remark.
+The LCT is inconclusive if the limit DNE, but if the limit is zero or infinity, 
+then there is a partial conclusion as follows:
 
 \begin{remark}
 If $L = 0$ and $\displaystyle{\sum_{n=1}^\infty b_n}$ converges, 
@@ -59,23 +68,31 @@ Determine if the series
 \[
 \sum_{n=1}^\infty \frac{n+2}{n^3}
 \]
-converges or diverges.(We saw this series in the section on the DCT and were not able to make a conclusion).\\
-We will use the LCT with the convergent p-series: $\displaystyle{\sum_{n=1}^\infty \frac{1}{n^2}} \;\;(p = 2 >1)$. We have:
+converges or diverges.(We saw this series in the section on the DCT and 
+were not able to make a conclusion).\\
+We will use the LCT with the convergent p-series: 
+$\displaystyle{\sum_{n=1}^\infty \frac{1}{n^2}} \;\;(p = 2 >1)$. We have:
 \[
-\lim_{n \to \infty} \frac{\left(\frac{n+2}{n^3}\right)}{\left(\frac{1}{n^2}\right)} = \lim_{n \to \infty} \frac{(n+2)n^2}{n^3}
+\lim_{n \to \infty} \frac{\left(\frac{n+2}{n^3}\right)}{\left(\frac{1}{n^2}\right)}
+ = \lim_{n \to \infty} \frac{(n+2)n^2}{n^3}
 \]
 \[
 = \lim_{n \to \infty} \frac{n^3 +2n^2}{n^3} = 1,
 \]
-using the ratio of the leading coefficients. We now make our conclusion using the value $L = 1$. Since $0 < 1 < \infty$ and the series $\displaystyle{\sum_{n=1}^\infty \frac{1}{n^2}}$
-converges, the series $\displaystyle{\sum_{n=1}^\infty \frac{n+2}{n^3}}$ also converges by the LCT.
+using the ratio of the leading coefficients. 
+We now make our conclusion using the value $L = 1$. 
+Since $0 < 1 < \infty$ and the 
+series $\displaystyle{\sum_{n=1}^\infty \frac{1}{n^2}}$
+converges, the series $\displaystyle{\sum_{n=1}^\infty \frac{n+2}{n^3}}$ 
+also converges by the LCT.
 \end{example}
 
 
 
 
 \begin{problem}(problem 1)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=1}^\infty \frac{5n^2 + 1}{3n^4 - 2}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=1}^\infty \frac{5n^2 + 1}{3n^4 - 2}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -91,7 +108,8 @@ What is the value of the limit in the LCT?
 \choice[correct]{$L = 5/3$}
 \end{multipleChoice}
 
-Describe the behavior of the series $\displaystyle{\sum_{n=1}^\infty \frac{5n^2 + 1}{3n^4 - 2}:}$
+Describe the behavior of the series 
+$\displaystyle{\sum_{n=1}^\infty \frac{5n^2 + 1}{3n^4 - 2}:}$
 \begin{multipleChoice}
 \choice[correct]{Converges by LCT}
 \choice{Diverges by LCT}
@@ -109,7 +127,8 @@ Determine if the series
 \]
 converges or diverges.\\
 We will use the LCT with the convergent geometric 
-series: $\displaystyle{\sum_{n=1}^\infty \left(\frac23\right)^n \;\;(r = 2/3, |r| < 1)}$. 
+series: 
+$\displaystyle{\sum_{n=0}^\infty \left(\frac23\right)^n \;\;(r = 2/3, |r| < 1)}$. 
 We have:
 \begin{align*}
 \lim_{n \to \infty} \frac{\left(\frac{2^n + 4}{3^n + 1}\right)}{\left(\frac23\right)^n} &= \lim_{n \to \infty} \frac{\left(\frac{2^n + 4}{3^n + 1}\right)}{\left(\frac{2^n}{3^n}\right)}\\
@@ -119,15 +138,21 @@ We have:
 &= 1
 \end{align*}
 
-using L'Hopital's rule on each of the last two limits. We now make our conclusion using the value $L = 1$. Since $0 < 1 < \infty$ and the series $\displaystyle{\sum_{n=0}^\infty \left(\frac23\right)^n}$
-converges, the series $\displaystyle{\sum_{n=0}^\infty \frac{2^n + 4}{3^n + 1}}$ also converges by the LCT.
+The last two limits follow by dividing by the appropriate exponential term. 
+We now make our conclusion using the value $L = 1$. 
+Since $0 < 1 < \infty$ and the series 
+$\displaystyle{\sum_{n=0}^\infty \left(\frac23\right)^n}$
+converges, the series 
+$\displaystyle{\sum_{n=0}^\infty \frac{2^n + 4}{3^n + 1}}$ also 
+converges by the LCT.
 \end{example}
 
 
 
 
 \begin{problem}(problem 2)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=0}^\infty \frac{5^n + 1}{2^n + 3}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=0}^\infty \frac{5^n + 1}{2^n + 3}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -143,7 +168,8 @@ What is the value of the limit in the LCT?
 \choice{$L = 2$}
 \end{multipleChoice}
 
-Describe the behavior of the series $\displaystyle{\sum_{n=0}^\infty \frac{5^n + 1}{2^n + 3}:}$
+Describe the behavior of the series 
+$\displaystyle{\sum_{n=0}^\infty \frac{5^n + 1}{2^n + 3}:}$
 \begin{multipleChoice}
 \choice{Converges by LCT}
 \choice[correct]{Diverges by LCT}
@@ -162,22 +188,29 @@ Determine if the series
 \sum_{n=1}^\infty \frac{n^2 + 5n + 12}{n^3 + 6n^2 + 2n}
 \]
 converges or diverges.\\
-We will use the LCT with the divergent harmonic series: $\displaystyle{\sum_{n=1}^\infty \frac{1}{n}}$. We have:
+We will use the LCT with the divergent harmonic series: 
+$\displaystyle{\sum_{n=1}^\infty \frac{1}{n}}$. We have:
 \[
 \lim_{n \to \infty} \frac{\left(\frac{n^2 + 5n + 12}{n^3 + 6n^2 + 2n}\right)}{\left(\frac{1}{n}\right)} = \lim_{n \to \infty} \frac{(n^2 + 5n + 12)n}{n^3 + 6n^2 + 2n}
 \]
 \[
 = \lim_{n \to \infty} \frac{n^3 + 5n^2 + 12n}{n^3 + 6n^2 + 2n} = 1,
 \]
-using the ratio of the leading coefficients. We now make our conclusion using the value $L = 1$. Since $0 < 1 < \infty$ and the series $\displaystyle{\sum_{n=1}^\infty \frac{1}{n}}$
-diverges, the series $\displaystyle{\sum_{n=1}^\infty \frac{n^2 + 5n + 12}{n^3 + 6n^2 + 2n}}$ also diverges by the LCT.
+using the ratio of the leading coefficients. 
+We now make our conclusion using the value $L = 1$. 
+Since $0 < 1 < \infty$ and the 
+series $\displaystyle{\sum_{n=1}^\infty \frac{1}{n}}$
+diverges, the series 
+$\displaystyle{\sum_{n=1}^\infty \frac{n^2 + 5n + 12}{n^3 + 6n^2 + 2n}}$ 
+also diverges by the LCT.
 \end{example}
 
 
 
 
 \begin{problem}(problem 3)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=1}^\infty \frac{4n^3 -3}{5n^4 + n}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=1}^\infty \frac{4n^3 -3}{5n^4 + n}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -193,7 +226,8 @@ What is the value of the limit in the LCT?
 \choice{$L = 1$}
 \end{multipleChoice}
 
-Describe the behavior of the series $\displaystyle{\sum_{n=1}^\infty \frac{4n^3 -3}{5n^4 +n}:}$
+Describe the behavior of the series 
+$\displaystyle{\sum_{n=1}^\infty \frac{4n^3 -3}{5n^4 +n}:}$
 \begin{multipleChoice}
 \choice{Converges by LCT}
 \choice[correct]{Diverges by LCT}
@@ -212,22 +246,29 @@ Determine if the series
 \sum_{n=1}^\infty \frac{1}{\sqrt{n^2 + 1}}
 \]
 converges or diverges.\\
-We will use the LCT with the divergent harmonic series: $\displaystyle{\sum_{n=1}^\infty \frac{1}{n}}$. We have:
+We will use the LCT with the divergent harmonic series: 
+$\displaystyle{\sum_{n=1}^\infty \frac{1}{n}}$. We have:
 \[
-\lim_{n \to \infty} \frac{\left(\frac{1}{\sqrt{n^2 + 1}}\right)}{\left(\frac{1}{n}\right)} = \lim_{n \to \infty} \frac{n}{\sqrt{n^2 + 1}}
+\lim_{n \to \infty} \frac{\left(\frac{1}{\sqrt{n^2 + 1}}\right)}{\left(\frac{1}{n}\right)} 
+= \lim_{n \to \infty} \frac{n}{\sqrt{n^2 + 1}}
 \]
 \[
-= \lim_{n \to \infty} \frac{n}{n\sqrt{1 + \frac{1}{n^2}}} = \lim_{n \to \infty} \frac{1}{\sqrt{1 + \frac{1}{n^2}}} = 1.
+= \lim_{n \to \infty} \frac{n}{n\sqrt{1 + \frac{1}{n^2}}} 
+= \lim_{n \to \infty} \frac{1}{\sqrt{1 + \frac{1}{n^2}}} = 1.
 \]
-We now make our conclusion using the value $L = 1$. Since $0 < 1 < \infty$ and the series $\displaystyle{\sum_{n=1}^\infty \frac{1}{n}}$
-diverges, the series $\displaystyle{\sum_{n=1}^\infty \frac{1}{\sqrt{n^2 + 1}}}$ also diverges by the LCT.
+We now make our conclusion using the value $L = 1$. 
+Since $0 < 1 < \infty$ and the series $\displaystyle{\sum_{n=1}^\infty \frac{1}{n}}$
+diverges, the series 
+$\displaystyle{\sum_{n=1}^\infty \frac{1}{\sqrt{n^2 + 1}}}$ also 
+diverges by the LCT.
 \end{example}
 
 
 
 
 \begin{problem}(problem 4)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=1}^\infty \frac{1}{\sqrt{2n^6 - 1}}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=1}^\infty \frac{1}{\sqrt{2n^6 - 1}}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -243,7 +284,8 @@ What is the value of the limit in the LCT?
 \choice[correct]{$L = 1/\sqrt2$}
 \end{multipleChoice}
 
-Describe the behavior of the series $\sum_{n=1}^\infty \frac{1}{\sqrt{2n^6 - 1}}:$
+Describe the behavior of the series 
+$\sum_{n=1}^\infty \frac{1}{\sqrt{2n^6 - 1}}:$
 \begin{multipleChoice}
 \choice[correct]{Converges by LCT}
 \choice{Diverges by LCT}
@@ -258,14 +300,16 @@ Since the limits
 \[
 \lim_{n \to \infty} \sin(n) \;\; \text{ and } \;\; \lim_{n \to \infty} \cos(n)
 \]
-do not exist (due to oscillation), the LCT is generally not effective in problems involving $\sin(n)$ and $\cos(n)$. Try the DCT instead.
+do not exist (due to oscillation), the LCT is generally not effective 
+in problems involving $\sin(n)$ and $\cos(n)$. Try the DCT instead.
 \end{remark}
 
 \section{Video Lesson}
 
 \begin{center}
 \begin{foldable}
-\unfoldable{Here is a detailed, lecture style video on the Limit Comparison Test:}
+\unfoldable{Here is a detailed, lecture-style video on the 
+Limit Comparison Test:}
 \youtube{d2ei8EG-hyo}
 \end{foldable}
 \end{center}
@@ -275,7 +319,8 @@ do not exist (due to oscillation), the LCT is generally not effective in problem
 
 
 \begin{problem}(problem 5)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=0}^\infty \frac{6^n + 5}{3^n + 2}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=0}^\infty \frac{6^n + 5}{3^n + 2}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -291,7 +336,8 @@ What is the value of the limit in the LCT?
 \choice[correct]{$L = 1$}
 \end{multipleChoice}
 
-Describe the behavior of the series $\displaystyle{\sum_{n=0}^\infty \frac{6^n + 5}{3^n + 2}:}$
+Describe the behavior of the series 
+$\displaystyle{\sum_{n=0}^\infty \frac{6^n + 5}{3^n + 2}:}$
 \begin{multipleChoice}
 \choice{Converges by LCT}
 \choice[correct]{Diverges by LCT}
@@ -304,7 +350,8 @@ Describe the behavior of the series $\displaystyle{\sum_{n=0}^\infty \frac{6^n +
 
 
 \begin{problem}(problem 6)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=1}^\infty \frac{3n^5 + 4}{2n^7 - 1}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=1}^\infty \frac{3n^5 + 4}{2n^7 - 1}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -320,7 +367,8 @@ What is the value of the limit in the LCT?
 \choice{$L = 4$}
 \end{multipleChoice}
 
-Describe the behavior of the series $\displaystyle{\sum_{n=1}^\infty \frac{3n^5 + 4}{2n^7 - 1}:}$
+Describe the behavior of the series 
+$\displaystyle{\sum_{n=1}^\infty \frac{3n^5 + 4}{2n^7 - 1}:}$
 \begin{multipleChoice}
 \choice[correct]{Converges by LCT}
 \choice{Diverges by LCT}
@@ -331,7 +379,8 @@ Describe the behavior of the series $\displaystyle{\sum_{n=1}^\infty \frac{3n^5 
 
 
 \begin{problem}(problem 7)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=1}^\infty \frac{n^2}{\sqrt{4n^8 - 3}}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=1}^\infty \frac{n^2}{\sqrt{4n^8 - 3}}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -347,7 +396,8 @@ What is the value of the limit in the LCT?
 \choice[correct]{$L = 1/2$}
 \end{multipleChoice}
 
-Describe the behavior of the series $\displaystyle{\sum_{n=1}^\infty \frac{n^2}{\sqrt{4n^8 - 3}}:}$
+Describe the behavior of the series 
+$\displaystyle{\sum_{n=1}^\infty \frac{n^2}{\sqrt{4n^8 - 3}}:}$
 \begin{multipleChoice}
 \choice[correct]{Converges by LCT}
 \choice{Diverges by LCT}
@@ -360,7 +410,8 @@ Describe the behavior of the series $\displaystyle{\sum_{n=1}^\infty \frac{n^2}{
 
 
 \begin{problem}(problem 8)
-Determine if the series converges or diverges: $\displaystyle{\sum_{n=1}^\infty \frac{3n^4 -2}{4n^5 + 3n^4}}$\\
+Determine if the series converges or diverges: 
+$\displaystyle{\sum_{n=1}^\infty \frac{3n^4 -2}{4n^5 + 3n^4}}$\\
 Which series should we compare this to?
 
 \begin{multipleChoice}
@@ -376,7 +427,8 @@ What is the value of the limit in the LCT?
 \choice{$L = 1$}
 \end{multipleChoice}
 
-Describe the behavior of the series $\displaystyle{\sum_{n=1}^\infty \frac{3n^4 -2}{4n^5 + 3n^4}:}$
+Describe the behavior of the series 
+$\displaystyle{\sum_{n=1}^\infty \frac{3n^4 -2}{4n^5 + 3n^4}:}$
 \begin{multipleChoice}
 \choice{Converges by LCT}
 \choice[correct]{Diverges by LCT}

@@ -9,7 +9,8 @@
 \begin{document}
 
 \begin{abstract}
-We determine the convergence or divergence of an infinite series using a related improper integral.
+We determine the convergence or divergence of an infinite series using 
+a related improper integral.
 \end{abstract}
 
 \maketitle
@@ -17,36 +18,46 @@ We determine the convergence or divergence of an infinite series using a related
 \section{Integral Test}
 
 \begin{theorem}[Integral Test]
-Suppose that the function $f(x)$ is positive, continuous, and decreasing on the interval $(1, \infty)$, and 
+Suppose that the function $f(x)$ is positive, continuous, and 
+decreasing on the interval $(1, \infty)$, and 
 suppose that the terms of an infinite series
 are given by the corresponding function values, i.e., $a_n = f(n)$. \\
 Then the improper integral and the associated infinite series
 \[
 \int_1^\infty f(x) \, dx\;\; \mbox{and} \;\;\sum_{n=1}^\infty a_n
 \]
-both converge or both diverge. In other words, the behavior of the improper integral 
+both converge or both diverge. In other words, the behavior of the 
+improper integral 
 determines the behavior of the associated series.
 \end{theorem}
 
 \begin{remark}
-It is sufficient for the function to be decreasing eventually, i.e., on an interval of the form $(a, \infty)$
+It is sufficient for the function to be decreasing eventually, i.e., 
+on an interval of the form $(a, \infty)$
 for some number $a$.
 \end{remark}
 
-The rationale for the integral test is that both the improper integral and the the sum of an infinite series can be interpreted as the area under a graph.
+The rationale for the integral test is that both the improper integral 
+and the sum of an infinite series can be interpreted as the area 
+under a graph.
 Moreover, these areas will be comparable.
-Hence, we can use the logic of the comparison theorem of improper integrals: ``less than convergent is convergent and greater 
+Hence, we can use the logic of the comparison theorem of improper 
+integrals: ``less than convergent is convergent and greater 
 than divergent is divergent". 
 The two figures below show that if 
-the function $f(x)$ satisfies the hypotheses of the integral test and if  $a_n = f(n)$, 
-then we can use the behavior of the integral to make conclusions about the behavior of the series.
+the function $f(x)$ satisfies the hypotheses of the integral test 
+and if  $a_n = f(n)$, 
+then we can use the behavior of the integral to make conclusions 
+about the behavior of the series.
 
 \begin{center}
 \begin{tikzpicture}
 
-\begin{axis}[axis x line=middle, axis y line= middle, xlabel={$x$}, ylabel={$y$}, xtick={1, 2, 3, 4, 5, 6},
+\begin{axis}[axis x line=middle, axis y line= middle, xlabel={$x$}, 
+    ylabel={$y$}, xtick={1, 2, 3, 4, 5, 6},
 xmin=0, xmax = 6.5, ymax = 1.3,legend pos= north east,
-xticklabels={1, 2, 3, 4, 5, 6}, ymin = 0, ytick={1/4, 1/3, 1/2, 1}, yticklabels={$a_4$, $a_3$, $a_2$, $a_1$}, 
+xticklabels={1, 2, 3, 4, 5, 6}, ymin = 0, ytick={1/4, 1/3, 1/2, 1}, 
+yticklabels={$a_4$, $a_3$, $a_2$, $a_1$}, 
 title={
 \begin{tabular} {c} 
 If the improper integral $\displaystyle{\int_1^\infty f(x) \, dx}$ diverges, \\
@@ -56,7 +67,8 @@ then so does the associated series  $\displaystyle{\sum_{n=1}^\infty a_n}$
 %title={\begin{tabular} {c}The area of each rectangle is $a_n$ and \\ 
 %$\displaystyle{\int_1^\infty f(x) dx < \sum_{n=1}^\infty a_n}$\end{tabular}}]
 
-\addplot+[fill][mark=none, domain=1:6, color=blue, thick, fill=blue!25]{1/x} \closedcycle;
+\addplot+[fill][mark=none, domain=1:6, color=blue, thick, 
+fill=blue!25]{1/x} \closedcycle;
 
 \addplot[mark=*,cyan] coordinates {(1,1)};
 
@@ -76,16 +88,19 @@ then so does the associated series  $\displaystyle{\sum_{n=1}^\infty a_n}$
 \addplot[thick, cyan] coordinates{(5, 1/5) (6, 1/5)  (6,0)};
 \end{axis}
 \node at (3.5, -1) {Note that $a_n = f(n)$};
-\node at (4.5,3) {$\displaystyle{\int_1^\infty f(x) \, dx \leq \sum_{n=1}^\infty a_n}$} ;	
+\node at (4.5,3) {$\displaystyle{\int_1^\infty f(x) \, dx \leq 
+\sum_{n=1}^\infty a_n}$} ;	
 \end{tikzpicture}
 \hspace{.51 in}
 \begin{tikzpicture}
 
 \begin{axis}
 [
-axis x line=middle, axis y line= middle, xlabel={$x$}, ylabel={$y$}, xtick={1, 2, 3, 4, 5, 6},
+axis x line=middle, axis y line= middle, xlabel={$x$}, ylabel={$y$}, 
+xtick={1, 2, 3, 4, 5, 6},
 xmin=0, xmax = 6.5, ymax = 1.3, legend pos= north east,
-xticklabels={1, 2, 3, 4, 5, 6}, ymin = 0, ytick={1/4, 1/3, 1/2, 1}, yticklabels={$a_4$, $a_3$, $a_2$, $a_1$}, 
+xticklabels={1, 2, 3, 4, 5, 6}, ymin = 0, ytick={1/4, 1/3, 1/2, 1}, 
+yticklabels={$a_4$, $a_3$, $a_2$, $a_1$}, 
 title={
 \begin{tabular} {c} 
 If the improper integral $\displaystyle{\int_1^\infty f(x) \, dx}$ converges, \\
@@ -114,13 +129,19 @@ fill between[
 \addplot[mark=*,cyan] coordinates {(5,1/5)} ;
 \addplot[mark=*,cyan] coordinates {(6,1/6)} ;
 \addplot[thick, cyan] coordinates{(0, 0) (0, 1) (1,1) (1,0)};
-\addplot[thick, cyan, fill=cyan!25!white] coordinates{(1,0) (1,1/2) (2, 1/2)  (2,0)};
-\addplot[thick, cyan, fill=cyan!25!white] coordinates{(2,0) (2, 1/3) (3, 1/3)  (3,0)};
-\addplot[thick, cyan, fill=cyan!25!white] coordinates{(3,0) (3, 1/4) (4, 1/4)  (4,0)};
-\addplot[thick, cyan, fill=cyan!25!white] coordinates{(4,0) (4, 1/5) (5, 1/5)  (5,0)};
-\addplot[thick, cyan, fill=cyan!25!white] coordinates{(5,0) (5, 1/6) (6, 1/6)  (6,0)};
+\addplot[thick, cyan, fill=cyan!25!white] coordinates{(1,0) (1,1/2) (2, 1/2)  
+(2,0)};
+\addplot[thick, cyan, fill=cyan!25!white] coordinates{(2,0) (2, 1/3) (3, 1/3)  
+(3,0)};
+\addplot[thick, cyan, fill=cyan!25!white] coordinates{(3,0) (3, 1/4) (4, 1/4)  
+(4,0)};
+\addplot[thick, cyan, fill=cyan!25!white] coordinates{(4,0) (4, 1/5) (5, 1/5)  
+(5,0)};
+\addplot[thick, cyan, fill=cyan!25!white] coordinates{(5,0) (5, 1/6) (6, 1/6)  
+(6,0)};
 \end{axis}
-\node at (4.5,3) {$\displaystyle{\int_1^\infty f(x) \, dx \geq \sum_{n=2}^\infty a_n}$} ;	
+\node at (4.5,3) {$\displaystyle{\int_1^\infty f(x) \, dx \geq 
+\sum_{n=2}^\infty a_n}$} ;	
 \node at (3.5, -1) {Note that $a_n = f(n)$};
 \end{tikzpicture}
 \end{center}
@@ -138,22 +159,27 @@ f(x) = \frac{1}{1+x^2}
 \]
 Note that $a_n = f(n)$.
 This function $f(x)$ is positive and continuous on the interval $(0, \infty)$.
-To check that $f(x)$ is decreasing, we need to verify that $f'(x) < 0$ on the interval $(0, \infty)$.
+To check that $f(x)$ is decreasing, we need to verify that $f'(x) < 0$ on 
+the interval $(0, \infty)$.
 Recall that if the derivative is negative then the function is decreasing.
 By the quotient rule, 
 \[
-f'(x) = -\frac{2x}{(1+x^2)^2}.
+f'(x) = -\frac{2x}{(1+x^2)^2},
 \]
-which is negative on the interval $(0, \infty)$. Thus $f(x)$ is decreasing on this interval.
-Having verified that the conditions of the Integral Test are met, we compute the improper integral:
+which is negative on the interval $(0, \infty)$. Thus $f(x)$ is decreasing 
+on this interval.
+Having verified that the conditions of the Integral Test are met, 
+we compute the improper integral:
 \begin{align*}
-\int_0^\infty \frac{1}{1+x^2} \; dx &= \lim_{b \to \infty} \int_0^b \frac{1}{1+x^2} \; dx\\
+\int_0^\infty \frac{1}{1+x^2} \; dx &= 
+\lim_{b \to \infty} \int_0^b \frac{1}{1+x^2} \; dx\\
 &= \lim_{b \to \infty} \tan^{-1}(x) \bigg|_0^b \\
 &= \lim_{b \to \infty} \left[\tan^{-1}(b) - \tan^{-1}(0)\right]\\
 &= \lim_{b \to \infty} \left[\tan^{-1}(b)\right]\\
 &= \frac{\pi}{2}.
 \end{align*}
-The improper integral converges, so by the Integral Test, the associated infinite series
+The improper integral converges, so by the Integral Test, the 
+associated infinite series
 \[
 \sum_{n=0}^\infty \frac{1}{1+n^2}
 \]
@@ -171,13 +197,15 @@ converges or diverges.\\
 
 Let $f(x) = \answer{ 1/x^2 }$\\
 
-Is $f(x)$ positive and continuous on the interval $(1, \infty)$? \wordChoice{\choice[correct]{Yes}
+Is $f(x)$ positive and continuous on the interval $(1, \infty)$? 
+\wordChoice{\choice[correct]{Yes}
 \choice{No}}
 
 
 The derivative, $f'(x) = \answer{-2/x^3}$\\
 
-Is $f(x)$ decreasing on the interval $(1, \infty)$? \wordChoice{\choice[correct]{Yes}
+Is $f(x)$ decreasing on the interval $(1, \infty)$? 
+\wordChoice{\choice[correct]{Yes}
 \choice{No}}
 
 
@@ -207,13 +235,15 @@ converges or diverges.\\
 
 Let $f(x) = \answer{ 1/\sqrt{x+1} }$\\
 
-Is $f(x)$ positive and continuous on the interval $(0, \infty)$?\wordChoice{\choice[correct]{Yes}
+Is $f(x)$ positive and continuous on the interval $(0, \infty)$?
+\wordChoice{\choice[correct]{Yes}
 \choice{No}}\\
 
 
 The derivative, $f'(x) = \answer{-\frac12 (x+1)^{-3/2}}$\\
 
-Is $f(x)$ decreasing on the interval $(0, \infty)$? \wordChoice{\choice[correct]{Yes}
+Is $f(x)$ decreasing on the interval $(0, \infty)$? 
+\wordChoice{\choice[correct]{Yes}
 \choice{No}}\\
 
 
@@ -250,16 +280,20 @@ To see that the function is decreasing, compute the derivative:
 \[
 f'(x) = \frac{x\cdot\frac{1}{x}- \ln(x)}{x^2} = \frac{1-\ln(x)}{x^2},
 \]
-which is negative if $x > e$. Hence $f(x)$ is eventually decreasing and we can use the integral test:
+which is negative if $x > e$. Hence, $f(x)$ is eventually decreasing and 
+we can use the integral test:
 
 \begin{align*}
-\int_2^\infty \frac{\ln(x)}{x} \; dx &= \lim_{t \to \infty} \int_2^t \frac{\ln(x)}{x} \; dx\\
-&= \lim_{t \to \infty} \int_{\ln(2)}^{\ln(t)} u \, du \;\; \left(\text{u-sub with $u = \ln(x), du = \frac{1}{x} dx$}\right)\\
+\int_2^\infty \frac{\ln(x)}{x} \; dx &= 
+\lim_{t \to \infty} \int_2^t \frac{\ln(x)}{x} \; dx\\
+&= \lim_{t \to \infty} \int_{\ln(2)}^{\ln(t)} u \, du \;\; 
+\left(\text{u-sub with $u = \ln(x), du = \frac{1}{x} dx$}\right)\\
 &= \lim_{t \to \infty} \frac{u^2}{2} \bigg|_{\ln(2)}^{\ln(t)}\\
 &= \frac12\lim_{t \to \infty} \left(\ln^2(t) - \ln^2(2) \right)\\
 &= \infty.
 \end{align*}
-The improper integral diverges, so by the Integral Test, the associated infinite series
+The improper integral diverges, so by the Integral Test, 
+the associated infinite series
 \[
 \sum_{n=2}^\infty \frac{\ln(n)}{n}
 \]
@@ -277,18 +311,20 @@ converges or diverges.\\
 
 Let $f(x) = \answer{1/(x\ln(x))}$\\
 
-Is $f(x)$ positive and continuous on the interval $(2, \infty)$?\wordChoice{\choice[correct]{Yes}
+Is $f(x)$ positive and continuous on the interval $(2, \infty)$?
+\wordChoice{\choice[correct]{Yes}
 \choice{No}}
 \\ %wordChoice?
 
 The derivative, $f'(x) = \answer{-\frac{1+\ln(x)}{x^2 \ln^2(x)}}$\\
 
-Is $f(x)$ decreasing on the interval $(2, \infty)$? \wordChoice{\choice[correct]{Yes}
+Is $f(x)$ decreasing on the interval $(2, \infty)$? 
+\wordChoice{\choice[correct]{Yes}
 \choice{No}}\\
 
 Evaluate the improper integral: 
 \[
- \int_2^\infty \frac{1}{x\ln(x)} = \answer{\infty}
+ \int_2^\infty \frac{1}{x\ln(x)}\, dx = \answer{\infty}
 \]
 
 Does the infinite series
@@ -312,18 +348,19 @@ converges or diverges.\\
 
 Let $f(x) = \answer{xe^{-x}}$\\
 
-Is $f(x)$ positive and continuous on the interval $(1, \infty)$?\wordChoice{\choice[correct]{Yes}
-\choice{No}}\\ %wordChoice?
-
+Is $f(x)$ positive and continuous on the interval $(1, \infty)$?
+\wordChoice{\choice[correct]{Yes}
+\choice{No}}\\ 
 The derivative, $f'(x) = \answer{e^{-x}(1-x)}$\\
 
-Is $f(x)$ decreasing on the interval $(1, \infty)$? \wordChoice{\choice[correct]{Yes}
+Is $f(x)$ decreasing on the interval $(1, \infty)$? 
+\wordChoice{\choice[correct]{Yes}
 \choice{No}}\\
 
 
 Evaluate the improper integral (hint, use integration by parts): 
 \[
- \int_1^\infty \frac{x}{e^x} = \answer{2/e}
+ \int_1^\infty \frac{x}{e^x} \, dx = \answer{2/e}
 \]
 
 Does the infinite series
@@ -342,17 +379,21 @@ Let $p > 0$. The infinite series
 \[
 \sum_{n=1}^\infty \frac{1}{n^p}
 \]
-is called a \textbf{$p$-series}. In the special case $p = 1$, the series is known as the \textbf{harmonic series}.
+is called a \textbf{$p$-series}. In the special case $p = 1$, 
+the series is known as the \textbf{harmonic series}.
 \end{definition}
 
 We have seen in the section on improper integrals that the $p$-integral
 
 \[
-\int_1^\infty \frac{1}{x^p} \; dx.
+\int_1^\infty \frac{1}{x^p}\, dx
 \]
 converges if $p > 1$ and diverges if $p \leq 1$.
-Since the function $f(x) = 1/x^p \; (p > 0)$ is continuous, positive, and decreasing on the interval $(1, \infty)$,
-the integral test can be applied to conclude that the associated $p$-series has the same behavior.  This is stated in the following theorem.
+Since the function $f(x) = 1/x^p \; (p > 0)$ is continuous, positive, 
+and decreasing on the interval $(1, \infty)$,
+the integral test can be applied to conclude that the 
+associated $p$-series has the same behavior.  
+This is stated in the following theorem.
 
 
 \begin{theorem}[$p$-series]
@@ -364,8 +405,9 @@ converges if $p > 1$ and diverges if $p \leq 1$.
 \end{theorem}
 
 \begin{remark}
-If the series starts at some number $n >1$, then we shall still refer to the 
-series as a $p$-series, and the behavior is the same as if it started at $n=1$.
+If a \(p\)-series begins at an integer greater than 1, 
+we still refer to it as a \(p\)-series, 
+and its convergence or divergence is unchanged.
 \end{remark}
 
 \begin{remark}
@@ -376,7 +418,7 @@ A non-zero multiple of a $p$-series has the same behavior as the $p$-series.
 
 \begin{center}
 \begin{foldable}
-\unfoldable{Here is a detailed, lecture style video on the Integral Test:}
+\unfoldable{Here is a detailed, lecture-style video on the Integral Test:}
 \youtube{db7NqcbCO4w}
 \end{foldable}
 \end{center}
