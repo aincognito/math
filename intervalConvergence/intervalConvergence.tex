@@ -21,17 +21,20 @@ We find the interval of convergence of a power series.
 We will find the interval of convergence of a power series.
 
 
-Loosely speaking, a power series is a polynomial of infinite degree. For example,
+Loosely speaking, a power series is like a polynomial of infinite degree. 
+For example,
 \[
 \sum_{n=0}^\infty \frac{x^n}{n+1} = 1 + \frac{x}{2} + \frac{x^2}{3} + \frac{x^3}{4} + \cdots
 \]
-The name power series comes from the fact that we have an infinite series that contains 
-powers of the variable $x$. In the formal definition of a power series below, 
+The name power series comes from the fact that we have an infinite series 
+that contains powers of the variable $x$. 
+In the formal definition of a power series below, 
 we allow for powers of $x-a$ rather than just powers of $x$.  
 The number $a$ is called the center of the power series. 
 The power series in the example above has center at $0$.
 \begin{definition}[Power Series]
-A \textbf{power series} with center at $a$ is an infinite series of the form
+A \textbf{power series} with center at $a$ and coefficients $\{c_n\}$ is 
+an infinite series of the form
 \[
 \sum_{n=0}^\infty c_n(x-a)^n
 \]
@@ -43,18 +46,20 @@ Some examples of power series are:
 \;\;\;\text{and}\;\;\; \sum_{n=0}^\infty \frac{n^2(x+ 2)^n}{2^n}.
 \]
 The first two have center at $x = 0$ and the third is centered at $x = -2$. 
-The question we ask when confronted with a power series is, 
+The question we ask when considering a power series is, 
 ``for which values of $x$ does the power series converge?"
-The theory tells us that the power series will converge in an interval centered at the 
+A fundamental theorem tells us that the power series will converge in an interval whose midpoint is the 
 center of the power series.
-To find this \textbf{interval of convergence}, we frequently use the ratio test.
+To find this \textbf{interval of convergence}, we frequently use the Ratio Test.
 
 \begin{example}[example 1]
 Find the interval of convergence of the power series $\displaystyle{\sum_{n=0}^\infty x^n}$.\\
 This is a geometric series with common ratio $x$, and hence it converges if
-and only in $|x| < 1$.  Hence, the interval of convergence of the power series is $(-1, 1)$.
+and only if $|x| < 1$.  
+Hence, the interval of convergence of the power series is $(-1, 1)$.
 In other words, for any value of $x$ in this interval, 
-the resulting series will converge and for any value of $x$ outside of this interval, 
+the resulting series will converge and for any value of $x$ outside 
+of this interval, 
 the series will diverge. Notice that the interval of convergence is centered 
 around $x = 0$, which is the center of the power series. 
 Furthermore, since the series is geometric, we know that the sum of the 
@@ -78,28 +83,38 @@ The interval of convergence is
 
 
 \begin{example}[example 2]
-Find the interval of convergence of the power series $\displaystyle{\sum_{n=1}^\infty \frac{x^n}{n^2}}$.\\
-We will use the ratio test:
+Find the interval of convergence of the power series 
+$\displaystyle{\sum_{n=1}^\infty \frac{x^n}{n^2}}$.\\
+We will use the Ratio Test:
 \[
-L = \lim_{n \to \infty} \left|\frac{x^{n+1}}{(n+1)^2} \cdot \frac{n^2}{x^n} \right| = \lim_{n \to \infty} \frac{n^2}{(n+1)^2}\cdot \left|  \frac{x^{n+1}}{x^n} \right| 
+L = \lim_{n \to \infty} \left|\frac{x^{n+1}}{(n+1)^2} 
+\cdot \frac{n^2}{x^n} \right| = 
+\lim_{n \to \infty} \frac{n^2}{(n+1)^2}
+\cdot \left|  \frac{x^{n+1}}{x^n} \right| 
 \]
 \[
 = \lim_{n \to \infty} \frac{n^2}{(n+1)^2}\cdot \left|  x \right| = |x|.
 \]
-By the rules for the ratio test, the series converges when $|x| < 1$ and diverges when $|x| > 1$.
-Unfortunately, the ratio test gives no conclusion when $|x| = 1$, which corresponds to $x = \pm 1$.
-To determine the behavior of the series at these values, we plug them into the power series.
-If $x = 1$, the power series becomes
+By the rules for the Ratio Test, the series converges when $|x| < 1$ and 
+diverges when $|x| > 1$.
+Unfortunately, the Ratio Test gives no conclusion when $|x| = 1$, which 
+corresponds to $x = \pm 1$.
+To determine the behavior of the series at these values, we plug them 
+into the power series.
+Substituting $x = 1$, the power series becomes
 \[
 \sum_{n=1}^\infty \frac{x^n}{n^2} = \sum_{n=1}^\infty \frac{1}{n^2},
 \]
-which is a $p$-series with $p = 2$. Since $p >1$, this series converges and therefore our power series converges when $x = 1$.
-Next, if $x = -1$, the power series becomes:
+which is a $p$-series with $p = 2$. Since $p >1$, this series 
+converges and therefore our power series converges when $x = 1$.
+Next, if $x = -1$, the power series becomes
 \[
 \sum_{n=1}^\infty \frac{x^n}{n^2} = \sum_{n=1}^\infty \frac{(-1)^n}{n^2},
 \]
-which is an alternating $p$-series and so it converges. Therefore our power series converges when $x = -1$.
-The interval of convergence of the power series is thus $[-1, 1]$, and we again note that this is an interval centered about the 
+which is an alternating $p$-series and so it converges. 
+Therefore our power series converges when $x = -1$.
+The interval of convergence of the power series is thus $[-1, 1]$, 
+and we again note that this is an interval centered about the 
 center of the power series, $x = 0$.
 \end{example}
 
@@ -120,16 +135,19 @@ The interval of convergence is
 
 
 \begin{example}[example 3]
-Find the interval of convergence of the power series $\displaystyle{\sum_{n=1}^\infty \frac{x^n}{n!}}$.\\
-We will use the ratio test:
+Find the interval of convergence of the power series 
+$\displaystyle{\sum_{n=1}^\infty \frac{x^n}{n!}}$.\\
+We will use the Ratio Test:
 \[
-L = \lim_{n \to \infty} \left|\frac{x^{n+1}}{(n+1)!} \cdot \frac{n!}{x^n} \right| = \lim_{n \to \infty} \frac{n!}{(n+1)!}\cdot \left|  \frac{x^{n+1}}{x^n} \right| 
+L = \lim_{n \to \infty} \left|\frac{x^{n+1}}{(n+1)!} 
+\cdot \frac{n!}{x^n} \right| = \lim_{n \to \infty} \frac{n!}{(n+1)!}\cdot \left|  \frac{x^{n+1}}{x^n} \right| 
 \]
 \[
 = \lim_{n \to \infty} \frac{1}{n+1}\cdot |x| = 0.
 \]
-By the rules for the ratio test, the series converges regardless of the value of $x$.
-Hence the interval of convergence is $(-\infty, \infty)$.
+By the rules for the Ratio Test, the series converges 
+regardless of the value of $x$.
+Hence, the interval of convergence is $(-\infty, \infty)$.
 \end{example}
 
 
@@ -151,28 +169,36 @@ The interval of convergence is
 
 
 \begin{example}[example 4]
-Find the interval of convergence of the power series $\displaystyle{\sum_{n=1}^\infty \frac{(x-3)^n}{n}}$.\\
-We will use the ratio test:
+Find the interval of convergence of the power series 
+$\displaystyle{\sum_{n=1}^\infty \frac{(x-3)^n}{n}}$.\\
+We will use the Ratio Test:
 \[
-L = \lim_{n \to \infty} \left|\frac{(x-3)^{n+1}}{n+1} \cdot \frac{n}{(x-3)^n} \right| = \lim_{n \to \infty} \frac{n}{n+1} \cdot \left|  \frac{(x-3)^{n+1}}{(x-3)^n} \right| 
+L = \lim_{n \to \infty} \left|\frac{(x-3)^{n+1}}{n+1} 
+\cdot \frac{n}{(x-3)^n} \right| = 
+\lim_{n \to \infty} \frac{n}{n+1} 
+\cdot \left|  \frac{(x-3)^{n+1}}{(x-3)^n} \right| 
 \]
 \[
 = \lim_{n \to \infty} \frac{n}{n+1}\cdot |x-3| = |x-3|.
 \]
-By the rules for the ratio test, the series converges when $|x-3| < 1$ and diverges when $|x-3| > 1$.
-Unfortunately, the ratio test gives no conclusion when $|x-3| = 1$, which corresponds to $x = 2$ and $x = 4$.
-To determine the behavior of the series at these values, we plug them into the power series.
-If $x = 4$, the power series becomes
+By the rules for the Ratio Test, the series converges when $|x-3| < 1$ and 
+diverges when $|x-3| > 1$.
+Unfortunately, the Ratio Test gives no conclusion when $|x-3| = 1$, 
+which corresponds to $x = 2$ and $x = 4$.
+To determine the behavior of the series at these values, 
+we plug them into the power series.
+Substituting $x = 4$, the power series becomes
 \[
 \sum_{n=1}^\infty \frac{(x-3)^n}{n} = \sum_{n=1}^\infty \frac{1}{n},
 \]
 which is the divergent harmonic series.
-Next, if $x = 2$, the power series becomes:
+Next, substituting $x = 2$, the power series becomes
 \[
 \sum_{n=1}^\infty \frac{(x-3)^n}{n} = \sum_{n=1}^\infty \frac{(-1)^n}{n},
 \]
-which is the convergent alternating harmonic series.
-The interval of convergence of the power series is thus $[2, 4)$, and we again note that this is an interval centered about the 
+which is the (conditionally) convergent alternating harmonic series.
+The interval of convergence of the power series is thus $[2, 4)$, 
+and we again note that this is an interval whose midpoint is the 
 center of the power series, $x = 3$.
 \end{example}
 
@@ -193,29 +219,39 @@ The interval of convergence is
 \end{problem}
 
 \begin{example}[example 5]
-Find the interval of convergence of the power series $\displaystyle{\sum_{n=1}^\infty \frac{(x+2)^n}{(2n+1)3^n}}$.\\
-We will use the ratio test:
+Find the interval of convergence of the power series 
+$\displaystyle{\sum_{n=1}^\infty \frac{(x+2)^n}{(2n+1)3^n}}$.\\
+We will use the Ratio Test:
 \[
-L = \lim_{n \to \infty} \left|\frac{(x+2)^{n+1}}{(2n+3)3^{n+1}} \cdot \frac{(2n+1) 3^n}{(x+2)^n} \right| = 
-\lim_{n \to \infty} \frac{2n+1}{2n+3} \cdot \frac{3^n}{3^{n+1}} \cdot \left|  \frac{(x+2)^{n+1}}{(x+2)^n} \right| 
+L = \lim_{n \to \infty} \left|\frac{(x+2)^{n+1}}{(2n+3)3^{n+1}} 
+\cdot \frac{(2n+1) 3^n}{(x+2)^n} \right| = 
+\lim_{n \to \infty} \frac{2n+1}{2n+3} \cdot \frac{3^n}{3^{n+1}} 
+\cdot \left|  \frac{(x+2)^{n+1}}{(x+2)^n} \right| 
 \]
 \[
-= \lim_{n \to \infty} \frac{2n+1}{2n+3} \cdot \frac13 \cdot \left|  x+2 \right| = \frac{|x+2|}{3}.
+= \lim_{n \to \infty} \frac{2n+1}{2n+3} \cdot \frac13 
+\cdot \left|  x+2 \right| = \frac{|x+2|}{3}.
 \]
-By the rules for the ratio test, the series converges when $\dfrac{|x+2|}{3} < 1$ and diverges when $\dfrac{|x+2|}{3} > 1$.
-Unfortunately, the ratio test gives no conclusion when $\dfrac{|x+2|}{3} = 1$, which corresponds to $x = -5$ and $x = 1$.
-To determine the behavior of the series at these values, we plug them into the power series.
-If $x = 1$, the power series becomes
+By the rules for the Ratio Test, the series converges 
+when $\dfrac{|x+2|}{3} < 1$ and diverges when $\dfrac{|x+2|}{3} > 1$.
+Unfortunately, the Ratio Test gives no conclusion 
+when $\dfrac{|x+2|}{3} = 1$, which corresponds to $x = -5$ and $x = 1$.
+To determine the behavior of the series at these values, 
+we plug them into the power series.
+Substituting $x = 1$, the power series becomes
 \[
-\sum_{n=1}^\infty \frac{(x+2)^n}{(2n+1)3^n} = \sum_{n=1}^\infty \frac{3^n}{(2n+1)3^n} = \sum_{n=1}^\infty \frac{1}{2n+1}
+\sum_{n=1}^\infty \frac{(x+2)^n}{(2n+1)3^n} = 
+\sum_{n=1}^\infty \frac{3^n}{(2n+1)3^n} = \sum_{n=1}^\infty \frac{1}{2n+1}
 \]
 which diverges by the limit comparison test with the harmonic series.
-Next, if $x = -5$, the power series becomes:
+Next, substituting $x = -5$, the power series becomes
 \[
-\sum_{n=1}^\infty \frac{(x+2)^n}{(2n+1)3^n} = \sum_{n=1}^\infty \frac{(-3)^n}{(2n+1)3^n} = \sum_{n=1}^\infty \frac{(-1)^n}{2n+1}
+\sum_{n=1}^\infty \frac{(x+2)^n}{(2n+1)3^n} = 
+\sum_{n=1}^\infty \frac{(-3)^n}{(2n+1)3^n} = \sum_{n=1}^\infty \frac{(-1)^n}{2n+1}
 \]
 which converges by the alternating series test.
-The interval of convergence of the power series is thus $[-5, 1)$, and we again note that this is an interval centered about the 
+The interval of convergence of the power series is thus $[-5, 1)$, 
+and we again note that this is an interval whose midpoint is the 
 center of the power series, $x = -2$.
 \end{example}
 
@@ -240,13 +276,11 @@ The interval of convergence is
 
 \begin{center}
 \begin{foldable}
-\unfoldable{Here is a detailed, lecture style video on the interval of convergence of a power series:}
+\unfoldable{Here is a detailed, lecture-style video on the interval of 
+convergence of a power series:}
 \youtube{DdrevgO7_eY}
 \end{foldable}
 \end{center}
-
-
-
 
 
 
