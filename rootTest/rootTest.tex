@@ -16,15 +16,20 @@ Use the Root Test to determine whether an infinite series converges or diverges.
 
 \section{Root Test}
 
-In this section we will determine whether an infinite series converges or diverges using the Root Test. 
-The idea behind this test is to determine if the given series is behaving similarly to a geometric series.
+In this section, we will determine whether an infinite series converges 
+or diverges using the Root Test. 
+The idea behind this test is to determine if the given series is 
+behaving similarly to a geometric series.
 For a geometric series, 
 \[
 \sum_{n=0}^\infty ar^n,
 \]
-the $n^{th}$ root of the $n^{th}$ term approaches $r$ as $n \to \infty$ i.e., 
+the $n^{th}$ root of the absolute value of the$n^{th}$ term 
+approaches $|r|$ as $n \to \infty$ i.e., 
 \[
-\lim_{n \to \infty} \sqrt[n]{\left|ar^n\right|} = \lim_{n \to \infty} \left|r\right| \cdot \left|a\right|^{1/n} = r\cdot a^0 = r.
+\lim_{n \to \infty} \sqrt[n]{\left|ar^n\right|} = 
+\lim_{n \to \infty} \left|r\right| \cdot \left|a\right|^{1/n} = 
+|r|\cdot a^0 = |r|.
 \]
 
 %since for any number $a \neq 0$, 
@@ -33,8 +38,10 @@ the $n^{th}$ root of the $n^{th}$ term approaches $r$ as $n \to \infty$ i.e.,
 %\]
 
 
-For a general series, if the limit of the $n^{th}$ root of the absolute value of the $n^{th}$ term
-approaches a value $L$ as $n \to \infty$, then the series behaves like a geometric series with ratio equal to $L$.
+For a general series, if the $n^{th}$ root of the absolute 
+value of the $n^{th}$ term
+approaches a value $L$ as $n \to \infty$, 
+then the series behaves like a geometric series with ratio equal to $L$.
 We state this precisely in the following theorem.
 
 \begin{theorem}[Root Test]
@@ -47,7 +54,7 @@ let
 L = \lim_{n \to \infty} \sqrt[n]{\left|{a_n}\right|}.
 \]
 The series converges (absolutely) if $L < 1$ and diverges if $L>1$. 
-If $L = 1,$ then no conclusion can be made.
+If $L = 1$, then no conclusion can be made.
 
 \end{theorem}
 
@@ -82,12 +89,17 @@ Does the series converge or diverge:
 \[
 L = \lim_{n \to \infty} \sqrt[n]{\left|{a_n}\right|}= \answer{1/4}
 \]
-The series \wordChoice{\choice[correct]{converges}\choice{diverges}}
+By the Root Test, this series (select the best answer) 
+\wordChoice{
+\choice{converges}
+\choice[correct]{converges absolutely}
+\choice{diverges}
+}
 \end{problem}
 
 \begin{center}
 \begin{foldable}
-\unfoldable{Here is a detailed, lecture style video on the Root Test:}
+\unfoldable{Here is a detailed, lecture-style video on the Root Test:}
 \youtube{nCYX4g4B_ZI}
 \end{foldable}
 \end{center}
