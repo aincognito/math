@@ -20,12 +20,17 @@ Suppose that the power series
 \[
 \sum_{n=0}^\infty a_n x^n
 \]
-converges for all $x$ in some open interval $I$. Then, on this interval, the power series represents a differentiable function and its derivative is given by 
+converges for all $x$ in some open interval $I$. Then, on this interval, 
+the power series represents a differentiable function and its derivative is 
+given by 
 \[
-\frac{d}{dx} \left( \sum_{n=0}^\infty a_n x^n \right) = \sum_{n=0}^\infty  \frac{d}{dx}\big( a_n x^n \big)  
+\frac{d}{dx} \left( \sum_{n=0}^\infty a_n x^n \right) = 
+\sum_{n=0}^\infty  \frac{d}{dx}\big( a_n x^n \big)  
 = \sum_{n=1}^\infty   n\cdot a_n x^{n-1}
 \]
-In other words, the derivative of a power series is a power series. and the derivative is computed term by term, as we would differentiate a polynomial.
+In other words, the derivative of a power series is a power series. 
+Moreover, the derivative is computed term by term, as we would 
+differentiate a polynomial.
 
 \begin{example}[example 1]
 Find the derivative of the power series
@@ -35,9 +40,10 @@ Find the derivative of the power series
 This power series converges on the interval $(-1, 1)$.
 On that interval, its derivative is given by
 \[
-\frac{d}{dx}\left( \sum_{n=0}^\infty x^n \right)= \sum_{n=0}^\infty \frac{d}{dx} \big(x^n\big) = \sum_{n=1}^\infty nx^{n-1}.
+\frac{d}{dx}\left( \sum_{n=0}^\infty x^n \right)= 
+\sum_{n=0}^\infty \frac{d}{dx} \big(x^n\big) = \sum_{n=1}^\infty nx^{n-1}.
 \]
-We can re-index to rewrite this as
+Reindexing the series, we can rewrite it as
 \[
 \sum_{n=1}^\infty nx^{n-1} = \sum_{n=0}^\infty (n+1)x^n
 \]
@@ -56,8 +62,10 @@ Thus, we have a power series representation for this function:
 \end{example}
 
 \begin{remark}
-It is possible that the power series representation of the derivative does not converge at an endpoint of the interval of 
-convergence of the original function even if the power series representation of original 
+It is possible that the power series representation of the derivative 
+does not converge at an endpoint of the interval of 
+convergence of the original function even if the power series 
+representation of the original 
 function does converge at that endpoint.
 \end{remark}
 
@@ -65,7 +73,8 @@ function does converge at that endpoint.
 Find the derivatives of the following power series. 
 Also, compare the interval of convergence of the original series to its derivative.
 \[
-a) \; \sum_{n=1}^\infty \frac{x^n}{n},\qquad  b) \; \sum_{n=0}^\infty \frac{x^n}{2^n},
+a) \; \sum_{n=1}^\infty \frac{x^n}{n},\qquad  
+b) \; \sum_{n=0}^\infty \frac{x^n}{2^n},
 \]
 \[
  c) \; \sum_{n=0}^\infty \frac{x^n}{n!},\qquad d) \; \sum_{n=0}^\infty x^{2n}
