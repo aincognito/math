@@ -1,0 +1,101 @@
+\documentclass[handout]{ximera}
+
+\input{../preamble}
+
+\pgfplotsset{compat=1.13}
+
+\outcome{Compute probabilities of events in finite sample spaces}
+
+\title{1.6 Probability}
+
+\begin{document}
+
+\begin{abstract}
+We compute probabilities of events in finite sample spaces.
+\end{abstract}
+
+\maketitle
+
+In probability theory, an \textbf{experiment} is an action whose outcomes 
+can be determined and recorded. The set of all possible outcomes
+of an experiment is called the \textbf{sample space}. 
+An \textbf{event} is a subset of the sample space. 
+If the outcomes of an experiment with sample space $S$ are equally likely, 
+then the \textbf{probability} of an event $E$ is given by
+\[
+P(E) = \frac{|E|}{|S|}
+\]
+where $|E|$ denotes the number of elements in the set $E$ and $|S|$ denotes 
+the number of elements in the set $S$. In particular, 
+the probability of an individual outcome $s \in S$ is given by
+\[
+P(\{s\}) = \frac{1}{|S|}
+\]      
+and the probability of the entire sample space is $P(S) = 1$.
+
+\begin{example}(example 1)
+Consider the experiment of rolling a fair six-sided die. 
+The sample space is $S = \{1, 2, 3, 4, 5, 6\}$. 
+If we want to find the probability of rolling an prime number, 
+the event is $E = \{2, 3, 5\}$. Since all outcomes are equally likely,
+\[
+P(E) = \frac{|E|}{|S|} = \frac{3}{6} = \frac{1}{2}.
+\]
+Note the use of the word ``fair" in the description of the die. 
+This means that each outcome is equally likely, allowing us to use the 
+formula for probability above.
+\end{example}
+
+
+\begin{example}(example 2)
+Two fair 6-sided dice are thrown, one of which is red and the other green,
+and the numbers on the top faces are recorded. Find the probability that the sum of 
+the numbers on the top faces is at least 10.\\
+The sample space, $S$, consists of all ordered pairs $(r,g)$ 
+where $r$ is the number on the red die and $g$ is the number on the green die. 
+Since each die has 6 sides, there are $6 \cdot 6 = 36$ possible outcomes, and since the 
+dice are fair, each of these $36$ outcomes is equally likely. 
+Let $E$ be the event that the sum of the numbers on the top faces is at least 10. 
+Then $E$ consists of the following outcomes:
+\[
+E = \{(4,6), (5,5), (5,6), (6,4), (6,5), (6,6)\}.
+\]
+Thus, the probability of the event $E$ is  
+\[P(E) = \frac{|E|}{|S|} = \frac{6}{36} = \frac{1}{6}.\]
+
+\end{example}
+
+
+\begin{example}(example 3)
+A fair coin is flipped 5 times. Find the probability of getting exactly 3 heads.\\
+The sample space consists of all sequences of 5 flips, 
+where each flip is either heads (H) or tails (T). 
+Since each flip is independent and the coin is fair, 
+each of the $2^5 = 32$ outcomes is equally likely. 
+Let $E$ be the event that exactly 3 flips result in heads. 
+Then $E$ consists of the following outcomes:
+\[
+E = \{HHHHT, HHHTH, HHTHH, HTHHH, THHHH\}.
+\]
+Thus, the probability of the event $E$ is  
+\[P(E) = \frac{|E|}{|S|} = \frac{5}{32}.\]
+Note that the numerator could also be computed as $\binom{5}{3} = 10$
+since we have to choose 3 of the 5 flips to be heads. 
+\end{example}
+
+\begin{example}(example 4)
+In five card poker, a player is dealt 5 cards from a standard deck of 52 cards.
+Find the probability of being dealt a flush (5 cards of the same suit).\\
+The sample space consists of all possible 5-card hands,
+and since the order of the cards does not matter, there are
+\[|S| = \binom{52}{5} = 2,598,960\]
+possible hands. Let $E$ be the event that the hand is a flush.
+Then $E$ consists of all hands that are flushes.
+Since there are 4 suits, and each suit has 13 cards, the number of flushes is
+\[|E| = 4 \cdot \binom{13}{5} = 4 \cdot 1287 = 5148.\]
+Thus, the probability of the event $E$ is  
+\[P(E) = \frac{|E|}{|S|} = \frac{5148}{2,598,960} \approx 0.00198.\]
+\end{example}
+
+
+\end{document}
